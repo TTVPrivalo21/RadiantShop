@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="radiantshop.png" width="320" alt="radiantshop logo">
+</p>
+
 # RadiantShop
 
 Economy, server shop, auction house and buy orders for **Paper 1.21 – 26.x** (Java 21), part of the Radiant suite.
