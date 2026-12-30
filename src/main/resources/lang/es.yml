@@ -1,0 +1,267 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                  RadiantShop — lang/es.yml                   ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Textos en español. Colores y formato en MiniMessage: https://docs.advntr.dev/minimessage/format.html
+
+prefix: "<gradient:#2DD4BF:#14B8A6><bold>Shop</bold></gradient> <dark_gray>»</dark_gray> "
+
+messages:
+  no-permission: "<#EF4444>No tienes permiso para eso."
+  players-only: "<#EF4444>Este comando solo puede usarlo un jugador."
+  usage: "<gray>Uso: <#99F6E4>%usage%"
+  unknown-subcommand: "<gray>Subcomando desconocido. Usa <#99F6E4>/%label% help</#99F6E4>."
+  invalid-number: "<#EF4444><#99F6E4>%value%</#99F6E4> no es un número válido."
+  player-not-found: "<#EF4444>No se encuentra al jugador <#99F6E4>%player%</#99F6E4>."
+  reloaded: "<#34D399>Configuración recargada en <#99F6E4>%ms% ms</#99F6E4>."
+  input: "%prompt% <gray>Escríbelo en el chat (<#99F6E4>cancelar</#99F6E4> para salir)."
+  input-timeout: "<gray>Se acabó el tiempo para escribir la respuesta."
+  input-cancelled: "<gray>Cancelado."
+  update-available: "<#34D399>Nueva versión de RadiantShop: <#99F6E4>%latest%</#99F6E4> <gray>(instalada %installed%, %source%)</gray> <click:open_url:'%url%'><hover:show_text:'<#99F6E4>Abrir %url%'><u><#2DD4BF>Descargar</#2DD4BF></u></hover></click>"
+  balance: "<gray>Tu saldo: <#34D399>%money%"
+  balance-other: "<gray>Saldo de <#99F6E4>%player%</#99F6E4>: <#34D399>%money%"
+  pay-sent: "<#34D399>Has enviado <white>%money%</white> a <#99F6E4>%player%</#99F6E4>."
+  pay-received: "<#34D399>Has recibido <white>%money%</white> de <#99F6E4>%player%</#99F6E4>."
+  pay-self: "<#EF4444>No puedes pagarte a ti mismo."
+  pay-min: "<#EF4444>El pago mínimo es <white>%money%</white>."
+  top-header: "<#14B8A6>Los más ricos <gray>(%page%/%pages%) · en total <white>%money%"
+  top-line: "<dark_gray>%position%. <#99F6E4>%player% <dark_gray>» <#34D399>%money%"
+  eco-done: "<#34D399>Saldo de <#99F6E4>%player%</#99F6E4>: <white>%money%</white>."
+  eco-failed: "<#EF4444>No se pudo cambiar el saldo de <#99F6E4>%player%</#99F6E4> <gray>(tiene %money%)."
+  not-enough-money: "<#EF4444>Necesitas <white>%money%</white> <gray>(tienes %balance%)."
+  money-error: "<#EF4444>No se pudo mover el dinero. No se ha cambiado nada."
+  trading-paused: "<#EF4444>El mercado está en pausa ahora mismo. Avisa a un administrador."
+  disabled-world: "<#EF4444>El mercado no se puede usar en este mundo."
+  inventory-full: "<#EF4444>No tienes sitio en el inventario."
+  item-unavailable: "<#EF4444>Ese ítem no existe o no está disponible ahora."
+  item-blocked: "<#EF4444>Ese ítem no se puede vender a otros jugadores."
+  unknown-category: "<#EF4444>No existe la categoría <#99F6E4>%category%</#99F6E4>."
+  nothing-to-sell: "<gray>No llevas nada que la tienda compre."
+  not-sellable: "<gray>La tienda no compra ese ítem."
+  worth: "%item% <gray>vale <#FBBF24>%money%</#FBBF24> <dark_gray>(%amount% por %total%)"
+  bought: "<#34D399>Has comprado <white>%amount%</white> × %item% <#34D399>por <white>%money%</white>."
+  sold: "<#34D399>Has vendido <white>%amount%</white> × %item% <#34D399>por <white>%money%</white>."
+  hold-item: "<#EF4444>Ten en la mano el ítem y la cantidad que quieres vender <gray>(tienes %count%)."
+  price-range: "<#EF4444>El precio debe estar entre <white>%min%</white> y <white>%max%</white>."
+  auction-limit: "<#EF4444>No puedes tener más de <white>%limit%</white> subastas a la vez."
+  auction-created: "<#34D399>%item% <#34D399>a la venta por <white>%money%</white> durante <white>%time%</white>. <gray>Tasa: %fee%"
+  auction-created-bid: "<#34D399>%item% <#34D399>en subasta desde <white>%money%</white> durante <white>%time%</white>. <gray>Tasa: %fee%"
+  auction-announce: "<#99F6E4>%player%</#99F6E4> <gray>vende %item% <gray>por <#34D399>%money%</#34D399>. <click:run_command:'/ah'><u>/ah</u></click>"
+  auction-gone: "<#EF4444>Esa subasta ya no está disponible."
+  auction-own: "<#EF4444>Es tu propia subasta."
+  auction-bought: "<#34D399>Has comprado %item% <#34D399>a <#99F6E4>%player%</#99F6E4> por <white>%money%</white>."
+  auction-sold: "<#34D399>Has vendido %item% <#34D399>a <#99F6E4>%player%</#99F6E4>: <white>+%money%</white> <gray>(impuesto: %tax%)"
+  auction-won: "<#34D399>¡Has ganado la subasta de %item% <#34D399>por <white>%money%</white>! <click:run_command:'/ah collect'><u>/ah collect</u></click>"
+  auction-expired: "<gray>Nadie compró %item%<gray>. Recógelo en <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  auction-cancelled: "<gray>Subasta de %item% <gray>retirada. Está en el buzón de su dueño: <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  auction-cancel-failed: "<#EF4444>No se puede retirar: ya tiene pujas, se ha vendido o ha terminado."
+  bid-already: "<gray>Ya tienes la mejor puja."
+  bid-low: "<#EF4444>La puja mínima es <white>%money%</white>."
+  bid-placed: "<#34D399>Has pujado <white>%money%</white> por %item%<#34D399>. <gray>Si alguien te supera se te devuelve."
+  bid-received: "<#99F6E4>%player%</#99F6E4> <gray>ha pujado <#34D399>%money%</#34D399> por tu %item%<gray>."
+  bid-outbid: "<gray>Te han superado en %item% <gray>(%money%). Se te ha devuelto el dinero."
+  bid-refunded: "<gray>La subasta de %item% <gray>se ha retirado. Se te han devuelto <white>%money%</white>."
+  mailbox-new: "<gray>No cabía todo: está en <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  mailbox-reminder: "<gray>Tienes <#99F6E4>%count%</#99F6E4> paquete(s) en <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  collected: "<#34D399>Has recogido <white>%count%</white> ítem(s)."
+  order-created: "<#34D399>Pedido creado: <white>%amount%</white> × %item%<#34D399>. <gray>Pagado: %money% + %fee% de tasa"
+  order-limit: "<#EF4444>No puedes tener más de <white>%limit%</white> pedidos a la vez."
+  order-amount: "<#EF4444>Puedes pedir entre 1 y <white>%max%</white> unidades."
+  order-gone: "<#EF4444>Ese pedido ya no está disponible."
+  order-own: "<#EF4444>Es tu propio pedido."
+  order-no-items: "<gray>No llevas %item% <gray>como lo piden (sin usar, sin encantar y sin renombrar)."
+  order-delivered: "<#34D399>Has entregado <white>%amount%</white> × %item%<#34D399>: <white>+%money%</white> <gray>(impuesto: %tax%)"
+  order-progress: "<#99F6E4>%player%</#99F6E4> <gray>ha entregado <white>%amount%</white> × %item% <gray>(%filled%/%total%). <click:run_command:'/orders collect'><u>/orders collect</u></click>"
+  order-complete: "<#34D399>¡Tu pedido de %item% <#34D399>está completo! <click:run_command:'/orders collect'><u>/orders collect</u></click>"
+  order-refunded: "<gray>Pedido de %item% <gray>terminado (%filled%/%total%). Se te han devuelto <white>%money%</white>."
+  order-cancelled: "<gray>Has cancelado el pedido de %item% <gray>de <#99F6E4>%player%</#99F6E4>."
+  order-format: "<#EF4444>Escribe la cantidad y el precio por unidad, por ejemplo: <white>64 10</white>."
+  ask-search: "<#14B8A6>¿Qué buscas?"
+  ask-amount: "<#14B8A6>¿Cuántas unidades?"
+  ask-bid: "<#14B8A6>Tu puja por %item% <gray>(mínimo %money%)."
+  ask-order-item: "<#14B8A6>Ítem que quieres comprar: <white>diamond</white>, <white>oraxen:ruby</white>..."
+  ask-order: "<#14B8A6>%item%<#14B8A6>: cantidad y precio por unidad, por ejemplo <white>64 10</white>."
+  ask-player: "<#14B8A6>Nombre del jugador."
+  ask-category: "<#14B8A6>Id de la categoría nueva."
+  ask-name: "<#14B8A6>Nombre nuevo."
+  ask-buy: "<#14B8A6>Precio de compra de %item% <gray>(0 = no se vende)."
+  ask-sell: "<#14B8A6>Precio de venta de %item% <gray>(0 = la tienda no lo compra)."
+  ask-prices: "<#14B8A6>%item%<#14B8A6>: precio de compra y de venta, por ejemplo <white>100 25</white>."
+  ask-money: "<#14B8A6>give 100, take 50 o el saldo exacto."
+  category-failed: "<#EF4444>No se pudo guardar <#99F6E4>%category%</#99F6E4>: ya existe, el id no es válido o el archivo tiene errores."
+  category-deleted: "<gray>Categoría <#99F6E4>%category%</#99F6E4> borrada (queda una copia .deleted)."
+  item-added: "<#34D399>%item% <#34D399>añadido a <#99F6E4>%category%</#99F6E4>."
+  provider-missing: "<gray>%provider% no está instalado."
+  prices-reset: "<#34D399>Todos los precios dinámicos vuelven a su valor base."
+  audit-clean: "<#34D399>No hay forma de ganar dinero comprando, fabricando y vendiendo a la tienda."
+  audit-found: "<#FBBF24>%count% artículo(s) darían dinero gratis:"
+  audit-line: "<dark_gray>▪ %item% <gray>se vendería por <#F87171>%sell%</#F87171> y sale por <white>%cost%</white> <dark_gray>(%via%)"
+  log-line: "<dark_gray>▪ <white>%delta% <gray>%type% %note% <dark_gray>(hace %time%)"
+  import-mode: "<#EF4444>Para importar, pon economy.mode: INTERNAL y reinicia."
+  import-none: "<gray>No hay ninguna otra economía en Vault de la que importar."
+  import-confirm: "<#FBBF24>Se copiarán los saldos de <white>%plugin%</white> (%count% jugadores) y se sustituirán los actuales. Confirma con <white>/rshop admin import confirm</white>."
+  import-done: "<#34D399>Importados <white>%count%</white> saldos de %plugin%."
+  usage-balance: "/balance \\<jugador>"
+  usage-pay: "/pay \\<jugador> \\<monto>"
+  usage-eco: "/eco \\<give|take|set|reset> \\<jugador> \\<monto>"
+  usage-shop: "/shop [categoría] · /shop sell \\<hand|all> · /shop search \\<texto>"
+  usage-ah: "/ah sell \\<precio> [cantidad] [duración] · /ah bid \\<puja inicial> [cantidad] [duración]"
+  usage-orders: "/orders create \\<cantidad> \\<precio por unidad> [ítem]"
+  usage-player: "/rshop admin player \\<jugador>"
+  help: |-
+    <gradient:#2DD4BF:#14B8A6><bold>RadiantShop</bold></gradient> <gray>— comandos
+    <#99F6E4>/shop [categoría] <gray>· <#99F6E4>/shop sell \<hand|all> <gray>· <#99F6E4>/shop worth <gray>tienda
+    <#99F6E4>/ah <gray>· <#99F6E4>/ah sell \<precio> [cantidad] [duración] <gray>· <#99F6E4>/ah bid \<puja inicial> <gray>subastas
+    <#99F6E4>/ah collect <gray>· <#99F6E4>mine <gray>· <#99F6E4>search \<texto> <gray>· <#99F6E4>history
+    <#99F6E4>/orders <gray>· <#99F6E4>/orders create \<cantidad> \<precio> [ítem] <gray>pedidos
+    <#99F6E4>/balance <gray>· <#99F6E4>/pay \<jugador> \<monto> <gray>· <#99F6E4>/baltop
+  help-admin: |-
+    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<jugador> <gray>· <#14B8A6>audit <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
+    <#14B8A6>/eco \<give|take|set|reset> \<jugador> \<monto>
+
+gui:
+  titles:
+    shop: "<gradient:#2DD4BF:#14B8A6><bold>Tienda</bold></gradient>"
+    category: "%category%"
+    offers: "<gradient:#2DD4BF:#14B8A6><bold>Ofertas</bold></gradient>"
+    search: "<gray>Buscar » <white>%text%"
+    trade: "<gray>Comprar / vender » %item%"
+    sell-inventory: "<gray>¿Vender todo esto?"
+    auctions: "<gradient:#2DD4BF:#14B8A6><bold>Subastas</bold></gradient>"
+    my-auctions: "<gradient:#2DD4BF:#14B8A6><bold>Mis subastas</bold></gradient>"
+    buy-auction: "<gray>¿Comprar por <white>%money%</white>?"
+    cancel-auction: "<#EF4444>¿Retirar esta subasta?"
+    mailbox: "<gradient:#2DD4BF:#14B8A6><bold>Buzón</bold></gradient>"
+    history: "<gradient:#2DD4BF:#14B8A6><bold>Historial</bold></gradient>"
+    orders: "<gradient:#2DD4BF:#14B8A6><bold>Pedidos</bold></gradient>"
+    my-orders: "<gradient:#2DD4BF:#14B8A6><bold>Mis pedidos</bold></gradient>"
+    order: "<gray>Pedido » %item%"
+    cancel-order: "<#EF4444>¿Cancelar este pedido?"
+    admin: "<gradient:#2DD4BF:#14B8A6><bold>Shop · Admin</bold></gradient>"
+    categories: "<gradient:#2DD4BF:#14B8A6><bold>Categorías</bold></gradient>"
+    edit-category: "<gradient:#2DD4BF:#14B8A6><bold>Editar</bold></gradient> <dark_gray>» <gray>%id%"
+    delete-category: "<#EF4444>¿Borrar la categoría %id%?"
+    browser: "<gradient:#2DD4BF:#14B8A6><bold>Ítems</bold></gradient> <dark_gray>» <gray>%provider%"
+    audit: "<gradient:#2DD4BF:#14B8A6><bold>Dinero gratis</bold></gradient>"
+    player: "<gradient:#2DD4BF:#14B8A6><bold>Jugador</bold></gradient> <dark_gray>» <gray>%player%"
+  texts:
+    buy: "<gray>Comprar: <#34D399>%money%"
+    sell: "<gray>Vender: <#FBBF24>%money%"
+    offer: "<#2DD4BF><bold>-%percent%%</bold> <gray>de descuento hoy"
+    trend-up: "<gray>Demanda: <#34D399>▲ %percent%%"
+    trend-down: "<gray>Demanda: <#F87171>▼ %percent%%"
+    owned: "<gray>Llevas: <white>%amount%"
+    rotates: "<gray>Cambia en <white>%time%"
+    price: "<gray>Precio: <#34D399>%money%"
+    first-bid: "<gray>Puja inicial: <#34D399>%money%"
+    best-bid: "<gray>Mejor puja: <#34D399>%money%</#34D399> de <white>%player%"
+    click-buy: "<#99F6E4>Clic para comprar"
+    click-bid: "<#99F6E4>Clic para pujar"
+    click-cancel: "<#EF4444>Es tuyo: clic para retirarlo"
+    click-deliver: "<#99F6E4>Clic para entregar"
+    click-admin: "<#EF4444>Shift + clic der. <gray>retirar (admin)"
+    sort-newest: "Más nuevas"
+    sort-cheapest: "Más baratas"
+    sort-expensive: "Más caras"
+    sort-ending: "Terminan antes"
+    filter-all: "Todo"
+    filter-bids: "Con pujas"
+    filter-blocks: "Bloques"
+    filter-gear: "Herramientas y armaduras"
+    filter-food: "Comida"
+    filter-custom: "Ítems especiales"
+    filter-other: "Otros"
+    reason-auction: "Subasta ganada o comprada"
+    reason-expired: "Subasta sin vender"
+    reason-cancelled: "Subasta retirada"
+    reason-order: "Entrega de un pedido"
+    bought-from: "<#34D399>Comprado a <white>%player%"
+    sold-to: "<#FBBF24>Vendido a <white>%player%"
+    enabled: "<#34D399>activado"
+    disabled: "<#EF4444>desactivado"
+    mode-internal: "<#99F6E4>propia de RadiantShop"
+    mode-vault: "<#99F6E4>de otro plugin (Vault)"
+    state-ok: "<#34D399>funcionando"
+    state-paused: "<#EF4444>en pausa (mira la consola)"
+  items:
+    previous: {name: "<#14B8A6>← Página anterior", lore: ["<gray>Página %page% de %pages%"]}
+    next: {name: "<#14B8A6>Página siguiente →", lore: ["<gray>Página %page% de %pages%"]}
+    empty: {name: "<gray>No hay nada por aquí", lore: []}
+    confirm: {name: "<#34D399><bold>Confirmar", lore: []}
+    cancel: {name: "<#EF4444><bold>Cancelar", lore: []}
+    back: {name: "<#99F6E4>← Volver", lore: []}
+    close: {name: "<#EF4444>Cerrar", lore: []}
+    reload: {name: "<#14B8A6>Recargar", lore: ["<gray>Vuelve a leer todos los archivos", "<gray>de configuración."]}
+    balance: {name: "<#14B8A6>Tu saldo", lore: ["<white>%money%"]}
+    offers: {name: "<#14B8A6><bold>Ofertas", lore: ["<gray>%count% artículos rebajados", "<gray>Cambian en <white>%time%", "", "<#99F6E4>Clic para verlas"]}
+    search: {name: "<#14B8A6>Buscar", lore: ["<gray>Escribe en el chat lo que buscas."]}
+    auctions: {name: "<#14B8A6>Subastas <gray>(%count%)", lore: ["<gray>Ítems a la venta por otros jugadores."]}
+    orders: {name: "<#14B8A6>Pedidos <gray>(%count%)", lore: ["<gray>Lo que otros jugadores quieren comprar."]}
+    sell-inventory: {name: "<#14B8A6>Vender inventario", lore: ["<gray>Se pueden vender <white>%amount%</white> ítems", "<gray>por <#FBBF24>%money%"]}
+    buy: {name: "<#34D399>Comprar ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
+    buy-custom: {name: "<#34D399>Otra cantidad", lore: ["<gray>Escríbela en el chat."]}
+    sell: {name: "<#FBBF24>Vender ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
+    sell-everything: {name: "<#FBBF24>Vender todo <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    ah-sort: {name: "<#14B8A6>Orden: <white>%value%", lore: ["<gray>Clic para cambiar."]}
+    ah-filter: {name: "<#14B8A6>Filtro: <white>%value%", lore: ["<gray>Clic para cambiar."]}
+    ah-mine: {name: "<#14B8A6>Mis subastas <gray>(%count%)", lore: ["<gray>Para vender, con el ítem en la mano:", "<white>/ah sell \\<precio> [cantidad] [duración]", "<white>/ah bid \\<puja inicial>"]}
+    ah-history: {name: "<#14B8A6>Historial", lore: ["<gray>Tus últimas compras y ventas."]}
+    mailbox: {name: "<#14B8A6>Buzón <gray>(%count%)", lore: ["<gray>Compras, devoluciones y pedidos", "<gray>que no cabían o llegaron sin ti."]}
+    collect-all: {name: "<#34D399>Recoger todo", lore: ["<gray>%count% paquete(s)"]}
+    order-create: {name: "<#34D399>Crear pedido", lore: ["<gray>Clic y escribe el ítem, o haz clic", "<gray>en uno de tu inventario.", "", "<gray>Pagas ahora; recibes los ítems en el buzón."]}
+    order-mine: {name: "<#14B8A6>Mis pedidos <gray>(%count%)", lore: ["<gray>Clic para verlos o cancelarlos."]}
+    deliver: {name: "<#34D399>Entregar ×%amount%", lore: ["<gray>Cobras: <white>%money% <dark_gray>(menos impuestos)"]}
+    deliver-all: {name: "<#34D399>Entregar todo <gray>(%amount%)", lore: ["<gray>Cobras: <white>%money% <dark_gray>(menos impuestos)"]}
+    admin-info: {name: "<#14B8A6>Estado", lore: ["<gray>Economía: %mode%", "<gray>Mercado: %state%", "<gray>Cuentas: <white>%accounts%", "<gray>Dinero en circulación: <white>%money%"]}
+    admin-categories: {name: "<#14B8A6>Categorías y artículos <gray>(%count%)", lore: ["<gray>Crear, editar, precios e ítems", "<gray>de Oraxen o RadiantItems."]}
+    admin-audit: {name: "<#14B8A6>Buscar dinero gratis <gray>(%count%)", lore: ["<gray>Revisa las recetas del servidor", "<gray>contra los precios actuales."]}
+    admin-players: {name: "<#14B8A6>Jugadores", lore: ["<gray>Saldo y registro de movimientos."]}
+    admin-auctions: {name: "<#14B8A6>Subastas <gray>(%count%)", lore: ["<gray>Shift + clic der. retira una."]}
+    admin-orders: {name: "<#14B8A6>Pedidos <gray>(%count%)", lore: ["<gray>Shift + clic der. cancela uno."]}
+    category-create: {name: "<#34D399>Crear categoría", lore: ["<gray>Escribe su id en el chat."]}
+    category-enabled: {name: "<#34D399>Activada", lore: ["<gray>Clic para ocultarla."]}
+    category-disabled: {name: "<#EF4444>Oculta", lore: ["<gray>Clic para activarla."]}
+    category-name: {name: "<#14B8A6>Nombre", lore: ["<gray>Escríbelo en el chat (MiniMessage)."]}
+    category-help: {name: "<#14B8A6>Cómo se edita", lore: ["<gray>Haz clic en un ítem de tu inventario", "<gray>para añadirlo a esta categoría.", "<gray>Cada cambio se guarda al momento."]}
+    category-delete: {name: "<#EF4444>Borrar categoría", lore: ["<gray>El archivo se guarda como .deleted"]}
+    category-icon: {name: "%category%", lore: ["<gray>Clic con un ítem en la mano", "<gray>para usarlo de ícono."]}
+    browse-oraxen: {name: "<#14B8A6>Ítems de Oraxen", lore: ["<gray>Elige uno y ponle precio."]}
+    browse-radiantitems: {name: "<#14B8A6>Ítems de RadiantItems", lore: ["<gray>Elige uno y ponle precio."]}
+    audit-help: {name: "<#14B8A6>Qué es esto", lore: ["<gray>Artículos que se pueden conseguir por", "<gray>menos de lo que pagaría la tienda.", "", "<gray>Protección automática: %guard%"]}
+    player-info: {name: "<#14B8A6>%player%", lore: ["<gray>Saldo: <white>%money%", "<gray>Subastas: <white>%auctions%</white> · pedidos: <white>%orders%", "<gray>Paquetes en el buzón: <white>%mailbox%"]}
+    player-money: {name: "<#14B8A6>Cambiar saldo", lore: ["<gray>Escribe: <white>give 100</white>, <white>take 50</white>", "<gray>o la cantidad exacta."]}
+    log-in: {name: "<#34D399>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Saldo: <white>%balance%", "<gray>Hace %time%"]}
+    log-out: {name: "<#F87171>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Saldo: <white>%balance%", "<gray>Hace %time%"]}
+    category: {name: "%category%", lore: ["%description%", "", "<gray>Artículos: <white>%count%", "%rotation%", "", "<#99F6E4>Clic para entrar"]}
+    admin-category: {name: "%category%", lore: ["<gray>Id: <white>%id%</white> · %state%", "<gray>Artículos: <white>%count%", "", "<#99F6E4>Clic para editar"]}
+    shop-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "", "<#99F6E4>Clic para comprar o vender"]}
+    trade-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%"]}
+    admin-item:
+      name: ""
+      lore:
+        - ""
+        - "%buy%"
+        - "%sell%"
+        - "%trend%"
+        - ""
+        - "<#99F6E4>Clic izq. <gray>precio de compra"
+        - "<#99F6E4>Clic der. <gray>precio de venta"
+        - "<#99F6E4>Shift + izq. <gray>precio dinámico sí / no"
+        - "<#99F6E4>Shift + der. <gray>quitar"
+    browser-item: {name: "", lore: ["", "<gray>%id%", "", "<#99F6E4>Clic para añadirlo"]}
+    audit-item: {name: "", lore: ["", "<gray>Se vendería por <#F87171>%sell%", "<gray>y se consigue por <white>%cost%", "<gray>%via%", "<gray>Categoría: <white>%category%"]}
+    auction: {name: "", lore: ["", "%price%", "<gray>Vendedor: <white>%player%", "<gray>Termina en <white>%time%", "", "%action%", "%admin%"]}
+    parcel: {name: "", lore: ["", "<gray>Cantidad: <white>%amount%", "<gray>%reason%", "<gray>Hace %time%", "", "<#99F6E4>Clic para recoger"]}
+    trade: {name: "", lore: ["", "%kind%", "<gray>%amount% por <white>%money%", "<gray>Hace %time%"]}
+    order:
+      name: ""
+      lore:
+        - ""
+        - "<gray>Lo pide: <white>%player%"
+        - "<gray>Paga: <#34D399>%money%</#34D399> por unidad"
+        - "<gray>Entregado: <white>%filled%/%total%"
+        - "%bar%"
+        - "<gray>Llevas: <white>%owned%"
+        - "<gray>Termina en <white>%time%"
+        - ""
+        - "%action%"
+        - "%admin%"

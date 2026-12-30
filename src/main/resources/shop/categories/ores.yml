@@ -1,0 +1,41 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/ores.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#38BDF8:#A5F3FC><bold>Minerales</bold></gradient>"
+icon: DIAMOND
+description:
+  - "<gray>Lingotes, gemas y sus bloques."
+order: 20
+enabled: true
+permission: ""
+
+items:
+  COAL: {buy: 8, sell: 2}
+  CHARCOAL: {buy: 9.5, sell: 2.37}
+  RAW_COPPER: {buy: 6, sell: 1.5}
+  COPPER_INGOT: {buy: 8, sell: 2}
+  RAW_IRON: {buy: 28, sell: 7}
+  IRON_INGOT: {buy: 32, sell: 8}
+  RAW_GOLD: {buy: 52, sell: 13}
+  GOLD_INGOT: {buy: 60, sell: 15}
+  IRON_NUGGET: {buy: 4, sell: 1}
+  GOLD_NUGGET: {buy: 7, sell: 1.75}
+  REDSTONE: {buy: 6, sell: 1.5}
+  LAPIS_LAZULI: {buy: 8, sell: 2}
+  QUARTZ: {buy: 10, sell: 2.5}
+  AMETHYST_SHARD: {buy: 12, sell: 3}
+  FLINT: {buy: 5, sell: 1.25}
+  EMERALD: {buy: 160, sell: 12}
+  DIAMOND: {buy: 320, sell: 80}
+  NETHERITE_SCRAP: {buy: 2500, sell: 400}
+  NETHERITE_INGOT: {buy: 11000, sell: 1700}
+  COAL_BLOCK: {buy: 76, sell: 19}
+  COPPER_BLOCK: {buy: 76, sell: 19}
+  IRON_BLOCK: {buy: 305, sell: 76.2}
+  GOLD_BLOCK: {buy: 570, sell: 142}
+  REDSTONE_BLOCK: {buy: 57, sell: 14.2}
+  LAPIS_BLOCK: {buy: 76, sell: 19}
+  EMERALD_BLOCK: {buy: 1500, sell: 108}
+  DIAMOND_BLOCK: {buy: 3100, sell: 775}

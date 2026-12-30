@@ -1,0 +1,39 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/farming.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#84CC16:#D9F99D><bold>Cultivos</bold></gradient>"
+icon: WHEAT
+description:
+  - "<gray>Cosechas, semillas y colmenas."
+order: 40
+enabled: true
+permission: ""
+
+items:
+  WHEAT: {buy: 8, sell: 2}
+  CARROT: {buy: 6, sell: 1.5}
+  POTATO: {buy: 6, sell: 1.5}
+  BEETROOT: {buy: 6, sell: 1.5}
+  MELON_SLICE: {buy: 1.5, sell: 0.37}
+  PUMPKIN: {buy: 12, sell: 3}
+  SUGAR_CANE: {buy: 5, sell: 1.25}
+  CACTUS: {buy: 4, sell: 1}
+  BAMBOO: {buy: 0.8, sell: 0.2}
+  KELP: {buy: 2, sell: 0.5}
+  COCOA_BEANS: {buy: 8, sell: 2}
+  SWEET_BERRIES: {buy: 5, sell: 1.25}
+  GLOW_BERRIES: {buy: 8, sell: 2}
+  NETHER_WART: {buy: 10, sell: 2.5}
+  APPLE: {buy: 12, sell: 3}
+  BROWN_MUSHROOM: {buy: 8, sell: 2}
+  RED_MUSHROOM: {buy: 8, sell: 2}
+  WHEAT_SEEDS: {buy: 1, sell: 0.25}
+  BEETROOT_SEEDS: {buy: 1, sell: 0.25}
+  MELON_SEEDS: {buy: 1.5, sell: 0.37}
+  PUMPKIN_SEEDS: {buy: 3, sell: 0.75}
+  BONE_MEAL: {buy: 2, sell: 0.5}
+  HONEYCOMB: {buy: 20, sell: 5}
+  EGG: {buy: 4, sell: 1}
+  HAY_BLOCK: {buy: 76, sell: 19}

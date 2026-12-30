@@ -1,0 +1,103 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                   RadiantShop — config.yml                   ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Paleta: #2DD4BF · #14B8A6 · #99F6E4 · correcto #34D399 · error #EF4444
+# Si falta una clave (o se borra), se usa el valor del .jar y se vuelve a escribir al arrancar.
+
+# es, en o cualquier otro archivo de lang/ (lo que falte sale del inglés).
+language: es
+
+economy:
+  # AUTO: si ya hay otra economía en Vault (Essentials, CMI...) se usa esa; si no, la propia de RadiantShop.
+  # INTERNAL: siempre la propia, registrada en Vault para los demás plugins. VAULT: siempre la de otro plugin.
+  # Para pasar de otra economía a la propia: INTERNAL, reiniciar y /rshop admin import confirm. Necesita reiniciar.
+  mode: AUTO
+  # Con la economía propia, /balance, /pay, /baltop y /eco de otro plugin (Essentials...) pasan a ser los de RadiantShop.
+  replace-commands: true
+  # Prioridad al registrarse en Vault: Lowest, Low, Normal, High o Highest.
+  vault-priority: Highest
+  symbol: "$"
+  symbol-before: true
+  name-singular: "moneda"
+  name-plural: "monedas"
+  # Dinero de los jugadores nuevos (solo con la economía propia).
+  starting-balance: 500
+  pay-min: 1
+  # Porcentaje que se pierde en cada /pay.
+  pay-tax: 0
+  # Días que se guardan los registros de movimientos, ventas y subastas terminadas (0 = siempre).
+  log-days: 60
+
+# Mundos donde no se puede usar la tienda, las subastas ni los pedidos.
+disabled-worlds: []
+
+shop:
+  # Precios que se mueven solos: comprar sube el precio y vender lo baja, siempre entre min y max.
+  dynamic-prices:
+    enabled: true
+    min: 0.75
+    max: 1.3
+    # Unidades compradas o vendidas que mueven el precio con fuerza. Cada artículo puede tener el suyo.
+    volume: 2000
+    # Tiempo en el que un precio recupera la mitad de lo que se movió.
+    half-life: 12h
+  # Artículos rebajados, iguales para todos, que cambian cada cierto tiempo. Descuentos en %.
+  offers:
+    enabled: true
+    every: 24h
+    count: 7
+    min-discount: 10
+    max-discount: 25
+  # Al cargar se revisan las recetas del servidor. Si algo se puede fabricar por menos de lo que pagaría la tienda,
+  # se limita su precio de venta para que no dé dinero infinito.
+  loop-guard: true
+
+auctions:
+  # Más huecos con el permiso radiantshop.auctions.<número> o radiantshop.auctions.unlimited.
+  max-per-player: 5
+  duration: 48h
+  max-duration: 7d
+  min-price: 1
+  max-price: 1000000000
+  # Tasa por publicar: porcentaje del precio, entre min y max. No se devuelve.
+  listing-fee: {percent: 2, min: 1, max: 1000}
+  # Porcentaje que se descuenta al vendedor cuando se vende.
+  sale-tax: 5
+  # Subida mínima de cada puja, en %.
+  bid-increment: 5
+  # Una puja de última hora deja al menos este tiempo para responder.
+  bid-extension: 1m
+  # Permitir al vendedor cancelar cuando ya hay pujas (se devuelve el dinero al pujador).
+  cancel-with-bids: false
+  # Avisar a todos de las subastas de cierto precio en adelante.
+  announce: false
+  announce-from: 10000
+  # Materiales o ítems de otros plugins que no se pueden subastar ni pedir ("oraxen:<id>", "radiantitems:<id>").
+  blacklist: [BEDROCK, BARRIER, COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK, STRUCTURE_BLOCK, JIGSAW, LIGHT, DEBUG_STICK]
+
+orders:
+  # Sin límite con radiantshop.orders.unlimited.
+  max-per-player: 5
+  max-amount: 2304
+  duration: 7d
+  # Precio por unidad.
+  min-price: 0.1
+  max-price: 10000000
+  # Porcentaje que paga quien crea el pedido (no se devuelve) y el que se descuenta a quien entrega.
+  fee: 1
+  sale-tax: 5
+
+safety:
+  # Guarda el inventario del jugador después de cada operación: si el servidor se cae, ni el dinero ni los ítems se duplican.
+  save-player-after-trade: true
+
+# Aviso de versión nueva (consulta asíncrona de 5 s como máximo; nunca descarga nada).
+update-checker:
+  enabled: true
+  # github o spigot
+  source: github
+  github-repo: "TTVPrivalo21/RadiantShop"
+  spigot-author-url: "https://www.spigotmc.org/resources/authors/thekillerv2.1619961/"
+  # 0 = buscar el recurso por nombre entre los del autor.
+  spigot-resource-id: 0
+  notify-admins-on-join: true

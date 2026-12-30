@@ -1,0 +1,67 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/tools.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FBBF24:#FDE68A><bold>Herramientas</bold></gradient>"
+icon: IRON_PICKAXE
+description:
+  - "<gray>Equipo y mesas de trabajo."
+order: 90
+enabled: true
+permission: ""
+
+items:
+  STONE_PICKAXE: {buy: 8.5}
+  STONE_AXE: {buy: 8.5}
+  STONE_SHOVEL: {buy: 4.5}
+  IRON_PICKAXE: {buy: 105}
+  IRON_AXE: {buy: 105}
+  IRON_SHOVEL: {buy: 36}
+  IRON_HOE: {buy: 70}
+  IRON_SWORD: {buy: 69}
+  DIAMOND_PICKAXE: {buy: 1000}
+  DIAMOND_AXE: {buy: 1000}
+  DIAMOND_SHOVEL: {buy: 340}
+  DIAMOND_HOE: {buy: 680}
+  DIAMOND_SWORD: {buy: 680}
+  IRON_HELMET: {buy: 170}
+  IRON_CHESTPLATE: {buy: 270}
+  IRON_LEGGINGS: {buy: 235}
+  IRON_BOOTS: {buy: 135}
+  DIAMOND_HELMET: {buy: 1700}
+  DIAMOND_CHESTPLATE: {buy: 2700}
+  DIAMOND_LEGGINGS: {buy: 2400}
+  DIAMOND_BOOTS: {buy: 1400}
+  SHIELD: {buy: 47}
+  BOW: {buy: 23}
+  CROSSBOW: {buy: 70}
+  ARROW: {buy: 3}
+  SPECTRAL_ARROW: {buy: 19}
+  FISHING_ROD: {buy: 16}
+  SHEARS: {buy: 68}
+  FLINT_AND_STEEL: {buy: 39}
+  BUCKET: {buy: 100}
+  WATER_BUCKET: {buy: 110}
+  LAVA_BUCKET: {buy: 160}
+  MILK_BUCKET: {buy: 130}
+  COMPASS: {buy: 140}
+  CLOCK: {buy: 260}
+  SPYGLASS: {buy: 30}
+  LEAD: {buy: 16}
+  NAME_TAG: {buy: 400}
+  SADDLE: {buy: 600}
+  CRAFTING_TABLE: {buy: 9}
+  FURNACE: {buy: 17}
+  BLAST_FURNACE: {buy: 200}
+  SMOKER: {buy: 52}
+  STONECUTTER: {buy: 43}
+  ANVIL: {buy: 1100}
+  GRINDSTONE: {buy: 8.5}
+  SMITHING_TABLE: {buy: 77}
+  LOOM: {buy: 17}
+  CARTOGRAPHY_TABLE: {buy: 20}
+  BREWING_STAND: {buy: 70}
+  CAULDRON: {buy: 235}
+  ENCHANTING_TABLE: {buy: 970}
+  ENDER_CHEST: {buy: 595}

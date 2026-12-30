@@ -1,0 +1,47 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/redstone.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#EF4444:#FCA5A5><bold>Redstone</bold></gradient>"
+icon: REDSTONE
+description:
+  - "<gray>Mecanismos, raíles y transporte."
+order: 70
+enabled: true
+permission: ""
+
+items:
+  REPEATER: {buy: 32, sell: 8}
+  COMPARATOR: {buy: 44, sell: 11}
+  OBSERVER: {buy: 36, sell: 9}
+  PISTON: {buy: 56, sell: 14}
+  STICKY_PISTON: {buy: 80, sell: 20}
+  DISPENSER: {buy: 45, sell: 11.2}
+  DROPPER: {buy: 21, sell: 5.25}
+  HOPPER: {buy: 190, sell: 47.5}
+  REDSTONE_TORCH: {buy: 7.5, sell: 1.87}
+  REDSTONE_LAMP: {buy: 61, sell: 15.2}
+  LEVER: {buy: 3.5, sell: 0.87}
+  STONE_BUTTON: {buy: 3, sell: 0.75}
+  OAK_BUTTON: {buy: 2, sell: 0.5}
+  STONE_PRESSURE_PLATE: {buy: 6.5, sell: 1.6}
+  DAYLIGHT_DETECTOR: {buy: 48, sell: 12}
+  TARGET: {buy: 105, sell: 26.2}
+  TRIPWIRE_HOOK: {buy: 19, sell: 4.75}
+  NOTE_BLOCK: {buy: 24, sell: 6}
+  TNT: {buy: 87, sell: 21.7}
+  SLIME_BLOCK: {buy: 190, sell: 47.5}
+  HONEY_BLOCK: {buy: 100, sell: 25}
+  RAIL: {buy: 13, sell: 3.25}
+  POWERED_RAIL: {buy: 65, sell: 16.2}
+  DETECTOR_RAIL: {buy: 36, sell: 9}
+  ACTIVATOR_RAIL: {buy: 36, sell: 9}
+  MINECART: {buy: 170, sell: 42.5}
+  CHEST_MINECART: {buy: 200, sell: 50}
+  HOPPER_MINECART: {buy: 380, sell: 95}
+  CHEST: {buy: 18, sell: 4.5}
+  BARREL: {buy: 16, sell: 4}
+  TRAPPED_CHEST: {buy: 39, sell: 9.75}
+  CRAFTER: {buy: 215, sell: 53.7}
+  LIGHTNING_ROD: {buy: 25, sell: 6.25}

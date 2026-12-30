@@ -1,0 +1,44 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/nether_end.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A855F7:#E9D5FF><bold>Nether y End</bold></gradient>"
+icon: NETHERRACK
+description:
+  - "<gray>Materiales de otras dimensiones."
+order: 100
+enabled: true
+permission: ""
+
+items:
+  NETHERRACK: {buy: 1, sell: 0.25}
+  NETHER_BRICKS: {buy: 9, sell: 1.6}
+  RED_NETHER_BRICKS: {buy: 26, sell: 6.5}
+  SOUL_SAND: {buy: 8, sell: 2}
+  SOUL_SOIL: {buy: 8, sell: 2}
+  BASALT: {buy: 3, sell: 0.75}
+  POLISHED_BASALT: {buy: 3, sell: 0.75}
+  BLACKSTONE: {buy: 4, sell: 1}
+  POLISHED_BLACKSTONE_BRICKS: {buy: 4, sell: 1}
+  GILDED_BLACKSTONE: {buy: 40, sell: 10}
+  MAGMA_BLOCK: {buy: 14, sell: 3.5}
+  GLOWSTONE_DUST: {buy: 8, sell: 2}
+  SHROOMLIGHT: {buy: 30, sell: 7.5}
+  CRIMSON_STEM: {buy: 10, sell: 2.5}
+  WARPED_STEM: {buy: 10, sell: 2.5}
+  CRIMSON_PLANKS: {buy: 2.5, sell: 0.62}
+  WARPED_PLANKS: {buy: 2.5, sell: 0.62}
+  CRIMSON_NYLIUM: {buy: 8, sell: 2}
+  WARPED_NYLIUM: {buy: 8, sell: 2}
+  QUARTZ_BLOCK: {buy: 42, sell: 10.5}
+  NETHER_WART_BLOCK: {buy: 80, sell: 20}
+  END_STONE: {buy: 6, sell: 1.5}
+  END_STONE_BRICKS: {buy: 6.5, sell: 1.62}
+  PURPUR_BLOCK: {buy: 14, sell: 3.5}
+  CHORUS_FRUIT: {buy: 12, sell: 3}
+  POPPED_CHORUS_FRUIT: {buy: 14, sell: 3.5}
+  CHORUS_FLOWER: {buy: 60, sell: 15}
+  END_ROD: {buy: 19, sell: 4.75}
+  END_CRYSTAL: {buy: 265, sell: 66.2}
+  SHULKER_SHELL: {buy: 1800, sell: 250}

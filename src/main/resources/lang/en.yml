@@ -1,0 +1,267 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                  RadiantShop — lang/en.yml                   ║
+# ╚══════════════════════════════════════════════════════════════╝
+# English texts. Colours and format in MiniMessage: https://docs.advntr.dev/minimessage/format.html
+
+prefix: "<gradient:#2DD4BF:#14B8A6><bold>Shop</bold></gradient> <dark_gray>»</dark_gray> "
+
+messages:
+  no-permission: "<#EF4444>You don't have permission to do that."
+  players-only: "<#EF4444>Only a player can use this command."
+  usage: "<gray>Usage: <#99F6E4>%usage%"
+  unknown-subcommand: "<gray>Unknown subcommand. Use <#99F6E4>/%label% help</#99F6E4>."
+  invalid-number: "<#EF4444><#99F6E4>%value%</#99F6E4> is not a valid number."
+  player-not-found: "<#EF4444>Player <#99F6E4>%player%</#99F6E4> was not found."
+  reloaded: "<#34D399>Configuration reloaded in <#99F6E4>%ms% ms</#99F6E4>."
+  input: "%prompt% <gray>Type it in the chat (<#99F6E4>cancel</#99F6E4> to leave)."
+  input-timeout: "<gray>You ran out of time to answer."
+  input-cancelled: "<gray>Cancelled."
+  update-available: "<#34D399>New version of RadiantShop: <#99F6E4>%latest%</#99F6E4> <gray>(installed %installed%, %source%)</gray> <click:open_url:'%url%'><hover:show_text:'<#99F6E4>Open %url%'><u><#2DD4BF>Download</#2DD4BF></u></hover></click>"
+  balance: "<gray>Your balance: <#34D399>%money%"
+  balance-other: "<gray>Balance of <#99F6E4>%player%</#99F6E4>: <#34D399>%money%"
+  pay-sent: "<#34D399>You sent <white>%money%</white> to <#99F6E4>%player%</#99F6E4>."
+  pay-received: "<#34D399>You received <white>%money%</white> from <#99F6E4>%player%</#99F6E4>."
+  pay-self: "<#EF4444>You can't pay yourself."
+  pay-min: "<#EF4444>The minimum payment is <white>%money%</white>."
+  top-header: "<#14B8A6>Richest players <gray>(%page%/%pages%) · total <white>%money%"
+  top-line: "<dark_gray>%position%. <#99F6E4>%player% <dark_gray>» <#34D399>%money%"
+  eco-done: "<#34D399>Balance of <#99F6E4>%player%</#99F6E4>: <white>%money%</white>."
+  eco-failed: "<#EF4444>The balance of <#99F6E4>%player%</#99F6E4> could not be changed <gray>(it is %money%)."
+  not-enough-money: "<#EF4444>You need <white>%money%</white> <gray>(you have %balance%)."
+  money-error: "<#EF4444>The money could not be moved. Nothing was changed."
+  trading-paused: "<#EF4444>The market is paused right now. Tell an administrator."
+  disabled-world: "<#EF4444>The market can't be used in this world."
+  inventory-full: "<#EF4444>There is no room in your inventory."
+  item-unavailable: "<#EF4444>That item does not exist or is not available now."
+  item-blocked: "<#EF4444>That item can't be sold to other players."
+  unknown-category: "<#EF4444>Category <#99F6E4>%category%</#99F6E4> does not exist."
+  nothing-to-sell: "<gray>You carry nothing the shop buys."
+  not-sellable: "<gray>The shop does not buy that item."
+  worth: "%item% <gray>is worth <#FBBF24>%money%</#FBBF24> <dark_gray>(%amount% for %total%)"
+  bought: "<#34D399>You bought <white>%amount%</white> × %item% <#34D399>for <white>%money%</white>."
+  sold: "<#34D399>You sold <white>%amount%</white> × %item% <#34D399>for <white>%money%</white>."
+  hold-item: "<#EF4444>Hold the item and the amount you want to sell <gray>(you have %count%)."
+  price-range: "<#EF4444>The price must be between <white>%min%</white> and <white>%max%</white>."
+  auction-limit: "<#EF4444>You can't have more than <white>%limit%</white> auctions at once."
+  auction-created: "<#34D399>%item% <#34D399>for sale at <white>%money%</white> for <white>%time%</white>. <gray>Fee: %fee%"
+  auction-created-bid: "<#34D399>%item% <#34D399>up for bids from <white>%money%</white> for <white>%time%</white>. <gray>Fee: %fee%"
+  auction-announce: "<#99F6E4>%player%</#99F6E4> <gray>is selling %item% <gray>for <#34D399>%money%</#34D399>. <click:run_command:'/ah'><u>/ah</u></click>"
+  auction-gone: "<#EF4444>That auction is no longer available."
+  auction-own: "<#EF4444>That is your own auction."
+  auction-bought: "<#34D399>You bought %item% <#34D399>from <#99F6E4>%player%</#99F6E4> for <white>%money%</white>."
+  auction-sold: "<#34D399>You sold %item% <#34D399>to <#99F6E4>%player%</#99F6E4>: <white>+%money%</white> <gray>(tax: %tax%)"
+  auction-won: "<#34D399>You won the auction of %item% <#34D399>for <white>%money%</white>! <click:run_command:'/ah collect'><u>/ah collect</u></click>"
+  auction-expired: "<gray>Nobody bought %item%<gray>. Collect it in <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  auction-cancelled: "<gray>Auction of %item% <gray>removed. It is in its owner's mailbox: <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  auction-cancel-failed: "<#EF4444>It can't be removed: it has bids, was sold or has ended."
+  bid-already: "<gray>You already have the best bid."
+  bid-low: "<#EF4444>The minimum bid is <white>%money%</white>."
+  bid-placed: "<#34D399>You bid <white>%money%</white> for %item%<#34D399>. <gray>You get it back if somebody outbids you."
+  bid-received: "<#99F6E4>%player%</#99F6E4> <gray>bid <#34D399>%money%</#34D399> for your %item%<gray>."
+  bid-outbid: "<gray>You were outbid on %item% <gray>(%money%). Your money was returned."
+  bid-refunded: "<gray>The auction of %item% <gray>was removed. <white>%money%</white> were returned to you."
+  mailbox-new: "<gray>Not everything fit: it is in <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  mailbox-reminder: "<gray>You have <#99F6E4>%count%</#99F6E4> parcel(s) in <click:run_command:'/ah collect'><u><#99F6E4>/ah collect</#99F6E4></u></click>."
+  collected: "<#34D399>You collected <white>%count%</white> item(s)."
+  order-created: "<#34D399>Order created: <white>%amount%</white> × %item%<#34D399>. <gray>Paid: %money% + %fee% fee"
+  order-limit: "<#EF4444>You can't have more than <white>%limit%</white> orders at once."
+  order-amount: "<#EF4444>You can order between 1 and <white>%max%</white> units."
+  order-gone: "<#EF4444>That order is no longer available."
+  order-own: "<#EF4444>That is your own order."
+  order-no-items: "<gray>You carry no %item% <gray>as requested (unused, not enchanted and not renamed)."
+  order-delivered: "<#34D399>You delivered <white>%amount%</white> × %item%<#34D399>: <white>+%money%</white> <gray>(tax: %tax%)"
+  order-progress: "<#99F6E4>%player%</#99F6E4> <gray>delivered <white>%amount%</white> × %item% <gray>(%filled%/%total%). <click:run_command:'/orders collect'><u>/orders collect</u></click>"
+  order-complete: "<#34D399>Your order of %item% <#34D399>is complete! <click:run_command:'/orders collect'><u>/orders collect</u></click>"
+  order-refunded: "<gray>Order of %item% <gray>ended (%filled%/%total%). <white>%money%</white> were returned to you."
+  order-cancelled: "<gray>You cancelled the order of %item% <gray>by <#99F6E4>%player%</#99F6E4>."
+  order-format: "<#EF4444>Type the amount and the price per unit, for example: <white>64 10</white>."
+  ask-search: "<#14B8A6>What are you looking for?"
+  ask-amount: "<#14B8A6>How many units?"
+  ask-bid: "<#14B8A6>Your bid for %item% <gray>(minimum %money%)."
+  ask-order-item: "<#14B8A6>Item you want to buy: <white>diamond</white>, <white>oraxen:ruby</white>..."
+  ask-order: "<#14B8A6>%item%<#14B8A6>: amount and price per unit, for example <white>64 10</white>."
+  ask-player: "<#14B8A6>Player name."
+  ask-category: "<#14B8A6>Id of the new category."
+  ask-name: "<#14B8A6>New name."
+  ask-buy: "<#14B8A6>Buy price of %item% <gray>(0 = not for sale)."
+  ask-sell: "<#14B8A6>Sell price of %item% <gray>(0 = the shop does not buy it)."
+  ask-prices: "<#14B8A6>%item%<#14B8A6>: buy and sell price, for example <white>100 25</white>."
+  ask-money: "<#14B8A6>give 100, take 50 or the exact balance."
+  category-failed: "<#EF4444><#99F6E4>%category%</#99F6E4> could not be saved: it exists, the id is not valid or the file has errors."
+  category-deleted: "<gray>Category <#99F6E4>%category%</#99F6E4> deleted (a .deleted copy is kept)."
+  item-added: "<#34D399>%item% <#34D399>added to <#99F6E4>%category%</#99F6E4>."
+  provider-missing: "<gray>%provider% is not installed."
+  prices-reset: "<#34D399>Every dynamic price is back to its base value."
+  audit-clean: "<#34D399>There is no way to earn money by buying, crafting and selling to the shop."
+  audit-found: "<#FBBF24>%count% item(s) would give free money:"
+  audit-line: "<dark_gray>▪ %item% <gray>would sell for <#F87171>%sell%</#F87171> and costs <white>%cost%</white> <dark_gray>(%via%)"
+  log-line: "<dark_gray>▪ <white>%delta% <gray>%type% %note% <dark_gray>(%time% ago)"
+  import-mode: "<#EF4444>To import, set economy.mode: INTERNAL and restart."
+  import-none: "<gray>There is no other economy in Vault to import from."
+  import-confirm: "<#FBBF24>The balances of <white>%plugin%</white> (%count% players) will be copied over the current ones. Confirm with <white>/rshop admin import confirm</white>."
+  import-done: "<#34D399>Imported <white>%count%</white> balances from %plugin%."
+  usage-balance: "/balance \\<player>"
+  usage-pay: "/pay \\<player> \\<amount>"
+  usage-eco: "/eco \\<give|take|set|reset> \\<player> \\<amount>"
+  usage-shop: "/shop [category] · /shop sell \\<hand|all> · /shop search \\<text>"
+  usage-ah: "/ah sell \\<price> [amount] [duration] · /ah bid \\<starting bid> [amount] [duration]"
+  usage-orders: "/orders create \\<amount> \\<price per unit> [item]"
+  usage-player: "/rshop admin player \\<player>"
+  help: |-
+    <gradient:#2DD4BF:#14B8A6><bold>RadiantShop</bold></gradient> <gray>— commands
+    <#99F6E4>/shop [category] <gray>· <#99F6E4>/shop sell \<hand|all> <gray>· <#99F6E4>/shop worth <gray>shop
+    <#99F6E4>/ah <gray>· <#99F6E4>/ah sell \<price> [amount] [duration] <gray>· <#99F6E4>/ah bid \<starting bid> <gray>auctions
+    <#99F6E4>/ah collect <gray>· <#99F6E4>mine <gray>· <#99F6E4>search \<text> <gray>· <#99F6E4>history
+    <#99F6E4>/orders <gray>· <#99F6E4>/orders create \<amount> \<price> [item] <gray>orders
+    <#99F6E4>/balance <gray>· <#99F6E4>/pay \<player> \<amount> <gray>· <#99F6E4>/baltop
+  help-admin: |-
+    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<player> <gray>· <#14B8A6>audit <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
+    <#14B8A6>/eco \<give|take|set|reset> \<player> \<amount>
+
+gui:
+  titles:
+    shop: "<gradient:#2DD4BF:#14B8A6><bold>Shop</bold></gradient>"
+    category: "%category%"
+    offers: "<gradient:#2DD4BF:#14B8A6><bold>Offers</bold></gradient>"
+    search: "<gray>Search » <white>%text%"
+    trade: "<gray>Buy / sell » %item%"
+    sell-inventory: "<gray>Sell all of this?"
+    auctions: "<gradient:#2DD4BF:#14B8A6><bold>Auctions</bold></gradient>"
+    my-auctions: "<gradient:#2DD4BF:#14B8A6><bold>My auctions</bold></gradient>"
+    buy-auction: "<gray>Buy for <white>%money%</white>?"
+    cancel-auction: "<#EF4444>Remove this auction?"
+    mailbox: "<gradient:#2DD4BF:#14B8A6><bold>Mailbox</bold></gradient>"
+    history: "<gradient:#2DD4BF:#14B8A6><bold>History</bold></gradient>"
+    orders: "<gradient:#2DD4BF:#14B8A6><bold>Orders</bold></gradient>"
+    my-orders: "<gradient:#2DD4BF:#14B8A6><bold>My orders</bold></gradient>"
+    order: "<gray>Order » %item%"
+    cancel-order: "<#EF4444>Cancel this order?"
+    admin: "<gradient:#2DD4BF:#14B8A6><bold>Shop · Admin</bold></gradient>"
+    categories: "<gradient:#2DD4BF:#14B8A6><bold>Categories</bold></gradient>"
+    edit-category: "<gradient:#2DD4BF:#14B8A6><bold>Edit</bold></gradient> <dark_gray>» <gray>%id%"
+    delete-category: "<#EF4444>Delete category %id%?"
+    browser: "<gradient:#2DD4BF:#14B8A6><bold>Items</bold></gradient> <dark_gray>» <gray>%provider%"
+    audit: "<gradient:#2DD4BF:#14B8A6><bold>Free money</bold></gradient>"
+    player: "<gradient:#2DD4BF:#14B8A6><bold>Player</bold></gradient> <dark_gray>» <gray>%player%"
+  texts:
+    buy: "<gray>Buy: <#34D399>%money%"
+    sell: "<gray>Sell: <#FBBF24>%money%"
+    offer: "<#2DD4BF><bold>-%percent%%</bold> <gray>off today"
+    trend-up: "<gray>Demand: <#34D399>▲ %percent%%"
+    trend-down: "<gray>Demand: <#F87171>▼ %percent%%"
+    owned: "<gray>You carry: <white>%amount%"
+    rotates: "<gray>Changes in <white>%time%"
+    price: "<gray>Price: <#34D399>%money%"
+    first-bid: "<gray>Starting bid: <#34D399>%money%"
+    best-bid: "<gray>Best bid: <#34D399>%money%</#34D399> by <white>%player%"
+    click-buy: "<#99F6E4>Click to buy"
+    click-bid: "<#99F6E4>Click to bid"
+    click-cancel: "<#EF4444>Yours: click to remove it"
+    click-deliver: "<#99F6E4>Click to deliver"
+    click-admin: "<#EF4444>Shift + right click <gray>remove (admin)"
+    sort-newest: "Newest"
+    sort-cheapest: "Cheapest"
+    sort-expensive: "Most expensive"
+    sort-ending: "Ending soon"
+    filter-all: "Everything"
+    filter-bids: "With bids"
+    filter-blocks: "Blocks"
+    filter-gear: "Tools and armour"
+    filter-food: "Food"
+    filter-custom: "Special items"
+    filter-other: "Other"
+    reason-auction: "Auction won or bought"
+    reason-expired: "Unsold auction"
+    reason-cancelled: "Removed auction"
+    reason-order: "Order delivery"
+    bought-from: "<#34D399>Bought from <white>%player%"
+    sold-to: "<#FBBF24>Sold to <white>%player%"
+    enabled: "<#34D399>enabled"
+    disabled: "<#EF4444>disabled"
+    mode-internal: "<#99F6E4>RadiantShop's own"
+    mode-vault: "<#99F6E4>another plugin's (Vault)"
+    state-ok: "<#34D399>working"
+    state-paused: "<#EF4444>paused (check the console)"
+  items:
+    previous: {name: "<#14B8A6>← Previous page", lore: ["<gray>Page %page% of %pages%"]}
+    next: {name: "<#14B8A6>Next page →", lore: ["<gray>Page %page% of %pages%"]}
+    empty: {name: "<gray>Nothing here yet", lore: []}
+    confirm: {name: "<#34D399><bold>Confirm", lore: []}
+    cancel: {name: "<#EF4444><bold>Cancel", lore: []}
+    back: {name: "<#99F6E4>← Back", lore: []}
+    close: {name: "<#EF4444>Close", lore: []}
+    reload: {name: "<#14B8A6>Reload", lore: ["<gray>Reads every configuration", "<gray>file again."]}
+    balance: {name: "<#14B8A6>Your balance", lore: ["<white>%money%"]}
+    offers: {name: "<#14B8A6><bold>Offers", lore: ["<gray>%count% discounted items", "<gray>They change in <white>%time%", "", "<#99F6E4>Click to see them"]}
+    search: {name: "<#14B8A6>Search", lore: ["<gray>Type what you want in the chat."]}
+    auctions: {name: "<#14B8A6>Auctions <gray>(%count%)", lore: ["<gray>Items sold by other players."]}
+    orders: {name: "<#14B8A6>Orders <gray>(%count%)", lore: ["<gray>What other players want to buy."]}
+    sell-inventory: {name: "<#14B8A6>Sell inventory", lore: ["<white>%amount%</white> <gray>items can be sold", "<gray>for <#FBBF24>%money%"]}
+    buy: {name: "<#34D399>Buy ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
+    buy-custom: {name: "<#34D399>Another amount", lore: ["<gray>Type it in the chat."]}
+    sell: {name: "<#FBBF24>Sell ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
+    sell-everything: {name: "<#FBBF24>Sell everything <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    ah-sort: {name: "<#14B8A6>Order: <white>%value%", lore: ["<gray>Click to change it."]}
+    ah-filter: {name: "<#14B8A6>Filter: <white>%value%", lore: ["<gray>Click to change it."]}
+    ah-mine: {name: "<#14B8A6>My auctions <gray>(%count%)", lore: ["<gray>To sell, holding the item:", "<white>/ah sell \\<price> [amount] [duration]", "<white>/ah bid \\<starting bid>"]}
+    ah-history: {name: "<#14B8A6>History", lore: ["<gray>Your last purchases and sales."]}
+    mailbox: {name: "<#14B8A6>Mailbox <gray>(%count%)", lore: ["<gray>Purchases, returns and orders that did", "<gray>not fit or arrived while you were away."]}
+    collect-all: {name: "<#34D399>Collect everything", lore: ["<gray>%count% parcel(s)"]}
+    order-create: {name: "<#34D399>Create order", lore: ["<gray>Click and type the item, or click", "<gray>one in your inventory.", "", "<gray>You pay now; items arrive in the mailbox."]}
+    order-mine: {name: "<#14B8A6>My orders <gray>(%count%)", lore: ["<gray>Click to see or cancel them."]}
+    deliver: {name: "<#34D399>Deliver ×%amount%", lore: ["<gray>You get: <white>%money% <dark_gray>(minus taxes)"]}
+    deliver-all: {name: "<#34D399>Deliver everything <gray>(%amount%)", lore: ["<gray>You get: <white>%money% <dark_gray>(minus taxes)"]}
+    admin-info: {name: "<#14B8A6>Status", lore: ["<gray>Economy: %mode%", "<gray>Market: %state%", "<gray>Accounts: <white>%accounts%", "<gray>Money in circulation: <white>%money%"]}
+    admin-categories: {name: "<#14B8A6>Categories and items <gray>(%count%)", lore: ["<gray>Create, edit, prices and items", "<gray>of Oraxen or RadiantItems."]}
+    admin-audit: {name: "<#14B8A6>Look for free money <gray>(%count%)", lore: ["<gray>Checks the recipes of the server", "<gray>against the current prices."]}
+    admin-players: {name: "<#14B8A6>Players", lore: ["<gray>Balance and movements log."]}
+    admin-auctions: {name: "<#14B8A6>Auctions <gray>(%count%)", lore: ["<gray>Shift + right click removes one."]}
+    admin-orders: {name: "<#14B8A6>Orders <gray>(%count%)", lore: ["<gray>Shift + right click cancels one."]}
+    category-create: {name: "<#34D399>Create category", lore: ["<gray>Type its id in the chat."]}
+    category-enabled: {name: "<#34D399>Enabled", lore: ["<gray>Click to hide it."]}
+    category-disabled: {name: "<#EF4444>Hidden", lore: ["<gray>Click to enable it."]}
+    category-name: {name: "<#14B8A6>Name", lore: ["<gray>Type it in the chat (MiniMessage)."]}
+    category-help: {name: "<#14B8A6>How to edit", lore: ["<gray>Click an item in your inventory", "<gray>to add it to this category.", "<gray>Every change is saved at once."]}
+    category-delete: {name: "<#EF4444>Delete category", lore: ["<gray>The file is kept as .deleted"]}
+    category-icon: {name: "%category%", lore: ["<gray>Click holding an item", "<gray>to use it as the icon."]}
+    browse-oraxen: {name: "<#14B8A6>Oraxen items", lore: ["<gray>Choose one and set its price."]}
+    browse-radiantitems: {name: "<#14B8A6>RadiantItems items", lore: ["<gray>Choose one and set its price."]}
+    audit-help: {name: "<#14B8A6>What is this", lore: ["<gray>Items that can be obtained for less", "<gray>than what the shop would pay.", "", "<gray>Automatic protection: %guard%"]}
+    player-info: {name: "<#14B8A6>%player%", lore: ["<gray>Balance: <white>%money%", "<gray>Auctions: <white>%auctions%</white> · orders: <white>%orders%", "<gray>Parcels in the mailbox: <white>%mailbox%"]}
+    player-money: {name: "<#14B8A6>Change balance", lore: ["<gray>Type: <white>give 100</white>, <white>take 50</white>", "<gray>or the exact amount."]}
+    log-in: {name: "<#34D399>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Balance: <white>%balance%", "<gray>%time% ago"]}
+    log-out: {name: "<#F87171>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Balance: <white>%balance%", "<gray>%time% ago"]}
+    category: {name: "%category%", lore: ["%description%", "", "<gray>Items: <white>%count%", "%rotation%", "", "<#99F6E4>Click to enter"]}
+    admin-category: {name: "%category%", lore: ["<gray>Id: <white>%id%</white> · %state%", "<gray>Items: <white>%count%", "", "<#99F6E4>Click to edit"]}
+    shop-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "", "<#99F6E4>Click to buy or sell"]}
+    trade-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%"]}
+    admin-item:
+      name: ""
+      lore:
+        - ""
+        - "%buy%"
+        - "%sell%"
+        - "%trend%"
+        - ""
+        - "<#99F6E4>Left click <gray>buy price"
+        - "<#99F6E4>Right click <gray>sell price"
+        - "<#99F6E4>Shift + left <gray>dynamic price on / off"
+        - "<#99F6E4>Shift + right <gray>remove"
+    browser-item: {name: "", lore: ["", "<gray>%id%", "", "<#99F6E4>Click to add it"]}
+    audit-item: {name: "", lore: ["", "<gray>It would sell for <#F87171>%sell%", "<gray>and can be made for <white>%cost%", "<gray>%via%", "<gray>Category: <white>%category%"]}
+    auction: {name: "", lore: ["", "%price%", "<gray>Seller: <white>%player%", "<gray>Ends in <white>%time%", "", "%action%", "%admin%"]}
+    parcel: {name: "", lore: ["", "<gray>Amount: <white>%amount%", "<gray>%reason%", "<gray>%time% ago", "", "<#99F6E4>Click to collect"]}
+    trade: {name: "", lore: ["", "%kind%", "<gray>%amount% for <white>%money%", "<gray>%time% ago"]}
+    order:
+      name: ""
+      lore:
+        - ""
+        - "<gray>Wanted by: <white>%player%"
+        - "<gray>Pays: <#34D399>%money%</#34D399> per unit"
+        - "<gray>Delivered: <white>%filled%/%total%"
+        - "%bar%"
+        - "<gray>You carry: <white>%owned%"
+        - "<gray>Ends in <white>%time%"
+        - ""
+        - "%action%"
+        - "%admin%"

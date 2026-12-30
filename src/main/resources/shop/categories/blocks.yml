@@ -1,0 +1,89 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/blocks.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# ── Cómo se escribe una categoría ──
+# El nombre del archivo es su id (/shop <id>). Crea las que quieras copiando este archivo, o desde /rshop admin.
+# Aplica los cambios con /rshop admin reload.
+#
+# order: posición en el menú · permission: vacío = todos · enabled: false la oculta
+# rotation: {slots: 5, every: 24h} enseña solo 5 artículos, que cambian cada 24 h.
+#
+# items: la clave es el propio ítem, con sus precios por unidad:
+#   DIAMOND: {buy: 320, sell: 80}               sin "buy" no se vende; sin "sell" el servidor no lo compra
+#   "oraxen:ruby": {buy: 500, sell: 100}        ítems de Oraxen (tienen prioridad), con su modelo y sus datos
+#   "radiantitems:kris": {buy: 9000}            ítems de RadiantItems
+#   espada_vip:                                 cualquier otra clave, con el ítem dentro
+#     item: {item: DIAMOND_SWORD, name: "<aqua>Espada", enchants: {sharpness: 5}}
+#     buy: 5000
+#   rango_vip: {name: "<gold>VIP", buy: 50000, dynamic: false, commands: ["lp user %player% parent add vip"]}
+#   Los artículos con comandos se venden de uno en uno, salvo que el comando use %amount% (la cantidad comprada).
+# También por artículo: dynamic (false = precio fijo), volume (cuánto cuesta mover su precio) y permission.
+#
+# Equilibrio: el servidor paga un 25 % de lo que cobra y los objetos fabricados cuestan algo más que sus materiales.
+# Si cambias precios, /rshop admin audit busca formas de ganar dinero comprando, fabricando y vendiendo.
+
+name: "<gradient:#94A3B8:#E2E8F0><bold>Bloques</bold></gradient>"
+icon: BRICKS
+description:
+  - "<gray>Piedra, madera, tierra y ladrillos."
+order: 10
+enabled: true
+permission: ""
+
+items:
+  COBBLESTONE: {buy: 2, sell: 0.5}
+  STONE: {buy: 3, sell: 0.75}
+  SMOOTH_STONE: {buy: 4, sell: 0.8}
+  STONE_BRICKS: {buy: 3, sell: 0.75}
+  MOSSY_COBBLESTONE: {buy: 7.5, sell: 1.87}
+  COBBLED_DEEPSLATE: {buy: 3, sell: 0.75}
+  DEEPSLATE_BRICKS: {buy: 3, sell: 0.75}
+  POLISHED_DEEPSLATE: {buy: 3, sell: 0.75}
+  GRANITE: {buy: 3, sell: 0.75}
+  POLISHED_GRANITE: {buy: 3, sell: 0.75}
+  DIORITE: {buy: 3, sell: 0.75}
+  POLISHED_DIORITE: {buy: 3, sell: 0.75}
+  ANDESITE: {buy: 3, sell: 0.75}
+  POLISHED_ANDESITE: {buy: 3, sell: 0.75}
+  TUFF: {buy: 3, sell: 0.75}
+  CALCITE: {buy: 8, sell: 2}
+  BRICKS: {buy: 17, sell: 4.25}
+  MUD_BRICKS: {buy: 11, sell: 2.75}
+  SANDSTONE: {buy: 13, sell: 3.25}
+  RED_SANDSTONE: {buy: 17, sell: 4.25}
+  DIRT: {buy: 1, sell: 0.25}
+  COARSE_DIRT: {buy: 2, sell: 0.5}
+  GRASS_BLOCK: {buy: 6, sell: 1.5}
+  PODZOL: {buy: 8, sell: 2}
+  MYCELIUM: {buy: 12, sell: 3}
+  MUD: {buy: 2, sell: 0.5}
+  SAND: {buy: 3, sell: 0.75}
+  RED_SAND: {buy: 4, sell: 1}
+  GRAVEL: {buy: 3, sell: 0.75}
+  CLAY: {buy: 13, sell: 3.25}
+  TERRACOTTA: {buy: 14, sell: 3.5}
+  GLASS: {buy: 4, sell: 1}
+  ICE: {buy: 8, sell: 2}
+  PACKED_ICE: {buy: 76, sell: 19}
+  BLUE_ICE: {buy: 730, sell: 182}
+  SNOW_BLOCK: {buy: 4, sell: 1}
+  OBSIDIAN: {buy: 60, sell: 6}
+  CRYING_OBSIDIAN: {buy: 90, sell: 22.5}
+  DRIPSTONE_BLOCK: {buy: 8, sell: 2}
+  MOSS_BLOCK: {buy: 12, sell: 3}
+  OAK_LOG: {buy: 8, sell: 2}
+  SPRUCE_LOG: {buy: 8, sell: 2}
+  BIRCH_LOG: {buy: 8, sell: 2}
+  JUNGLE_LOG: {buy: 8, sell: 2}
+  ACACIA_LOG: {buy: 8, sell: 2}
+  DARK_OAK_LOG: {buy: 8, sell: 2}
+  MANGROVE_LOG: {buy: 8, sell: 2}
+  CHERRY_LOG: {buy: 8, sell: 2}
+  OAK_PLANKS: {buy: 2, sell: 0.5}
+  SPRUCE_PLANKS: {buy: 2, sell: 0.5}
+  BIRCH_PLANKS: {buy: 2, sell: 0.5}
+  JUNGLE_PLANKS: {buy: 2, sell: 0.5}
+  ACACIA_PLANKS: {buy: 2, sell: 0.5}
+  DARK_OAK_PLANKS: {buy: 2, sell: 0.5}
+  MANGROVE_PLANKS: {buy: 2, sell: 0.5}
+  CHERRY_PLANKS: {buy: 2, sell: 0.5}

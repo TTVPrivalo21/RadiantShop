@@ -1,0 +1,61 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/nature.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#34D399:#A7F3D0><bold>Naturaleza</bold></gradient>"
+icon: OAK_SAPLING
+description:
+  - "<gray>Árboles, flores y plantas."
+order: 60
+enabled: true
+permission: ""
+
+items:
+  OAK_SAPLING: {buy: 8, sell: 2}
+  SPRUCE_SAPLING: {buy: 8, sell: 2}
+  BIRCH_SAPLING: {buy: 8, sell: 2}
+  JUNGLE_SAPLING: {buy: 8, sell: 2}
+  ACACIA_SAPLING: {buy: 8, sell: 2}
+  DARK_OAK_SAPLING: {buy: 8, sell: 2}
+  MANGROVE_PROPAGULE: {buy: 8, sell: 2}
+  CHERRY_SAPLING: {buy: 8, sell: 2}
+  OAK_LEAVES: {buy: 3, sell: 0.75}
+  SPRUCE_LEAVES: {buy: 3, sell: 0.75}
+  BIRCH_LEAVES: {buy: 3, sell: 0.75}
+  JUNGLE_LEAVES: {buy: 3, sell: 0.75}
+  ACACIA_LEAVES: {buy: 3, sell: 0.75}
+  DARK_OAK_LEAVES: {buy: 3, sell: 0.75}
+  MANGROVE_LEAVES: {buy: 3, sell: 0.75}
+  CHERRY_LEAVES: {buy: 3, sell: 0.75}
+  DANDELION: {buy: 5, sell: 1.25}
+  POPPY: {buy: 5, sell: 1.25}
+  BLUE_ORCHID: {buy: 5, sell: 1.25}
+  ALLIUM: {buy: 5, sell: 1.25}
+  AZURE_BLUET: {buy: 5, sell: 1.25}
+  RED_TULIP: {buy: 5, sell: 1.25}
+  ORANGE_TULIP: {buy: 5, sell: 1.25}
+  WHITE_TULIP: {buy: 5, sell: 1.25}
+  PINK_TULIP: {buy: 5, sell: 1.25}
+  OXEYE_DAISY: {buy: 5, sell: 1.25}
+  CORNFLOWER: {buy: 5, sell: 1.25}
+  LILY_OF_THE_VALLEY: {buy: 5, sell: 1.25}
+  SUNFLOWER: {buy: 5, sell: 1.25}
+  LILAC: {buy: 5, sell: 1.25}
+  ROSE_BUSH: {buy: 5, sell: 1.25}
+  PEONY: {buy: 5, sell: 1.25}
+  VINE: {buy: 5, sell: 1.25}
+  LILY_PAD: {buy: 8, sell: 2}
+  AZALEA: {buy: 12, sell: 3}
+  FLOWERING_AZALEA: {buy: 18, sell: 4.5}
+  SPORE_BLOSSOM: {buy: 60, sell: 15}
+  BIG_DRIPLEAF: {buy: 20, sell: 5}
+  FERN: {buy: 2, sell: 0.5}
+  DEAD_BUSH: {buy: 4, sell: 1}
+  SEA_PICKLE: {buy: 10, sell: 2.5}
+  COBWEB: {buy: 30, sell: 7.5}
+  TUBE_CORAL_BLOCK: {buy: 20, sell: 5}
+  BRAIN_CORAL_BLOCK: {buy: 20, sell: 5}
+  BUBBLE_CORAL_BLOCK: {buy: 20, sell: 5}
+  FIRE_CORAL_BLOCK: {buy: 20, sell: 5}
+  HORN_CORAL_BLOCK: {buy: 20, sell: 5}

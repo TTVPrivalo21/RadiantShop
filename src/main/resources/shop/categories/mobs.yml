@@ -1,0 +1,37 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/mobs.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F87171:#FECACA><bold>Criaturas</bold></gradient>"
+icon: ZOMBIE_HEAD
+description:
+  - "<gray>Lo que sueltan los mobs."
+order: 50
+enabled: true
+permission: ""
+
+items:
+  ROTTEN_FLESH: {buy: 3, sell: 0.75}
+  BONE: {buy: 6, sell: 1.5}
+  STRING: {buy: 6, sell: 1.5}
+  GUNPOWDER: {buy: 14, sell: 3.5}
+  SPIDER_EYE: {buy: 8, sell: 2}
+  ENDER_PEARL: {buy: 45, sell: 11.2}
+  SLIME_BALL: {buy: 20, sell: 5}
+  LEATHER: {buy: 16, sell: 4}
+  FEATHER: {buy: 5, sell: 1.25}
+  RABBIT_HIDE: {buy: 5, sell: 1.25}
+  RABBIT_FOOT: {buy: 60, sell: 15}
+  INK_SAC: {buy: 8, sell: 2}
+  GLOW_INK_SAC: {buy: 20, sell: 5}
+  BLAZE_ROD: {buy: 60, sell: 15}
+  GHAST_TEAR: {buy: 140, sell: 35}
+  MAGMA_CREAM: {buy: 50, sell: 12.5}
+  PHANTOM_MEMBRANE: {buy: 70, sell: 17.5}
+  PRISMARINE_SHARD: {buy: 16, sell: 4}
+  PRISMARINE_CRYSTALS: {buy: 20, sell: 5}
+  NAUTILUS_SHELL: {buy: 350, sell: 50}
+  TURTLE_SCUTE: {buy: 250, sell: 62.5}
+  ARMADILLO_SCUTE: {buy: 180, sell: 45}
+  BREEZE_ROD: {buy: 400, sell: 100}

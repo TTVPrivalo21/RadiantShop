@@ -1,0 +1,84 @@
+name: RadiantShop
+version: '${project.version}'
+main: dev.privalo.shop.RadiantShop
+api-version: '1.21'
+description: '${project.description}'
+author: Privalo21
+website: https://github.com/TTVPrivalo21/RadiantShop
+softdepend: [Vault, Essentials, CMI, PlaceholderAPI, Oraxen, RadiantItems, RadiantGens, ItemsAdder, Nexo]
+
+commands:
+  balance:
+    description: Ver tu saldo o el de otro jugador.
+    usage: /balance [jugador]
+    aliases: [bal, money, dinero, saldo]
+    permission: radiantshop.use
+  pay:
+    description: Enviar dinero a otro jugador.
+    usage: /pay <jugador> <monto>
+    aliases: [pagar]
+    permission: radiantshop.pay
+  baltop:
+    description: Los jugadores con más dinero.
+    usage: /baltop [página]
+    aliases: [moneytop, balancetop, topdinero]
+    permission: radiantshop.use
+  eco:
+    description: Dar, quitar o fijar dinero.
+    usage: /eco <give|take|set|reset> <jugador> <monto>
+    aliases: [economy]
+    permission: radiantshop.eco
+  shop:
+    description: Tienda del servidor.
+    usage: /shop [categoría]
+    aliases: [tienda]
+    permission: radiantshop.shop
+  ah:
+    description: Casa de subastas.
+    usage: /ah help
+    aliases: [auctionhouse, subastas, subasta]
+    permission: radiantshop.auctions
+  orders:
+    description: Pedidos de compra de los jugadores.
+    usage: /orders help
+    aliases: [pedidos, pedido]
+    permission: radiantshop.orders
+  rshop:
+    description: Abre la tienda; /rshop admin para administrar.
+    usage: /rshop help
+    aliases: [market, mercado]
+    permission: radiantshop.use
+
+permissions:
+  radiantshop.use:
+    description: Ver el saldo, /baltop y /rshop.
+    default: true
+  radiantshop.pay:
+    description: Usar /pay.
+    default: true
+  radiantshop.shop:
+    description: Usar la tienda.
+    default: true
+  radiantshop.auctions:
+    description: Usar las subastas y el buzón.
+    default: true
+  radiantshop.orders:
+    description: Usar los pedidos.
+    default: true
+  radiantshop.balance.others:
+    description: Ver el saldo de otros jugadores.
+    default: true
+  radiantshop.auctions.unlimited:
+    description: Sin límite de subastas a la vez.
+    default: false
+  radiantshop.orders.unlimited:
+    description: Sin límite de pedidos a la vez.
+    default: false
+  radiantshop.eco:
+    description: Cambiar saldos con /eco.
+    default: op
+  radiantshop.admin:
+    description: Panel de administración, retirar subastas y pedidos, recarga y avisos de actualización.
+    default: op
+    children:
+      radiantshop.eco: true

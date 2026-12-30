@@ -1,0 +1,41 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/food.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FB923C:#FED7AA><bold>Comida</bold></gradient>"
+icon: COOKED_BEEF
+description:
+  - "<gray>Para no quedarte sin fuerzas."
+order: 30
+enabled: true
+permission: ""
+
+items:
+  BREAD: {buy: 25, sell: 6.25}
+  COOKED_BEEF: {buy: 14, sell: 3.5}
+  COOKED_PORKCHOP: {buy: 14, sell: 3.5}
+  COOKED_CHICKEN: {buy: 10, sell: 2.5}
+  COOKED_MUTTON: {buy: 11, sell: 2.75}
+  COOKED_RABBIT: {buy: 16, sell: 4}
+  COOKED_COD: {buy: 11, sell: 2.75}
+  COOKED_SALMON: {buy: 14, sell: 3.5}
+  BAKED_POTATO: {buy: 7, sell: 1.75}
+  BEEF: {buy: 12, sell: 3}
+  PORKCHOP: {buy: 12, sell: 3}
+  CHICKEN: {buy: 9, sell: 2.25}
+  MUTTON: {buy: 10, sell: 2.5}
+  RABBIT: {buy: 14, sell: 3.5}
+  COD: {buy: 10, sell: 2.5}
+  SALMON: {buy: 12, sell: 3}
+  TROPICAL_FISH: {buy: 16, sell: 4}
+  PUFFERFISH: {buy: 20, sell: 5}
+  COOKIE: {buy: 3, sell: 0.75}
+  PUMPKIN_PIE: {buy: 23, sell: 5.75}
+  MUSHROOM_STEW: {buy: 19, sell: 4.75}
+  BEETROOT_SOUP: {buy: 40, sell: 10}
+  DRIED_KELP: {buy: 3, sell: 0.75}
+  HONEY_BOTTLE: {buy: 24, sell: 6}
+  GOLDEN_CARROT: {buy: 66, sell: 16.5}
+  GOLDEN_APPLE: {buy: 520, sell: 130}
+  ENCHANTED_GOLDEN_APPLE: {buy: 20000}
