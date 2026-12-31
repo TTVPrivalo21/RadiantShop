@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/potions_splash.yml       ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F472B6:#FBCFE8><bold>Arrojadizas</bold></gradient>"
+icon: GUNPOWDER
+description:
+  - "<gray>Para lanzar."
+parent: potions
+order: 20
+enabled: true
+
+items:
+  arrojadiza_night_vision: {name: "<#F5D0FE>Arrojadiza: Visión nocturna", item: {item: SPLASH_POTION, potion: night_vision}, buy: 76}
+  arrojadiza_long_night_vision: {name: "<#F5D0FE>Arrojadiza: Visión nocturna (larga)", item: {item: SPLASH_POTION, potion: long_night_vision}, buy: 84}
+  arrojadiza_invisibility: {name: "<#F5D0FE>Arrojadiza: Invisibilidad", item: {item: SPLASH_POTION, potion: invisibility}, buy: 86}
+  arrojadiza_long_invisibility: {name: "<#F5D0FE>Arrojadiza: Invisibilidad (larga)", item: {item: SPLASH_POTION, potion: long_invisibility}, buy: 94}
+  arrojadiza_leaping: {name: "<#F5D0FE>Arrojadiza: Salto", item: {item: SPLASH_POTION, potion: leaping}, buy: 86}
+  arrojadiza_long_leaping: {name: "<#F5D0FE>Arrojadiza: Salto (larga)", item: {item: SPLASH_POTION, potion: long_leaping}, buy: 94}
+  arrojadiza_strong_leaping: {name: "<#F5D0FE>Arrojadiza: Salto II", item: {item: SPLASH_POTION, potion: strong_leaping}, buy: 96}
+  arrojadiza_fire_resistance: {name: "<#F5D0FE>Arrojadiza: Resistencia al fuego", item: {item: SPLASH_POTION, potion: fire_resistance}, buy: 81}
+  arrojadiza_long_fire_resistance: {name: "<#F5D0FE>Arrojadiza: Resistencia al fuego (larga)", item: {item: SPLASH_POTION, potion: long_fire_resistance}, buy: 89}
+  arrojadiza_swiftness: {name: "<#F5D0FE>Arrojadiza: Velocidad", item: {item: SPLASH_POTION, potion: swiftness}, buy: 51}
+  arrojadiza_long_swiftness: {name: "<#F5D0FE>Arrojadiza: Velocidad (larga)", item: {item: SPLASH_POTION, potion: long_swiftness}, buy: 59}
+  arrojadiza_strong_swiftness: {name: "<#F5D0FE>Arrojadiza: Velocidad II", item: {item: SPLASH_POTION, potion: strong_swiftness}, buy: 61}
+  arrojadiza_slowness: {name: "<#F5D0FE>Arrojadiza: Lentitud", item: {item: SPLASH_POTION, potion: slowness}, buy: 61}
+  arrojadiza_long_slowness: {name: "<#F5D0FE>Arrojadiza: Lentitud (larga)", item: {item: SPLASH_POTION, potion: long_slowness}, buy: 69}
+  arrojadiza_strong_slowness: {name: "<#F5D0FE>Arrojadiza: Lentitud IV", item: {item: SPLASH_POTION, potion: strong_slowness}, buy: 71}
+  arrojadiza_water_breathing: {name: "<#F5D0FE>Arrojadiza: Respiración acuática", item: {item: SPLASH_POTION, potion: water_breathing}, buy: 66}
+  arrojadiza_long_water_breathing: {name: "<#F5D0FE>Arrojadiza: Respiración acuática (larga)", item: {item: SPLASH_POTION, potion: long_water_breathing}, buy: 74}
+  arrojadiza_healing: {name: "<#F5D0FE>Arrojadiza: Curación", item: {item: SPLASH_POTION, potion: healing}, buy: 76}
+  arrojadiza_strong_healing: {name: "<#F5D0FE>Arrojadiza: Curación II", item: {item: SPLASH_POTION, potion: strong_healing}, buy: 86}
+  arrojadiza_harming: {name: "<#F5D0FE>Arrojadiza: Daño", item: {item: SPLASH_POTION, potion: harming}, buy: 81}
+  arrojadiza_strong_harming: {name: "<#F5D0FE>Arrojadiza: Daño II", item: {item: SPLASH_POTION, potion: strong_harming}, buy: 91}
+  arrojadiza_poison: {name: "<#F5D0FE>Arrojadiza: Veneno", item: {item: SPLASH_POTION, potion: poison}, buy: 56}
+  arrojadiza_long_poison: {name: "<#F5D0FE>Arrojadiza: Veneno (larga)", item: {item: SPLASH_POTION, potion: long_poison}, buy: 64}
+  arrojadiza_strong_poison: {name: "<#F5D0FE>Arrojadiza: Veneno II", item: {item: SPLASH_POTION, potion: strong_poison}, buy: 66}
+  arrojadiza_regeneration: {name: "<#F5D0FE>Arrojadiza: Regeneración", item: {item: SPLASH_POTION, potion: regeneration}, buy: 116}
+  arrojadiza_long_regeneration: {name: "<#F5D0FE>Arrojadiza: Regeneración (larga)", item: {item: SPLASH_POTION, potion: long_regeneration}, buy: 124}
+  arrojadiza_strong_regeneration: {name: "<#F5D0FE>Arrojadiza: Regeneración II", item: {item: SPLASH_POTION, potion: strong_regeneration}, buy: 126}
+  arrojadiza_strength: {name: "<#F5D0FE>Arrojadiza: Fuerza", item: {item: SPLASH_POTION, potion: strength}, buy: 71}
+  arrojadiza_long_strength: {name: "<#F5D0FE>Arrojadiza: Fuerza (larga)", item: {item: SPLASH_POTION, potion: long_strength}, buy: 79}
+  arrojadiza_strong_strength: {name: "<#F5D0FE>Arrojadiza: Fuerza II", item: {item: SPLASH_POTION, potion: strong_strength}, buy: 81}
+  arrojadiza_weakness: {name: "<#F5D0FE>Arrojadiza: Debilidad", item: {item: SPLASH_POTION, potion: weakness}, buy: 41}
+  arrojadiza_long_weakness: {name: "<#F5D0FE>Arrojadiza: Debilidad (larga)", item: {item: SPLASH_POTION, potion: long_weakness}, buy: 49}
+  arrojadiza_slow_falling: {name: "<#F5D0FE>Arrojadiza: Caída lenta", item: {item: SPLASH_POTION, potion: slow_falling}, buy: 101}
+  arrojadiza_long_slow_falling: {name: "<#F5D0FE>Arrojadiza: Caída lenta (larga)", item: {item: SPLASH_POTION, potion: long_slow_falling}, buy: 109}
+  arrojadiza_turtle_master: {name: "<#F5D0FE>Arrojadiza: Maestro tortuga", item: {item: SPLASH_POTION, potion: turtle_master}, buy: 256}
+  arrojadiza_long_turtle_master: {name: "<#F5D0FE>Arrojadiza: Maestro tortuga (larga)", item: {item: SPLASH_POTION, potion: long_turtle_master}, buy: 264}
+  arrojadiza_strong_turtle_master: {name: "<#F5D0FE>Arrojadiza: Maestro tortuga II", item: {item: SPLASH_POTION, potion: strong_turtle_master}, buy: 266}
+  arrojadiza_wind_charged: {name: "<#F5D0FE>Arrojadiza: Carga de viento", item: {item: SPLASH_POTION, potion: wind_charged}, buy: 256}
+  arrojadiza_weaving: {name: "<#F5D0FE>Arrojadiza: Tejido", item: {item: SPLASH_POTION, potion: weaving}, buy: 66}
+  arrojadiza_oozing: {name: "<#F5D0FE>Arrojadiza: Supuración", item: {item: SPLASH_POTION, potion: oozing}, buy: 66}
+  arrojadiza_infested: {name: "<#F5D0FE>Arrojadiza: Infestación", item: {item: SPLASH_POTION, potion: infested}, buy: 66}

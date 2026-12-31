@@ -6,12 +6,13 @@
 name: "<gradient:#EF4444:#FCA5A5><bold>Redstone</bold></gradient>"
 icon: REDSTONE
 description:
-  - "<gray>Mecanismos, raíles y transporte."
-order: 70
+  - "<gray>Mecanismos, raíles y almacenes."
+slot: 23
+order: 100
 enabled: true
-permission: ""
 
 items:
+  REDSTONE_TORCH: {buy: 7.5, sell: 1.87}
   REPEATER: {buy: 32, sell: 8}
   COMPARATOR: {buy: 44, sell: 11}
   OBSERVER: {buy: 36, sell: 9}
@@ -20,19 +21,31 @@ items:
   DISPENSER: {buy: 45, sell: 11.2}
   DROPPER: {buy: 21, sell: 5.25}
   HOPPER: {buy: 190, sell: 47.5}
-  REDSTONE_TORCH: {buy: 7.5, sell: 1.87}
+  CRAFTER: {buy: 215, sell: 53.7}
+  CHEST: {buy: 18, sell: 4.5}
+  TRAPPED_CHEST: {buy: 39, sell: 9.75}
+  BARREL: {buy: 16, sell: 4}
   REDSTONE_LAMP: {buy: 61, sell: 15.2}
   LEVER: {buy: 3.5, sell: 0.87}
-  STONE_BUTTON: {buy: 3, sell: 0.75}
-  OAK_BUTTON: {buy: 2, sell: 0.5}
-  STONE_PRESSURE_PLATE: {buy: 6.5, sell: 1.6}
+  STONE_BUTTON: {buy: 3, sell: 0.69}
+  POLISHED_BLACKSTONE_BUTTON: {buy: 4.3, sell: 1.02}
+  STONE_PRESSURE_PLATE: {buy: 6.5, sell: 1.38}
+  POLISHED_BLACKSTONE_PRESSURE_PLATE: {buy: 8.6, sell: 2.04}
+  LIGHT_WEIGHTED_PRESSURE_PLATE: {buy: 114, sell: 28.5}
+  HEAVY_WEIGHTED_PRESSURE_PLATE: {buy: 63, sell: 15.75}
   DAYLIGHT_DETECTOR: {buy: 48, sell: 12}
   TARGET: {buy: 105, sell: 26.2}
   TRIPWIRE_HOOK: {buy: 19, sell: 4.75}
   NOTE_BLOCK: {buy: 24, sell: 6}
+  JUKEBOX: {buy: 360, sell: 85.68}
   TNT: {buy: 87, sell: 21.7}
   SLIME_BLOCK: {buy: 190, sell: 47.5}
-  HONEY_BLOCK: {buy: 100, sell: 25}
+  IRON_DOOR: {buy: 63, sell: 15.75}
+  IRON_TRAPDOOR: {buy: 125, sell: 31.25}
+  SCULK_SENSOR: {buy: 350, sell: 87.5}
+  CALIBRATED_SCULK_SENSOR: {buy: 415, sell: 98.43}
+  SCULK_SHRIEKER: {buy: 2500, sell: 625}
+  SCULK_CATALYST: {buy: 2200, sell: 550}
   RAIL: {buy: 13, sell: 3.25}
   POWERED_RAIL: {buy: 65, sell: 16.2}
   DETECTOR_RAIL: {buy: 36, sell: 9}
@@ -40,8 +53,5 @@ items:
   MINECART: {buy: 170, sell: 42.5}
   CHEST_MINECART: {buy: 200, sell: 50}
   HOPPER_MINECART: {buy: 380, sell: 95}
-  CHEST: {buy: 18, sell: 4.5}
-  BARREL: {buy: 16, sell: 4}
-  TRAPPED_CHEST: {buy: 39, sell: 9.75}
-  CRAFTER: {buy: 215, sell: 53.7}
-  LIGHTNING_ROD: {buy: 25, sell: 6.25}
+  FURNACE_MINECART: {buy: 173, sell: 43.25}
+  TNT_MINECART: {buy: 245, sell: 61.25}

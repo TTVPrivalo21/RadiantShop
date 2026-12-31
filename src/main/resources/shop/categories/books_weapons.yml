@@ -1,0 +1,54 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/books_weapons.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F87171:#FEE2E2><bold>Armas</bold></gradient>"
+icon: DIAMOND_SWORD
+description:
+  - "<gray>Filo, botín, aspecto ígneo..."
+parent: books
+order: 20
+enabled: true
+
+items:
+  libro_sharpness_1: {name: "<#A5F3FC>Filo I", item: {item: ENCHANTED_BOOK, enchants: {sharpness: 1}}, buy: 515, dynamic: false}
+  libro_sharpness_2: {name: "<#A5F3FC>Filo II", item: {item: ENCHANTED_BOOK, enchants: {sharpness: 2}}, buy: 1130, dynamic: false}
+  libro_sharpness_3: {name: "<#A5F3FC>Filo III", item: {item: ENCHANTED_BOOK, enchants: {sharpness: 3}}, buy: 2500, dynamic: false}
+  libro_sharpness_4: {name: "<#A5F3FC>Filo IV", item: {item: ENCHANTED_BOOK, enchants: {sharpness: 4}}, buy: 5500, dynamic: false}
+  libro_sharpness_5: {name: "<#A5F3FC>Filo V", item: {item: ENCHANTED_BOOK, enchants: {sharpness: 5}}, buy: 12000, dynamic: false}
+  libro_smite_1: {name: "<#A5F3FC>Golpeo I", item: {item: ENCHANTED_BOOK, enchants: {smite: 1}}, buy: 345, dynamic: false}
+  libro_smite_2: {name: "<#A5F3FC>Golpeo II", item: {item: ENCHANTED_BOOK, enchants: {smite: 2}}, buy: 755, dynamic: false}
+  libro_smite_3: {name: "<#A5F3FC>Golpeo III", item: {item: ENCHANTED_BOOK, enchants: {smite: 3}}, buy: 1655, dynamic: false}
+  libro_smite_4: {name: "<#A5F3FC>Golpeo IV", item: {item: ENCHANTED_BOOK, enchants: {smite: 4}}, buy: 3650, dynamic: false}
+  libro_smite_5: {name: "<#A5F3FC>Golpeo V", item: {item: ENCHANTED_BOOK, enchants: {smite: 5}}, buy: 8000, dynamic: false}
+  libro_bane_of_arthropods_1: {name: "<#A5F3FC>Perdición de los artrópodos I", item: {item: ENCHANTED_BOOK, enchants: {bane_of_arthropods: 1}}, buy: 215, dynamic: false}
+  libro_bane_of_arthropods_2: {name: "<#A5F3FC>Perdición de los artrópodos II", item: {item: ENCHANTED_BOOK, enchants: {bane_of_arthropods: 2}}, buy: 470, dynamic: false}
+  libro_bane_of_arthropods_3: {name: "<#A5F3FC>Perdición de los artrópodos III", item: {item: ENCHANTED_BOOK, enchants: {bane_of_arthropods: 3}}, buy: 1035, dynamic: false}
+  libro_bane_of_arthropods_4: {name: "<#A5F3FC>Perdición de los artrópodos IV", item: {item: ENCHANTED_BOOK, enchants: {bane_of_arthropods: 4}}, buy: 2300, dynamic: false}
+  libro_bane_of_arthropods_5: {name: "<#A5F3FC>Perdición de los artrópodos V", item: {item: ENCHANTED_BOOK, enchants: {bane_of_arthropods: 5}}, buy: 5000, dynamic: false}
+  libro_knockback_1: {name: "<#A5F3FC>Empuje I", item: {item: ENCHANTED_BOOK, enchants: {knockback: 1}}, buy: 1140, dynamic: false}
+  libro_knockback_2: {name: "<#A5F3FC>Empuje II", item: {item: ENCHANTED_BOOK, enchants: {knockback: 2}}, buy: 2500, dynamic: false}
+  libro_fire_aspect_1: {name: "<#A5F3FC>Aspecto ígneo I", item: {item: ENCHANTED_BOOK, enchants: {fire_aspect: 1}}, buy: 2500, dynamic: false}
+  libro_fire_aspect_2: {name: "<#A5F3FC>Aspecto ígneo II", item: {item: ENCHANTED_BOOK, enchants: {fire_aspect: 2}}, buy: 5500, dynamic: false}
+  libro_looting_1: {name: "<#A5F3FC>Botín I", item: {item: ENCHANTED_BOOK, enchants: {looting: 1}}, buy: 2500, dynamic: false}
+  libro_looting_2: {name: "<#A5F3FC>Botín II", item: {item: ENCHANTED_BOOK, enchants: {looting: 2}}, buy: 5500, dynamic: false}
+  libro_looting_3: {name: "<#A5F3FC>Botín III", item: {item: ENCHANTED_BOOK, enchants: {looting: 3}}, buy: 12000, dynamic: false}
+  libro_sweeping_edge_1: {name: "<#A5F3FC>Filo arrasador I", item: {item: ENCHANTED_BOOK, enchants: {sweeping_edge: 1}}, buy: 1035, dynamic: false}
+  libro_sweeping_edge_2: {name: "<#A5F3FC>Filo arrasador II", item: {item: ENCHANTED_BOOK, enchants: {sweeping_edge: 2}}, buy: 2300, dynamic: false}
+  libro_sweeping_edge_3: {name: "<#A5F3FC>Filo arrasador III", item: {item: ENCHANTED_BOOK, enchants: {sweeping_edge: 3}}, buy: 5000, dynamic: false}
+  libro_lunge_1: {name: "<#A5F3FC>Embestida I", item: {item: ENCHANTED_BOOK, enchants: {lunge: 1}}, buy: 1655, dynamic: false}
+  libro_lunge_2: {name: "<#A5F3FC>Embestida II", item: {item: ENCHANTED_BOOK, enchants: {lunge: 2}}, buy: 3650, dynamic: false}
+  libro_lunge_3: {name: "<#A5F3FC>Embestida III", item: {item: ENCHANTED_BOOK, enchants: {lunge: 3}}, buy: 8000, dynamic: false}
+  libro_density_1: {name: "<#A5F3FC>Densidad I", item: {item: ENCHANTED_BOOK, enchants: {density: 1}}, buy: 385, dynamic: false}
+  libro_density_2: {name: "<#A5F3FC>Densidad II", item: {item: ENCHANTED_BOOK, enchants: {density: 2}}, buy: 850, dynamic: false}
+  libro_density_3: {name: "<#A5F3FC>Densidad III", item: {item: ENCHANTED_BOOK, enchants: {density: 3}}, buy: 1860, dynamic: false}
+  libro_density_4: {name: "<#A5F3FC>Densidad IV", item: {item: ENCHANTED_BOOK, enchants: {density: 4}}, buy: 4100, dynamic: false}
+  libro_density_5: {name: "<#A5F3FC>Densidad V", item: {item: ENCHANTED_BOOK, enchants: {density: 5}}, buy: 9000, dynamic: false}
+  libro_breach_1: {name: "<#A5F3FC>Brecha I", item: {item: ENCHANTED_BOOK, enchants: {breach: 1}}, buy: 850, dynamic: false}
+  libro_breach_2: {name: "<#A5F3FC>Brecha II", item: {item: ENCHANTED_BOOK, enchants: {breach: 2}}, buy: 1860, dynamic: false}
+  libro_breach_3: {name: "<#A5F3FC>Brecha III", item: {item: ENCHANTED_BOOK, enchants: {breach: 3}}, buy: 4100, dynamic: false}
+  libro_breach_4: {name: "<#A5F3FC>Brecha IV", item: {item: ENCHANTED_BOOK, enchants: {breach: 4}}, buy: 9000, dynamic: false}
+  libro_wind_burst_1: {name: "<#A5F3FC>Ráfaga de viento I", item: {item: ENCHANTED_BOOK, enchants: {wind_burst: 1}}, buy: 2900, dynamic: false}
+  libro_wind_burst_2: {name: "<#A5F3FC>Ráfaga de viento II", item: {item: ENCHANTED_BOOK, enchants: {wind_burst: 2}}, buy: 6400, dynamic: false}
+  libro_wind_burst_3: {name: "<#A5F3FC>Ráfaga de viento III", item: {item: ENCHANTED_BOOK, enchants: {wind_burst: 3}}, buy: 14000, dynamic: false}

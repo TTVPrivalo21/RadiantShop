@@ -43,6 +43,11 @@ public final class RadiantShopApi {
         return entry == null ? 0 : Money.toDouble(plugin.shop().sellPrice(entry));
     }
 
+    /** What this stack is worth now for this player: rank, wear and the content of shulker boxes included. */
+    public double worth(Player player, ItemStack stack) {
+        return Money.toDouble(plugin.shop().lines(player, stack).stream().mapToLong(line -> line.each() * line.units()).sum());
+    }
+
     /** Sells everything sellable the player carries. */
     public void sellAll(Player player) {
         plugin.shop().sellAll(player);

@@ -1,0 +1,49 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/glass.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A78BFA:#EDE9FE><bold>Vidrio</bold></gradient>"
+icon: PURPLE_STAINED_GLASS
+description:
+  - "<gray>Bloques y paneles de vidrio."
+parent: colors
+order: 40
+enabled: true
+
+items:
+  GLASS: {buy: 4, sell: 1}
+  GLASS_PANE: {buy: 1.65, sell: 0.38}
+  TINTED_GLASS: {buy: 28, sell: 6.63}
+  WHITE_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  LIGHT_GRAY_STAINED_GLASS: {buy: 5, sell: 1.18}
+  GRAY_STAINED_GLASS: {buy: 5, sell: 1.25}
+  BLACK_STAINED_GLASS: {buy: 5.5, sell: 1.37}
+  BROWN_STAINED_GLASS: {buy: 5.5, sell: 1.37}
+  RED_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  ORANGE_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  YELLOW_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  LIME_STAINED_GLASS: {buy: 5, sell: 1.16}
+  GREEN_STAINED_GLASS: {buy: 5, sell: 1.21}
+  CYAN_STAINED_GLASS: {buy: 5, sell: 1.23}
+  LIGHT_BLUE_STAINED_GLASS: {buy: 5, sell: 1.19}
+  BLUE_STAINED_GLASS: {buy: 5, sell: 1.25}
+  PURPLE_STAINED_GLASS: {buy: 5, sell: 1.2}
+  MAGENTA_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  PINK_STAINED_GLASS: {buy: 4.5, sell: 1.12}
+  WHITE_STAINED_GLASS_PANE: {buy: 1.7, sell: 0.42}
+  LIGHT_GRAY_STAINED_GLASS_PANE: {buy: 1.8, sell: 0.44}
+  GRAY_STAINED_GLASS_PANE: {buy: 1.9, sell: 0.47}
+  BLACK_STAINED_GLASS_PANE: {buy: 2.1, sell: 0.52}
+  BROWN_STAINED_GLASS_PANE: {buy: 2.1, sell: 0.52}
+  RED_STAINED_GLASS_PANE: {buy: 1.75, sell: 0.42}
+  ORANGE_STAINED_GLASS_PANE: {buy: 1.75, sell: 0.42}
+  YELLOW_STAINED_GLASS_PANE: {buy: 1.75, sell: 0.42}
+  LIME_STAINED_GLASS_PANE: {buy: 1.8, sell: 0.43}
+  GREEN_STAINED_GLASS_PANE: {buy: 1.9, sell: 0.45}
+  CYAN_STAINED_GLASS_PANE: {buy: 1.9, sell: 0.46}
+  LIGHT_BLUE_STAINED_GLASS_PANE: {buy: 1.8, sell: 0.44}
+  BLUE_STAINED_GLASS_PANE: {buy: 1.9, sell: 0.47}
+  PURPLE_STAINED_GLASS_PANE: {buy: 1.8, sell: 0.45}
+  MAGENTA_STAINED_GLASS_PANE: {buy: 1.75, sell: 0.42}
+  PINK_STAINED_GLASS_PANE: {buy: 1.75, sell: 0.42}

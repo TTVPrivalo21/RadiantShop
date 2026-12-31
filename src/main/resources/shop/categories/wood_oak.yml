@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/wood_oak.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#B8945F:#EAD7B0><bold>Roble</bold></gradient>"
+icon: OAK_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 10
+enabled: true
+
+items:
+  OAK_LOG: {buy: 8, sell: 2}
+  STRIPPED_OAK_LOG: {buy: 8, sell: 2}
+  OAK_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_OAK_WOOD: {buy: 11.5, sell: 2.72}
+  OAK_PLANKS: {buy: 2, sell: 0.5}
+  OAK_STAIRS: {buy: 3.3, sell: 0.76}
+  OAK_SLAB: {buy: 1.1, sell: 0.25}
+  OAK_FENCE: {buy: 3.6, sell: 0.85}
+  OAK_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  OAK_DOOR: {buy: 4.3, sell: 1.02}
+  OAK_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  OAK_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  OAK_BUTTON: {buy: 2, sell: 0.5}
+  OAK_SIGN: {buy: 4.7, sell: 1.1}
+  OAK_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  OAK_SHELF: {buy: 8.6, sell: 2.04}
+  OAK_BOAT: {buy: 11, sell: 2.55}
+  OAK_CHEST_BOAT: {buy: 28, sell: 7}

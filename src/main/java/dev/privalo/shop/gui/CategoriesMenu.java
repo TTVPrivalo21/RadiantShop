@@ -46,6 +46,7 @@ public final class CategoriesMenu extends Menu {
                 plugin.msg().send(viewer, "category-failed", "category", Text.escape(text));
             }
         }, this::open));
+        button(46, "category-arrange", click -> new LayoutMenu(plugin, viewer, "", 0).open());
         button(50, "back", click -> new AdminMenu(plugin, viewer).open());
     }
 }

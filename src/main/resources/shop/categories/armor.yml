@@ -1,0 +1,69 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/armor.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#60A5FA:#DBEAFE><bold>Armaduras</bold></gradient>"
+icon: DIAMOND_CHESTPLATE
+description:
+  - "<gray>Para ti, tu caballo y tu lobo."
+parent: tools
+order: 30
+enabled: true
+
+items:
+  LEATHER_HELMET: {buy: 86, sell: 10.32}
+  LEATHER_CHESTPLATE: {buy: 137, sell: 16.44}
+  LEATHER_LEGGINGS: {buy: 120, sell: 14.4}
+  LEATHER_BOOTS: {buy: 69, sell: 8.28}
+  COPPER_HELMET: {buy: 37.5, sell: 4.5}
+  COPPER_CHESTPLATE: {buy: 60, sell: 7.2}
+  COPPER_LEGGINGS: {buy: 53, sell: 6.36}
+  COPPER_BOOTS: {buy: 30, sell: 3.6}
+  CHAINMAIL_HELMET: {buy: 190}
+  CHAINMAIL_CHESTPLATE: {buy: 300}
+  CHAINMAIL_LEGGINGS: {buy: 260}
+  CHAINMAIL_BOOTS: {buy: 150}
+  IRON_HELMET: {buy: 170, sell: 20.4}
+  IRON_CHESTPLATE: {buy: 270, sell: 32.4}
+  IRON_LEGGINGS: {buy: 235, sell: 28.2}
+  IRON_BOOTS: {buy: 135, sell: 16.2}
+  GOLDEN_HELMET: {buy: 285, sell: 34.2}
+  GOLDEN_CHESTPLATE: {buy: 455, sell: 54.6}
+  GOLDEN_LEGGINGS: {buy: 400, sell: 48}
+  GOLDEN_BOOTS: {buy: 230, sell: 27.6}
+  DIAMOND_HELMET: {buy: 1700, sell: 170}
+  DIAMOND_CHESTPLATE: {buy: 2700, sell: 270}
+  DIAMOND_LEGGINGS: {buy: 2400, sell: 240}
+  DIAMOND_BOOTS: {buy: 1400, sell: 140}
+  NETHERITE_HELMET: {buy: 14850, dynamic: false}
+  NETHERITE_CHESTPLATE: {buy: 15900, dynamic: false}
+  NETHERITE_LEGGINGS: {buy: 15550, dynamic: false}
+  NETHERITE_BOOTS: {buy: 14500, dynamic: false}
+  TURTLE_HELMET: {buy: 1340, sell: 134}
+  WOLF_ARMOR: {buy: 1160, sell: 116}
+  LEATHER_HORSE_ARMOR: {buy: 120, sell: 28.56}
+  COPPER_HORSE_ARMOR: {buy: 350}
+  IRON_HORSE_ARMOR: {buy: 700}
+  GOLDEN_HORSE_ARMOR: {buy: 900}
+  DIAMOND_HORSE_ARMOR: {buy: 3200}
+  COPPER_NAUTILUS_ARMOR: {buy: 350}
+  IRON_NAUTILUS_ARMOR: {buy: 700}
+  GOLDEN_NAUTILUS_ARMOR: {buy: 900}
+  DIAMOND_NAUTILUS_ARMOR: {buy: 3200}
+  WHITE_HARNESS: {buy: 86}
+  LIGHT_GRAY_HARNESS: {buy: 90}
+  GRAY_HARNESS: {buy: 91}
+  BLACK_HARNESS: {buy: 95}
+  BROWN_HARNESS: {buy: 95}
+  RED_HARNESS: {buy: 89}
+  ORANGE_HARNESS: {buy: 89}
+  YELLOW_HARNESS: {buy: 89}
+  LIME_HARNESS: {buy: 90}
+  GREEN_HARNESS: {buy: 91}
+  CYAN_HARNESS: {buy: 91}
+  LIGHT_BLUE_HARNESS: {buy: 90}
+  BLUE_HARNESS: {buy: 91}
+  PURPLE_HARNESS: {buy: 90}
+  MAGENTA_HARNESS: {buy: 89}
+  PINK_HARNESS: {buy: 88}

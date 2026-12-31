@@ -6,10 +6,10 @@
 name: "<gradient:#FB923C:#FED7AA><bold>Comida</bold></gradient>"
 icon: COOKED_BEEF
 description:
-  - "<gray>Para no quedarte sin fuerzas."
-order: 30
+  - "<gray>Para no pasar hambre en ninguna aventura."
+slot: 22
+order: 90
 enabled: true
-permission: ""
 
 items:
   BREAD: {buy: 25, sell: 6.25}
@@ -31,11 +31,15 @@ items:
   TROPICAL_FISH: {buy: 16, sell: 4}
   PUFFERFISH: {buy: 20, sell: 5}
   COOKIE: {buy: 3, sell: 0.75}
+  CAKE: {buy: 150, sell: 9.69}
   PUMPKIN_PIE: {buy: 23, sell: 5.75}
   MUSHROOM_STEW: {buy: 19, sell: 4.75}
+  RABBIT_STEW: {buy: 40.5, sell: 9.84}
   BEETROOT_SOUP: {buy: 40, sell: 10}
-  DRIED_KELP: {buy: 3, sell: 0.75}
+  DRIED_KELP: {buy: 3, sell: 0.69}
+  DRIED_KELP_BLOCK: {buy: 29, sell: 6.24}
   HONEY_BOTTLE: {buy: 24, sell: 6}
+  GLISTERING_MELON_SLICE: {buy: 53, sell: 13.25}
   GOLDEN_CARROT: {buy: 66, sell: 16.5}
   GOLDEN_APPLE: {buy: 520, sell: 130}
   ENCHANTED_GOLDEN_APPLE: {buy: 20000}

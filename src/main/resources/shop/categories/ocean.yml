@@ -1,0 +1,58 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/ocean.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#22D3EE:#A5F3FC><bold>Océano</bold></gradient>"
+icon: PRISMARINE_BRICKS
+description:
+  - "<gray>Prismarina, corales y vida marina."
+parent: blocks
+order: 70
+enabled: true
+
+items:
+  PRISMARINE: {buy: 69, sell: 16.32}
+  PRISMARINE_STAIRS: {buy: 69, sell: 16.32}
+  PRISMARINE_SLAB: {buy: 34.5, sell: 8.16}
+  PRISMARINE_WALL: {buy: 69, sell: 16.32}
+  PRISMARINE_BRICKS: {buy: 155, sell: 36.72}
+  PRISMARINE_BRICK_STAIRS: {buy: 155, sell: 36.72}
+  PRISMARINE_BRICK_SLAB: {buy: 78, sell: 18.36}
+  DARK_PRISMARINE: {buy: 146, sell: 34.8}
+  DARK_PRISMARINE_STAIRS: {buy: 146, sell: 34.8}
+  DARK_PRISMARINE_SLAB: {buy: 73, sell: 17.4}
+  SEA_PICKLE: {buy: 10, sell: 2.5}
+  SEAGRASS: {buy: 3, sell: 0.75}
+  TUBE_CORAL_BLOCK: {buy: 20, sell: 5}
+  BRAIN_CORAL_BLOCK: {buy: 20, sell: 5}
+  BUBBLE_CORAL_BLOCK: {buy: 20, sell: 5}
+  FIRE_CORAL_BLOCK: {buy: 20, sell: 5}
+  HORN_CORAL_BLOCK: {buy: 20, sell: 5}
+  TUBE_CORAL: {buy: 14, sell: 3.5}
+  BRAIN_CORAL: {buy: 14, sell: 3.5}
+  BUBBLE_CORAL: {buy: 14, sell: 3.5}
+  FIRE_CORAL: {buy: 14, sell: 3.5}
+  HORN_CORAL: {buy: 14, sell: 3.5}
+  TUBE_CORAL_FAN: {buy: 12, sell: 3}
+  BRAIN_CORAL_FAN: {buy: 12, sell: 3}
+  BUBBLE_CORAL_FAN: {buy: 12, sell: 3}
+  FIRE_CORAL_FAN: {buy: 12, sell: 3}
+  HORN_CORAL_FAN: {buy: 12, sell: 3}
+  DEAD_TUBE_CORAL_BLOCK: {buy: 6, sell: 1.5}
+  DEAD_BRAIN_CORAL_BLOCK: {buy: 6, sell: 1.5}
+  DEAD_BUBBLE_CORAL_BLOCK: {buy: 6, sell: 1.5}
+  DEAD_FIRE_CORAL_BLOCK: {buy: 6, sell: 1.5}
+  DEAD_HORN_CORAL_BLOCK: {buy: 6, sell: 1.5}
+  DEAD_TUBE_CORAL: {buy: 4, sell: 1}
+  DEAD_BRAIN_CORAL: {buy: 4, sell: 1}
+  DEAD_BUBBLE_CORAL: {buy: 4, sell: 1}
+  DEAD_FIRE_CORAL: {buy: 4, sell: 1}
+  DEAD_HORN_CORAL: {buy: 4, sell: 1}
+  DEAD_TUBE_CORAL_FAN: {buy: 4, sell: 1}
+  DEAD_BRAIN_CORAL_FAN: {buy: 4, sell: 1}
+  DEAD_BUBBLE_CORAL_FAN: {buy: 4, sell: 1}
+  DEAD_FIRE_CORAL_FAN: {buy: 4, sell: 1}
+  DEAD_HORN_CORAL_FAN: {buy: 4, sell: 1}
+  TURTLE_EGG: {buy: 140, sell: 35}
+  FROGSPAWN: {buy: 120, sell: 30}

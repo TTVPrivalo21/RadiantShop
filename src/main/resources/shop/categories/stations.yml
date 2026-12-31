@@ -1,0 +1,34 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/stations.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A3A3A3:#F5F5F5><bold>Mesas de trabajo</bold></gradient>"
+icon: CRAFTING_TABLE
+description:
+  - "<gray>Hornos, yunques, mesas y pociones."
+parent: tools
+order: 40
+enabled: true
+
+items:
+  CRAFTING_TABLE: {buy: 9, sell: 2.25}
+  FURNACE: {buy: 17, sell: 4.25}
+  BLAST_FURNACE: {buy: 200, sell: 50}
+  SMOKER: {buy: 52, sell: 13}
+  STONECUTTER: {buy: 43, sell: 10.75}
+  ANVIL: {buy: 1100, sell: 275}
+  GRINDSTONE: {buy: 8.5, sell: 2.12}
+  SMITHING_TABLE: {buy: 77, sell: 19.25}
+  LOOM: {buy: 17, sell: 4.25}
+  CARTOGRAPHY_TABLE: {buy: 20, sell: 5}
+  FLETCHING_TABLE: {buy: 19.5, sell: 4.08}
+  BREWING_STAND: {buy: 70, sell: 17.5}
+  ENCHANTING_TABLE: {buy: 970, sell: 242.5}
+  ENDER_CHEST: {buy: 595}
+  LODESTONE: {buy: 57}
+  RESPAWN_ANCHOR: {buy: 685, sell: 163.71}
+  GLASS_BOTTLE: {buy: 3.5, sell: 0.88}
+  BOWL: {buy: 1.6, sell: 0.4}
+  BOOK: {buy: 22, sell: 5.5}
+  WRITABLE_BOOK: {buy: 37.5, sell: 8.92}

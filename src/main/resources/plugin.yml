@@ -33,6 +33,11 @@ commands:
     usage: /shop [categoría]
     aliases: [tienda]
     permission: radiantshop.shop
+  sellgui:
+    description: Mostrador para vender lo que llevas.
+    usage: /sellgui
+    aliases: [vender]
+    permission: radiantshop.shop
   ah:
     description: Casa de subastas.
     usage: /ah help

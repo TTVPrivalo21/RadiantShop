@@ -2,14 +2,21 @@ package dev.privalo.shop.core;
 
 import net.kyori.adventure.text.Component;
 import org.bukkit.Material;
+import org.bukkit.MusicInstrument;
 import org.bukkit.NamespacedKey;
 import org.bukkit.Registry;
 import org.bukkit.configuration.ConfigurationSection;
+import org.bukkit.block.CreatureSpawner;
 import org.bukkit.enchantments.Enchantment;
+import org.bukkit.entity.EntityType;
 import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.BlockStateMeta;
 import org.bukkit.inventory.meta.EnchantmentStorageMeta;
+import org.bukkit.inventory.meta.FireworkMeta;
 import org.bukkit.inventory.meta.ItemMeta;
+import org.bukkit.inventory.meta.MusicInstrumentMeta;
 import org.bukkit.inventory.meta.PotionMeta;
+import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.potion.PotionType;
 
 import java.util.Base64;
@@ -21,7 +28,8 @@ import java.util.Locale;
  *   <li>{@code DIAMOND} or {@code DIAMOND x16}</li>
  *   <li>{@code oraxen:ruby}, {@code radiantitems:kris}, {@code radiantgens:diamond} (optionally {@code x4})</li>
  *   <li>{@code snapshot:<base64>}: any exact item, saved from the hand by the editors</li>
- *   <li>a section with {@code item:} plus {@code amount, name, lore, enchants, glow, unbreakable, custom-model-data, potion}</li>
+ *   <li>a section with {@code item:} plus {@code amount, name, lore, enchants, glow, unbreakable, custom-model-data, potion,
+ *   spawner, instrument, power}</li>
  * </ul>
  * Items of other plugins are resolved when used, so the load order and their reloads do not matter.
  */
@@ -33,6 +41,8 @@ public final class ItemSpec {
     private final int amount;
     private final ConfigurationSection options;
     private ItemStack snapshot;
+    /** Vanilla items never change, so they are built once: comparing an inventory with the whole shop has to be cheap. */
+    private ItemStack built;
 
     private ItemSpec(String reference, ConfigurationSection options) {
         String text = reference == null ? "" : reference.trim();
@@ -109,20 +119,58 @@ public final class ItemSpec {
 
     /** False when it can never work (unknown material, broken snapshot); other plugins' items are checked on use. */
     public boolean valid() {
-        return switch (provider) {
+        return known() && switch (provider) {
             case "minecraft" -> material() != null;
             case "snapshot" -> snapshot != null;
             default -> !id.isEmpty();
         };
     }
 
+    /** False when an option names a potion, enchantment, mob or horn that this Minecraft version does not have. */
+    private boolean known() {
+        if (options == null) {
+            return true;
+        }
+        ConfigurationSection enchants = options.getConfigurationSection("enchants");
+        return (enchants == null || enchants.getKeys(false).stream().allMatch(key -> enchantment(key) != null))
+                && (!options.isString("potion") || potion() != null) && (!options.isString("spawner") || spawner() != null)
+                && (!options.isString("instrument") || instrument() != null);
+    }
+
+    private PotionType potion() {
+        NamespacedKey key = NamespacedKey.fromString(options.getString("potion", "").toLowerCase(Locale.ROOT));
+        return key == null ? null : Registry.POTION.get(key);
+    }
+
+    private MusicInstrument instrument() {
+        NamespacedKey key = NamespacedKey.fromString(options.getString("instrument", "").toLowerCase(Locale.ROOT));
+        return key == null ? null : Registry.INSTRUMENT.get(key);
+    }
+
+    /** The mob of a spawner, or null. */
+    public EntityType spawner() {
+        if (options == null || !options.isString("spawner")) {
+            return null;
+        }
+        NamespacedKey key = NamespacedKey.fromString(options.getString("spawner", "").toLowerCase(Locale.ROOT));
+        EntityType type = key == null ? null : Registry.ENTITY_TYPE.get(key);
+        return type == null || !type.isSpawnable() ? null : type;
+    }
+
     public Material material() {
         Material material = Material.matchMaterial(id);
+        if (material == null && (id.equalsIgnoreCase("CHAIN") || id.equalsIgnoreCase("IRON_CHAIN"))) {
+            // Renamed by Minecraft 1.21.9.
+            material = Material.matchMaterial(id.equalsIgnoreCase("CHAIN") ? "IRON_CHAIN" : "CHAIN");
+        }
         return material == null || material.isAir() || !material.isItem() ? null : material;
     }
 
     /** A new stack of one unit, or null when the item is not available. */
     public ItemStack unit() {
+        if (built != null) {
+            return built.clone();
+        }
         ItemStack stack = switch (provider) {
             case "minecraft" -> material() == null ? null : new ItemStack(material());
             case "snapshot" -> snapshot == null ? null : snapshot.clone();
@@ -132,6 +180,9 @@ public final class ItemSpec {
             stack.setAmount(1);
             if (options != null) {
                 apply(stack);
+            }
+            if (provider.equals("minecraft") || provider.equals("snapshot")) {
+                built = stack.clone();
             }
         }
         return stack;
@@ -208,12 +259,20 @@ public final class ItemSpec {
         if (options.isInt("custom-model-data")) {
             meta.setCustomModelData(options.getInt("custom-model-data"));
         }
-        if (meta instanceof PotionMeta potion && options.getString("potion") != null) {
-            NamespacedKey key = NamespacedKey.fromString(options.getString("potion", "").toLowerCase(Locale.ROOT));
-            PotionType type = key == null ? null : Registry.POTION.get(key);
-            if (type != null) {
-                potion.setBasePotionType(type);
-            }
+        if (meta instanceof PotionMeta potion && options.isString("potion") && potion() != null) {
+            potion.setBasePotionType(potion());
+        }
+        if (meta instanceof MusicInstrumentMeta horn && options.isString("instrument") && instrument() != null) {
+            horn.setInstrument(instrument());
+        }
+        if (meta instanceof FireworkMeta rocket && options.isInt("power")) {
+            rocket.setPower(Math.max(0, Math.min(127, options.getInt("power"))));
+        }
+        EntityType mob = spawner();
+        if (mob != null && meta instanceof BlockStateMeta block && block.getBlockState() instanceof CreatureSpawner spawner) {
+            spawner.setSpawnedType(mob);
+            block.setBlockState(spawner);
+            block.getPersistentDataContainer().set(Spawners.TYPE, PersistentDataType.STRING, mob.getKey().toString());
         }
         stack.setItemMeta(meta);
     }

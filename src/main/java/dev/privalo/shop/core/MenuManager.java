@@ -72,6 +72,7 @@ public final class MenuManager implements Listener {
         }
         boolean own = slot >= event.getView().getTopInventory().getSize();
         ItemStack clicked = own && event.getCurrentItem() != null ? event.getCurrentItem().clone() : null;
+        int index = event.getSlot();
         ClickType type = event.getClick();
         if (type == ClickType.DOUBLE_CLICK || type == ClickType.NUMBER_KEY || type == ClickType.CONTROL_DROP
                 || type == ClickType.SWAP_OFFHAND || type == ClickType.CREATIVE) {
@@ -88,7 +89,7 @@ public final class MenuManager implements Listener {
                 if (!own) {
                     menu.click(slot, type);
                 } else if (clicked != null && !clicked.isEmpty()) {
-                    menu.clickOwn(clicked, type);
+                    menu.clickOwn(index, clicked, type);
                 }
             }
         });

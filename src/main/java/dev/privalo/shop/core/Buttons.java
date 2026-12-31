@@ -21,16 +21,13 @@ public final class Buttons {
         this.plugin = plugin;
     }
 
-    public ItemStack filler() {
-        return pane("filler", Material.GRAY_STAINED_GLASS_PANE);
-    }
-
-    public ItemStack innerFiller() {
-        return pane("inner-filler", Material.BLACK_STAINED_GLASS_PANE);
-    }
-
-    private ItemStack pane(String key, Material fallback) {
-        ItemStack item = icon(plugin.guiConfig().getString(key), fallback);
+    /** Background of a layout: 'a' filler, 'b' accent-filler, a space is an empty slot and anything else inner-filler. */
+    ItemStack pane(char symbol, String background) {
+        if (symbol == ' ') {
+            return null;
+        }
+        String key = symbol == 'a' ? "filler" : symbol == 'b' ? "accent-filler" : "inner-filler";
+        ItemStack item = icon(background != null && key.equals("inner-filler") ? background : plugin.guiConfig().getString(key), Material.GRAY_STAINED_GLASS_PANE);
         ItemMeta meta = item.getItemMeta();
         meta.displayName(Component.text(" "));
         meta.setHideTooltip(true);

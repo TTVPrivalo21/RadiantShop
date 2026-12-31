@@ -14,6 +14,7 @@ import dev.privalo.shop.command.OrderCommand;
 import dev.privalo.shop.command.ShopCommand;
 import dev.privalo.shop.core.CustomItems;
 import dev.privalo.shop.core.RadiantPlugin;
+import dev.privalo.shop.core.Spawners;
 import dev.privalo.shop.core.VaultHook;
 import dev.privalo.shop.data.Mailbox;
 import dev.privalo.shop.data.Store;
@@ -60,6 +61,11 @@ public final class RadiantShop extends RadiantPlugin implements Listener {
     private Orders orders;
 
     @Override
+    protected String[] openSections() {
+        return new String[]{"shop.ranks"};
+    }
+
+    @Override
     public void onEnable() {
         startCore();
         try {
@@ -78,11 +84,14 @@ public final class RadiantShop extends RadiantPlugin implements Listener {
         auctions = new Auctions(this, store);
         orders = new Orders(this, store);
         getServer().getPluginManager().registerEvents(this, this);
+        getServer().getPluginManager().registerEvents(new Spawners(this), this);
         MoneyCommands money = new MoneyCommands(this);
         for (String name : MONEY_COMMANDS) {
             command(name, money);
         }
-        command("shop", new ShopCommand(this));
+        ShopCommand shopCommand = new ShopCommand(this);
+        command("shop", shopCommand);
+        command("sellgui", shopCommand);
         command("ah", new AuctionCommand(this));
         command("orders", new OrderCommand(this));
         command("rshop", new MainCommand(this));

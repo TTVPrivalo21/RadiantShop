@@ -1,0 +1,47 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/beds.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F472B6:#FCE7F3><bold>Camas y cojines</bold></gradient>"
+icon: PINK_BED
+description:
+  - "<gray>Camas y cojines de todos los colores."
+parent: colors
+order: 60
+enabled: true
+
+items:
+  WHITE_BED: {buy: 88, sell: 22}
+  LIGHT_GRAY_BED: {buy: 88, sell: 22}
+  GRAY_BED: {buy: 89, sell: 22.25}
+  BLACK_BED: {buy: 93, sell: 23.25}
+  BROWN_BED: {buy: 93, sell: 23.25}
+  RED_BED: {buy: 87, sell: 21.75}
+  ORANGE_BED: {buy: 87, sell: 21.75}
+  YELLOW_BED: {buy: 87, sell: 21.75}
+  LIME_BED: {buy: 88, sell: 22}
+  GREEN_BED: {buy: 89, sell: 22.25}
+  CYAN_BED: {buy: 89, sell: 22.25}
+  LIGHT_BLUE_BED: {buy: 88, sell: 22}
+  BLUE_BED: {buy: 89, sell: 22.25}
+  PURPLE_BED: {buy: 88, sell: 22}
+  MAGENTA_BED: {buy: 87, sell: 21.75}
+  PINK_BED: {buy: 86, sell: 21.5}
+  WHITE_CUSHION: {buy: 39, sell: 9.56}
+  LIGHT_GRAY_CUSHION: {buy: 42.5, sell: 10.58}
+  GRAY_CUSHION: {buy: 44, sell: 10.95}
+  BLACK_CUSHION: {buy: 47.5, sell: 11.72}
+  BROWN_CUSHION: {buy: 47.5, sell: 11.72}
+  RED_CUSHION: {buy: 41.5, sell: 10.19}
+  ORANGE_CUSHION: {buy: 41.5, sell: 10.32}
+  YELLOW_CUSHION: {buy: 41.5, sell: 10.19}
+  LIME_CUSHION: {buy: 42.5, sell: 10.58}
+  GREEN_CUSHION: {buy: 44, sell: 10.83}
+  CYAN_CUSHION: {buy: 44, sell: 10.95}
+  LIGHT_BLUE_CUSHION: {buy: 42.5, sell: 10.58}
+  BLUE_CUSHION: {buy: 44, sell: 10.95}
+  PURPLE_CUSHION: {buy: 43, sell: 10.58}
+  MAGENTA_CUSHION: {buy: 41.5, sell: 10.19}
+  PINK_CUSHION: {buy: 41, sell: 10.19}
+  STRAW_BED: {buy: 58, sell: 14.5}

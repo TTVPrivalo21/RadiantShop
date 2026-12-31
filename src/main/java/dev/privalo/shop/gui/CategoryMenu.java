@@ -16,6 +16,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
 import org.bukkit.inventory.ItemStack;
 
+import java.util.Locale;
 import java.util.function.Consumer;
 
 /** Editor of one category. Every change is written to its file at once; click an item of your own inventory to add it. */
@@ -69,6 +70,21 @@ public final class CategoryMenu extends Menu {
                 edit(yaml -> yaml.set("icon", reference));
             }
         });
+        button(2, "category-arrange", click -> new LayoutMenu(plugin, viewer, id, 0).open());
+        button(3, "category-rows", click -> edit(yaml -> yaml.set("rows", category.rows() == 0 ? 3 : category.rows() == 6 ? null : category.rows() + 1)),
+                "rows", category.rows() == 0 ? plugin.msg().gui("texts.automatic") : String.valueOf(category.rows()));
+        button(5, "category-parent", click -> plugin.input().ask(viewer, plugin.msg().raw("ask-parent"), text -> {
+            String parent = text.toLowerCase(Locale.ROOT).trim();
+            if (parent.equals("-") || !parent.equals(id) && plugin.shop().category(parent) != null) {
+                edit(yaml -> {
+                    yaml.set("parent", parent.equals("-") ? null : parent);
+                    yaml.set("slot", null);
+                });
+            } else {
+                plugin.msg().send(viewer, "unknown-category", "category", Text.escape(text));
+                open();
+            }
+        }, this::open), "category", category.parent().isEmpty() ? "-" : category.parent());
         button(46, category.enabled() ? "category-enabled" : "category-disabled", click -> edit(yaml -> yaml.set("enabled", !category.enabled())));
         button(47, "category-name", click -> plugin.input().ask(viewer, plugin.msg().raw("ask-name"), text -> edit(yaml -> yaml.set("name", text)), this::open));
         button(48, "browse-oraxen", click -> browse("oraxen"));

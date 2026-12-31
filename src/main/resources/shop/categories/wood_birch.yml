@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/wood_birch.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#D7C185:#FFF7DC><bold>Abedul</bold></gradient>"
+icon: BIRCH_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 30
+enabled: true
+
+items:
+  BIRCH_LOG: {buy: 8, sell: 2}
+  STRIPPED_BIRCH_LOG: {buy: 8, sell: 2}
+  BIRCH_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_BIRCH_WOOD: {buy: 11.5, sell: 2.72}
+  BIRCH_PLANKS: {buy: 2, sell: 0.5}
+  BIRCH_STAIRS: {buy: 3.3, sell: 0.76}
+  BIRCH_SLAB: {buy: 1.1, sell: 0.25}
+  BIRCH_FENCE: {buy: 3.6, sell: 0.85}
+  BIRCH_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  BIRCH_DOOR: {buy: 4.3, sell: 1.02}
+  BIRCH_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  BIRCH_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  BIRCH_BUTTON: {buy: 2.2, sell: 0.51}
+  BIRCH_SIGN: {buy: 4.7, sell: 1.1}
+  BIRCH_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  BIRCH_SHELF: {buy: 8.6, sell: 2.04}
+  BIRCH_BOAT: {buy: 11, sell: 2.55}
+  BIRCH_CHEST_BOAT: {buy: 28, sell: 7}

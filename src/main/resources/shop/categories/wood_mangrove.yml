@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/wood_mangrove.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#8C3A34:#E59A92><bold>Mangle</bold></gradient>"
+icon: MANGROVE_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 70
+enabled: true
+
+items:
+  MANGROVE_LOG: {buy: 8, sell: 2}
+  STRIPPED_MANGROVE_LOG: {buy: 8, sell: 2}
+  MANGROVE_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_MANGROVE_WOOD: {buy: 11.5, sell: 2.72}
+  MANGROVE_PLANKS: {buy: 2, sell: 0.5}
+  MANGROVE_STAIRS: {buy: 3.3, sell: 0.76}
+  MANGROVE_SLAB: {buy: 1.1, sell: 0.25}
+  MANGROVE_FENCE: {buy: 3.6, sell: 0.85}
+  MANGROVE_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  MANGROVE_DOOR: {buy: 4.3, sell: 1.02}
+  MANGROVE_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  MANGROVE_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  MANGROVE_BUTTON: {buy: 2.2, sell: 0.51}
+  MANGROVE_SIGN: {buy: 4.7, sell: 1.1}
+  MANGROVE_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  MANGROVE_SHELF: {buy: 8.6, sell: 2.04}
+  MANGROVE_BOAT: {buy: 11, sell: 2.55}
+  MANGROVE_CHEST_BOAT: {buy: 28, sell: 7}

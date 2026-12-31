@@ -1,0 +1,37 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/weapons.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F87171:#FEE2E2><bold>Armas</bold></gradient>"
+icon: DIAMOND_SWORD
+description:
+  - "<gray>Espadas, lanzas, arcos y flechas."
+parent: tools
+order: 20
+enabled: true
+
+items:
+  WOODEN_SWORD: {buy: 5.4, sell: 0.64}
+  WOODEN_SPEAR: {buy: 4.3, sell: 0.51}
+  STONE_SWORD: {buy: 5.4, sell: 0.64}
+  STONE_SPEAR: {buy: 4.3, sell: 0.51}
+  COPPER_SWORD: {buy: 16.5, sell: 1.98}
+  COPPER_SPEAR: {buy: 9.7, sell: 1.16}
+  IRON_SWORD: {buy: 69, sell: 8.28}
+  IRON_SPEAR: {buy: 33.5, sell: 4.02}
+  GOLDEN_SWORD: {buy: 115, sell: 13.8}
+  GOLDEN_SPEAR: {buy: 59, sell: 7.08}
+  DIAMOND_SWORD: {buy: 680, sell: 68}
+  DIAMOND_SPEAR: {buy: 345, sell: 41.4}
+  NETHERITE_SWORD: {buy: 13850, dynamic: false}
+  NETHERITE_SPEAR: {buy: 13500, dynamic: false}
+  BOW: {buy: 23, sell: 2.76}
+  CROSSBOW: {buy: 70, sell: 8.4}
+  SHIELD: {buy: 47, sell: 5.64}
+  MACE: {buy: 48600, dynamic: false}
+  ARROW: {buy: 3, sell: 0.36}
+  SPECTRAL_ARROW: {buy: 19, sell: 2.28}
+  FIRE_CHARGE: {buy: 19, sell: 4.42}
+  WIND_CHARGE: {buy: 105, sell: 26.25}
+  FIREWORK_ROCKET: {buy: 6.8}

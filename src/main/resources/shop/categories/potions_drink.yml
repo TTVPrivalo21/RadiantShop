@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/potions_drink.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#C084FC:#F5D0FE><bold>Bebibles</bold></gradient>"
+icon: BREWING_STAND
+description:
+  - "<gray>Para tomar."
+parent: potions
+order: 10
+enabled: true
+
+items:
+  pocion_night_vision: {name: "<#F5D0FE>Poción: Visión nocturna", item: {item: POTION, potion: night_vision}, buy: 70}
+  pocion_long_night_vision: {name: "<#F5D0FE>Poción: Visión nocturna (larga)", item: {item: POTION, potion: long_night_vision}, buy: 78}
+  pocion_invisibility: {name: "<#F5D0FE>Poción: Invisibilidad", item: {item: POTION, potion: invisibility}, buy: 80}
+  pocion_long_invisibility: {name: "<#F5D0FE>Poción: Invisibilidad (larga)", item: {item: POTION, potion: long_invisibility}, buy: 88}
+  pocion_leaping: {name: "<#F5D0FE>Poción: Salto", item: {item: POTION, potion: leaping}, buy: 80}
+  pocion_long_leaping: {name: "<#F5D0FE>Poción: Salto (larga)", item: {item: POTION, potion: long_leaping}, buy: 88}
+  pocion_strong_leaping: {name: "<#F5D0FE>Poción: Salto II", item: {item: POTION, potion: strong_leaping}, buy: 90}
+  pocion_fire_resistance: {name: "<#F5D0FE>Poción: Resistencia al fuego", item: {item: POTION, potion: fire_resistance}, buy: 75}
+  pocion_long_fire_resistance: {name: "<#F5D0FE>Poción: Resistencia al fuego (larga)", item: {item: POTION, potion: long_fire_resistance}, buy: 83}
+  pocion_swiftness: {name: "<#F5D0FE>Poción: Velocidad", item: {item: POTION, potion: swiftness}, buy: 45}
+  pocion_long_swiftness: {name: "<#F5D0FE>Poción: Velocidad (larga)", item: {item: POTION, potion: long_swiftness}, buy: 53}
+  pocion_strong_swiftness: {name: "<#F5D0FE>Poción: Velocidad II", item: {item: POTION, potion: strong_swiftness}, buy: 55}
+  pocion_slowness: {name: "<#F5D0FE>Poción: Lentitud", item: {item: POTION, potion: slowness}, buy: 55}
+  pocion_long_slowness: {name: "<#F5D0FE>Poción: Lentitud (larga)", item: {item: POTION, potion: long_slowness}, buy: 63}
+  pocion_strong_slowness: {name: "<#F5D0FE>Poción: Lentitud IV", item: {item: POTION, potion: strong_slowness}, buy: 65}
+  pocion_water_breathing: {name: "<#F5D0FE>Poción: Respiración acuática", item: {item: POTION, potion: water_breathing}, buy: 60}
+  pocion_long_water_breathing: {name: "<#F5D0FE>Poción: Respiración acuática (larga)", item: {item: POTION, potion: long_water_breathing}, buy: 68}
+  pocion_healing: {name: "<#F5D0FE>Poción: Curación", item: {item: POTION, potion: healing}, buy: 70}
+  pocion_strong_healing: {name: "<#F5D0FE>Poción: Curación II", item: {item: POTION, potion: strong_healing}, buy: 80}
+  pocion_harming: {name: "<#F5D0FE>Poción: Daño", item: {item: POTION, potion: harming}, buy: 75}
+  pocion_strong_harming: {name: "<#F5D0FE>Poción: Daño II", item: {item: POTION, potion: strong_harming}, buy: 85}
+  pocion_poison: {name: "<#F5D0FE>Poción: Veneno", item: {item: POTION, potion: poison}, buy: 50}
+  pocion_long_poison: {name: "<#F5D0FE>Poción: Veneno (larga)", item: {item: POTION, potion: long_poison}, buy: 58}
+  pocion_strong_poison: {name: "<#F5D0FE>Poción: Veneno II", item: {item: POTION, potion: strong_poison}, buy: 60}
+  pocion_regeneration: {name: "<#F5D0FE>Poción: Regeneración", item: {item: POTION, potion: regeneration}, buy: 110}
+  pocion_long_regeneration: {name: "<#F5D0FE>Poción: Regeneración (larga)", item: {item: POTION, potion: long_regeneration}, buy: 118}
+  pocion_strong_regeneration: {name: "<#F5D0FE>Poción: Regeneración II", item: {item: POTION, potion: strong_regeneration}, buy: 120}
+  pocion_strength: {name: "<#F5D0FE>Poción: Fuerza", item: {item: POTION, potion: strength}, buy: 65}
+  pocion_long_strength: {name: "<#F5D0FE>Poción: Fuerza (larga)", item: {item: POTION, potion: long_strength}, buy: 73}
+  pocion_strong_strength: {name: "<#F5D0FE>Poción: Fuerza II", item: {item: POTION, potion: strong_strength}, buy: 75}
+  pocion_weakness: {name: "<#F5D0FE>Poción: Debilidad", item: {item: POTION, potion: weakness}, buy: 35}
+  pocion_long_weakness: {name: "<#F5D0FE>Poción: Debilidad (larga)", item: {item: POTION, potion: long_weakness}, buy: 43}
+  pocion_slow_falling: {name: "<#F5D0FE>Poción: Caída lenta", item: {item: POTION, potion: slow_falling}, buy: 95}
+  pocion_long_slow_falling: {name: "<#F5D0FE>Poción: Caída lenta (larga)", item: {item: POTION, potion: long_slow_falling}, buy: 103}
+  pocion_turtle_master: {name: "<#F5D0FE>Poción: Maestro tortuga", item: {item: POTION, potion: turtle_master}, buy: 250}
+  pocion_long_turtle_master: {name: "<#F5D0FE>Poción: Maestro tortuga (larga)", item: {item: POTION, potion: long_turtle_master}, buy: 258}
+  pocion_strong_turtle_master: {name: "<#F5D0FE>Poción: Maestro tortuga II", item: {item: POTION, potion: strong_turtle_master}, buy: 260}
+  pocion_wind_charged: {name: "<#F5D0FE>Poción: Carga de viento", item: {item: POTION, potion: wind_charged}, buy: 250}
+  pocion_weaving: {name: "<#F5D0FE>Poción: Tejido", item: {item: POTION, potion: weaving}, buy: 60}
+  pocion_oozing: {name: "<#F5D0FE>Poción: Supuración", item: {item: POTION, potion: oozing}, buy: 60}
+  pocion_infested: {name: "<#F5D0FE>Poción: Infestación", item: {item: POTION, potion: infested}, buy: 60}

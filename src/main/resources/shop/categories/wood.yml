@@ -1,0 +1,14 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/wood.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#B45309:#FDE68A><bold>Madera</bold></gradient>"
+icon: OAK_LOG
+description:
+  - "<gray>Todas las maderas, con todo lo que se fabrica."
+slot: 12
+order: 20
+enabled: true
+
+items: {}

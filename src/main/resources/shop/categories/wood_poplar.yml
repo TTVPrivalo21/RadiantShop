@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/wood_poplar.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#EAB308:#FEF9C3><bold>Álamo</bold></gradient>"
+icon: POPLAR_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 100
+enabled: true
+
+items:
+  POPLAR_LOG: {buy: 8, sell: 2}
+  STRIPPED_POPLAR_LOG: {buy: 8, sell: 2}
+  POPLAR_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_POPLAR_WOOD: {buy: 11.5, sell: 2.72}
+  POPLAR_PLANKS: {buy: 2.2, sell: 0.51}
+  POPLAR_STAIRS: {buy: 3.3, sell: 0.76}
+  POPLAR_SLAB: {buy: 1.1, sell: 0.25}
+  POPLAR_FENCE: {buy: 3.6, sell: 0.85}
+  POPLAR_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  POPLAR_DOOR: {buy: 4.3, sell: 1.02}
+  POPLAR_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  POPLAR_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  POPLAR_BUTTON: {buy: 2.2, sell: 0.51}
+  POPLAR_SIGN: {buy: 4.7, sell: 1.1}
+  POPLAR_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  POPLAR_SHELF: {buy: 8.6, sell: 2.04}
+  POPLAR_BOAT: {buy: 11, sell: 2.55}
+  POPLAR_CHEST_BOAT: {buy: 28, sell: 7}

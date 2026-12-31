@@ -1,0 +1,40 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/terrain.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A16207:#FDE68A><bold>Tierra y hielo</bold></gradient>"
+icon: GRASS_BLOCK
+description:
+  - "<gray>Tierra, arena, musgo, nieve y hielo."
+parent: blocks
+order: 40
+enabled: true
+
+items:
+  DIRT: {buy: 1, sell: 0.25}
+  COARSE_DIRT: {buy: 2, sell: 0.5}
+  ROOTED_DIRT: {buy: 4, sell: 1}
+  GRASS_BLOCK: {buy: 6, sell: 1.5}
+  PODZOL: {buy: 8, sell: 2}
+  MYCELIUM: {buy: 12, sell: 3}
+  MUD: {buy: 2, sell: 0.5}
+  SAND: {buy: 3, sell: 0.75}
+  RED_SAND: {buy: 4, sell: 1}
+  GRAVEL: {buy: 3, sell: 0.75}
+  CLAY: {buy: 13, sell: 3.25}
+  MOSS_BLOCK: {buy: 12, sell: 3}
+  MOSS_CARPET: {buy: 8.6, sell: 2.04}
+  PALE_MOSS_BLOCK: {buy: 14, sell: 3.5}
+  PALE_MOSS_CARPET: {buy: 10, sell: 2.38}
+  SNOWBALL: {buy: 1, sell: 0.25}
+  SNOW: {buy: 2.2, sell: 0.51}
+  SNOW_BLOCK: {buy: 4, sell: 1}
+  ICE: {buy: 8, sell: 2}
+  PACKED_ICE: {buy: 76, sell: 19}
+  BLUE_ICE: {buy: 730, sell: 182}
+  OBSIDIAN: {buy: 60, sell: 6}
+  CRYING_OBSIDIAN: {buy: 90, sell: 22.5}
+  BONE_BLOCK: {buy: 17, sell: 4.25}
+  SCULK: {buy: 20, sell: 5}
+  SCULK_VEIN: {buy: 6, sell: 1.5}

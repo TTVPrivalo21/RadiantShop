@@ -1,0 +1,33 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/templates.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#5EEAD4:#CCFBF1><bold>Plantillas de herrería</bold></gradient>"
+icon: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+description:
+  - "<gray>Mejora de netherita y adornos de armadura."
+parent: tools
+order: 60
+enabled: true
+
+items:
+  NETHERITE_UPGRADE_SMITHING_TEMPLATE: {buy: 14000, dynamic: false}
+  BOLT_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 9000, dynamic: false}
+  COAST_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  DUNE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  EYE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 9000, dynamic: false}
+  FLOW_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 9000, dynamic: false}
+  HOST_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  RAISER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  RIB_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 30000, dynamic: false}
+  SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 12000, dynamic: false}
+  TIDE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  VEX_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 10000, dynamic: false}
+  WARD_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 12000, dynamic: false}
+  WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}
+  WILD_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 6500, dynamic: false}

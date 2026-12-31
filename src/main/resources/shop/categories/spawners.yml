@@ -1,0 +1,46 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/spawners.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FB7185:#FDA4AF><bold>Generadores</bold></gradient>"
+icon: SPAWNER
+description:
+  - "<gray>Guardan su criatura al colocarlos."
+slot: 32
+order: 160
+enabled: true
+
+items:
+  generador_pig: {name: "<#FDA4AF>Generador de cerdos", item: {item: SPAWNER, spawner: pig, name: "<#FDA4AF>Generador de cerdos"}, buy: 40000, dynamic: false}
+  generador_cow: {name: "<#FDA4AF>Generador de vacas", item: {item: SPAWNER, spawner: cow, name: "<#FDA4AF>Generador de vacas"}, buy: 55000, dynamic: false}
+  generador_sheep: {name: "<#FDA4AF>Generador de ovejas", item: {item: SPAWNER, spawner: sheep, name: "<#FDA4AF>Generador de ovejas"}, buy: 50000, dynamic: false}
+  generador_chicken: {name: "<#FDA4AF>Generador de gallinas", item: {item: SPAWNER, spawner: chicken, name: "<#FDA4AF>Generador de gallinas"}, buy: 35000, dynamic: false}
+  generador_rabbit: {name: "<#FDA4AF>Generador de conejos", item: {item: SPAWNER, spawner: rabbit, name: "<#FDA4AF>Generador de conejos"}, buy: 40000, dynamic: false}
+  generador_mooshroom: {name: "<#FDA4AF>Generador de champivacas", item: {item: SPAWNER, spawner: mooshroom, name: "<#FDA4AF>Generador de champivacas"}, buy: 70000, dynamic: false}
+  generador_goat: {name: "<#FDA4AF>Generador de cabras", item: {item: SPAWNER, spawner: goat, name: "<#FDA4AF>Generador de cabras"}, buy: 45000, dynamic: false}
+  generador_squid: {name: "<#FDA4AF>Generador de calamares", item: {item: SPAWNER, spawner: squid, name: "<#FDA4AF>Generador de calamares"}, buy: 45000, dynamic: false}
+  generador_glow_squid: {name: "<#FDA4AF>Generador de calamares brillantes", item: {item: SPAWNER, spawner: glow_squid, name: "<#FDA4AF>Generador de calamares brillantes"}, buy: 60000, dynamic: false}
+  generador_turtle: {name: "<#FDA4AF>Generador de tortugas", item: {item: SPAWNER, spawner: turtle, name: "<#FDA4AF>Generador de tortugas"}, buy: 120000, dynamic: false}
+  generador_zombie: {name: "<#FDA4AF>Generador de zombis", item: {item: SPAWNER, spawner: zombie, name: "<#FDA4AF>Generador de zombis"}, buy: 70000, dynamic: false}
+  generador_husk: {name: "<#FDA4AF>Generador de zombis momificados", item: {item: SPAWNER, spawner: husk, name: "<#FDA4AF>Generador de zombis momificados"}, buy: 75000, dynamic: false}
+  generador_drowned: {name: "<#FDA4AF>Generador de ahogados", item: {item: SPAWNER, spawner: drowned, name: "<#FDA4AF>Generador de ahogados"}, buy: 110000, dynamic: false}
+  generador_skeleton: {name: "<#FDA4AF>Generador de esqueletos", item: {item: SPAWNER, spawner: skeleton, name: "<#FDA4AF>Generador de esqueletos"}, buy: 85000, dynamic: false}
+  generador_stray: {name: "<#FDA4AF>Generador de esqueletos glaciales", item: {item: SPAWNER, spawner: stray, name: "<#FDA4AF>Generador de esqueletos glaciales"}, buy: 90000, dynamic: false}
+  generador_bogged: {name: "<#FDA4AF>Generador de esqueletos del pantano", item: {item: SPAWNER, spawner: bogged, name: "<#FDA4AF>Generador de esqueletos del pantano"}, buy: 95000, dynamic: false}
+  generador_spider: {name: "<#FDA4AF>Generador de arañas", item: {item: SPAWNER, spawner: spider, name: "<#FDA4AF>Generador de arañas"}, buy: 70000, dynamic: false}
+  generador_cave_spider: {name: "<#FDA4AF>Generador de arañas de cueva", item: {item: SPAWNER, spawner: cave_spider, name: "<#FDA4AF>Generador de arañas de cueva"}, buy: 80000, dynamic: false}
+  generador_silverfish: {name: "<#FDA4AF>Generador de lepismas", item: {item: SPAWNER, spawner: silverfish, name: "<#FDA4AF>Generador de lepismas"}, buy: 50000, dynamic: false}
+  generador_creeper: {name: "<#FDA4AF>Generador de creepers", item: {item: SPAWNER, spawner: creeper, name: "<#FDA4AF>Generador de creepers"}, buy: 130000, dynamic: false}
+  generador_slime: {name: "<#FDA4AF>Generador de slimes", item: {item: SPAWNER, spawner: slime, name: "<#FDA4AF>Generador de slimes"}, buy: 150000, dynamic: false}
+  generador_witch: {name: "<#FDA4AF>Generador de brujas", item: {item: SPAWNER, spawner: witch, name: "<#FDA4AF>Generador de brujas"}, buy: 200000, dynamic: false}
+  generador_phantom: {name: "<#FDA4AF>Generador de fantasmas", item: {item: SPAWNER, spawner: phantom, name: "<#FDA4AF>Generador de fantasmas"}, buy: 190000, dynamic: false}
+  generador_enderman: {name: "<#FDA4AF>Generador de endermans", item: {item: SPAWNER, spawner: enderman, name: "<#FDA4AF>Generador de endermans"}, buy: 220000, dynamic: false}
+  generador_magma_cube: {name: "<#FDA4AF>Generador de cubos de magma", item: {item: SPAWNER, spawner: magma_cube, name: "<#FDA4AF>Generador de cubos de magma"}, buy: 170000, dynamic: false}
+  generador_blaze: {name: "<#FDA4AF>Generador de blazes", item: {item: SPAWNER, spawner: blaze, name: "<#FDA4AF>Generador de blazes"}, buy: 220000, dynamic: false}
+  generador_zombified_piglin: {name: "<#FDA4AF>Generador de piglins zombificados", item: {item: SPAWNER, spawner: zombified_piglin, name: "<#FDA4AF>Generador de piglins zombificados"}, buy: 210000, dynamic: false}
+  generador_hoglin: {name: "<#FDA4AF>Generador de hoglins", item: {item: SPAWNER, spawner: hoglin, name: "<#FDA4AF>Generador de hoglins"}, buy: 150000, dynamic: false}
+  generador_ghast: {name: "<#FDA4AF>Generador de ghasts", item: {item: SPAWNER, spawner: ghast, name: "<#FDA4AF>Generador de ghasts"}, buy: 260000, dynamic: false}
+  generador_wither_skeleton: {name: "<#FDA4AF>Generador de esqueletos del Wither", item: {item: SPAWNER, spawner: wither_skeleton, name: "<#FDA4AF>Generador de esqueletos del Wither"}, buy: 400000, dynamic: false}
+  generador_guardian: {name: "<#FDA4AF>Generador de guardianes", item: {item: SPAWNER, spawner: guardian, name: "<#FDA4AF>Generador de guardianes"}, buy: 300000, dynamic: false}
+  generador_breeze: {name: "<#FDA4AF>Generador de breezes", item: {item: SPAWNER, spawner: breeze, name: "<#FDA4AF>Generador de breezes"}, buy: 450000, dynamic: false}

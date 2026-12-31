@@ -40,6 +40,7 @@ public final class ValidateYaml {
 
     public static void main(String[] args) throws IOException {
         File dir = new File(args[0]);
+        NEWER.addAll(Files.readAllLines(Path.of(args[2])));
         YamlConfiguration plugin = load(dir, "plugin.yml");
         YamlConfiguration config = load(dir, "config.yml");
         YamlConfiguration gui = load(dir, "gui.yml");
@@ -113,6 +114,19 @@ public final class ValidateYaml {
     private static void gui(YamlConfiguration gui, YamlConfiguration lang) {
         material("gui.yml filler", gui.getString("filler"));
         material("gui.yml inner-filler", gui.getString("inner-filler"));
+        material("gui.yml accent-filler", gui.getString("accent-filler"));
+        for (String row : List.of("edge", "second", "middle")) {
+            check(gui.getString("frame." + row, "").matches("[ab -]{9}"), "gui.yml: frame." + row + " debe tener nueve letras a, b, - o espacio");
+        }
+        ConfigurationSection menus = gui.getConfigurationSection("menus");
+        for (String menu : menus == null ? Set.<String>of() : menus.getKeys(false)) {
+            ConfigurationSection slots = menus.getConfigurationSection(menu + ".slots");
+            Set<Integer> used = new HashSet<>();
+            for (String key : slots == null ? Set.<String>of() : slots.getKeys(false)) {
+                check(gui.isConfigurationSection("items." + key), "gui.yml: menus." + menu + ".slots." + key + " no es ningún botón");
+                check(slots.getInt(key) < 0 || used.add(slots.getInt(key)), "gui.yml: menus." + menu + ".slots." + key + " comparte hueco");
+            }
+        }
         sound("gui.yml click-sound", gui.getString("click-sound"));
         ConfigurationSection items = gui.getConfigurationSection("items");
         ConfigurationSection texts = lang.getConfigurationSection("gui.items");
@@ -169,6 +183,9 @@ public final class ValidateYaml {
         }
         return known;
     }
+
+    /** Items newer than the API used to compile: the server skips the ones it does not have. */
+    private static final Set<String> NEWER = new HashSet<>();
 
     private static YamlConfiguration load(File dir, String name) {
         YamlConfiguration yaml = new YamlConfiguration();
@@ -232,7 +249,7 @@ public final class ValidateYaml {
 
     // ── RadiantShop ──
 
-    private static final Set<String> CODE_ONLY = Set.of("custom-model-data", "half-life", "RadiantShop-DB", "min-discount", "max-discount");
+    private static final Set<String> CODE_ONLY = Set.of("custom-model-data", "yyyyMMdd-HHmmss", "half-life", "RadiantShop-DB", "min-discount", "max-discount");
     private static final Set<String> PROVIDERS = Set.of("oraxen", "radiantitems", "radiantgens", "itemsadder", "nexo", "snapshot");
 
     private static void specific(File dir, YamlConfiguration config, YamlConfiguration gui, YamlConfiguration lang, YamlConfiguration plugin) {
@@ -249,6 +266,40 @@ public final class ValidateYaml {
         File[] files = new File(dir, "shop/categories").listFiles();
         check(files != null && files.length > 0, "Falta shop/categories/");
         java.util.Map<String, String> seen = new java.util.HashMap<>();
+        java.util.Map<String, String> places = new java.util.HashMap<>();
+        int total = 0;
+        Set<String> listed = new TreeSet<>();
+        try {
+            listed.addAll(Files.readAllLines(new File(dir, "shop/catalog.txt").toPath()));
+        } catch (IOException ex) {
+            errors.add("Falta shop/catalog.txt");
+        }
+        Set<String> ids = new TreeSet<>();
+        for (File file : files == null ? new File[0] : files) {
+            ids.add(file.getName().replace(".yml", ""));
+            YamlConfiguration yaml = load(dir, "shop/categories/" + file.getName());
+            ConfigurationSection items = yaml.getConfigurationSection("items");
+            total += items == null ? 0 : items.getKeys(false).size();
+            String parent = yaml.getString("parent", "");
+            check(parent.isEmpty() || new File(dir, "shop/categories/" + parent + ".yml").isFile(), file.getName() + ": parent '" + parent + "' no existe");
+            if (yaml.isInt("slot") && yaml.getInt("slot") >= 0) {
+                String before = places.put(parent + "/" + yaml.getInt("slot"), file.getName());
+                check(before == null, file.getName() + ": comparte slot con " + before);
+            }
+            yaml.getStringList("layout").forEach(row -> check(row.matches("[abx -]{9}"), file.getName() + ": layout debe tener nueve letras por fila"));
+        }
+        check(ids.equals(listed), "shop/catalog.txt no coincide con shop/categories/");
+        System.out.println("Catálogo: " + ids.size() + " categorías, " + total + " artículos");
+        for (String key : List.of("left", "right", "shift-left", "shift-right", "drop")) {
+            oneOf(config, "config.yml", "shop.clicks." + key, "BUY", "SELL", "BUY-ONE", "BUY-STACK", "SELL-ONE", "SELL-STACK", "SELL-ALL", "NONE");
+        }
+        bool(config, "config.yml", "shop.selling.shulker-boxes", "shop.selling.damaged.enabled", "shop.spawners.silk-touch", "shop.spawners.change-with-eggs");
+        number(config, "config.yml", 0, 1, "shop.selling.damaged.factor");
+        for (String rank : config.getConfigurationSection("shop.ranks").getKeys(false)) {
+            mini("config.yml shop.ranks." + rank, config.getString("shop.ranks." + rank + ".name", ""));
+            number(config, "config.yml", 0, 90, "shop.ranks." + rank + ".discount");
+            number(config, "config.yml", 0, 500, "shop.ranks." + rank + ".sell-bonus");
+        }
         for (File file : files == null ? new File[0] : files) {
             category(dir, "shop/categories/" + file.getName(), seen);
         }
@@ -266,7 +317,7 @@ public final class ValidateYaml {
         yaml.getStringList("description").forEach(line -> mini(name + " description", line));
         reference(name + " icon", yaml.getString("icon"));
         ConfigurationSection items = yaml.getConfigurationSection("items");
-        check(items != null && !items.getKeys(false).isEmpty(), name + ": sin items");
+        check(items != null, name + ": sin items");
         for (String key : items == null ? Set.<String>of() : items.getKeys(false)) {
             ConfigurationSection item = items.getConfigurationSection(key);
             check(item != null, name + ": " + key + " no es una sección");
@@ -297,7 +348,7 @@ public final class ValidateYaml {
         if (colon > 0 && !name.startsWith("minecraft:")) {
             check(PROVIDERS.contains(name.substring(0, colon)), where + ": proveedor desconocido en '" + text + "'");
         } else {
-            check(Material.matchMaterial(name) != null, where + ": ítem desconocido '" + text + "'");
+            check(Material.matchMaterial(name) != null || NEWER.contains(name), where + ": ítem desconocido '" + text + "'");
         }
     }
 }

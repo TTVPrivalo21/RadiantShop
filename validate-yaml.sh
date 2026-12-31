@@ -26,4 +26,4 @@ done
 mkdir -p "$OUT"
 javac --release 21 -proc:none -encoding UTF-8 -cp "$CP" -d "$(to_native "$OUT")" "$(to_native "$SRC/ValidateYaml.java")"
 
-java -Dstdout.encoding=UTF-8 -cp "$(to_native "$OUT")${SEP}${CP}" ValidateYaml "$(to_native "$PROJ/src/main/resources")" "$(to_native "$PROJ/src/main/java")"
+java -Dstdout.encoding=UTF-8 -cp "$(to_native "$OUT")${SEP}${CP}" ValidateYaml "$(to_native "$PROJ/src/main/resources")" "$(to_native "$PROJ/src/main/java")" "$(to_native "$SRC/newer-items.txt")"

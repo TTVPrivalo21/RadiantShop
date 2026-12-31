@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/wood_spruce.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#7A5A34:#C9A36B><bold>Abeto</bold></gradient>"
+icon: SPRUCE_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 20
+enabled: true
+
+items:
+  SPRUCE_LOG: {buy: 8, sell: 2}
+  STRIPPED_SPRUCE_LOG: {buy: 8, sell: 2}
+  SPRUCE_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_SPRUCE_WOOD: {buy: 11.5, sell: 2.72}
+  SPRUCE_PLANKS: {buy: 2, sell: 0.5}
+  SPRUCE_STAIRS: {buy: 3.3, sell: 0.76}
+  SPRUCE_SLAB: {buy: 1.1, sell: 0.25}
+  SPRUCE_FENCE: {buy: 3.6, sell: 0.85}
+  SPRUCE_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  SPRUCE_DOOR: {buy: 4.3, sell: 1.02}
+  SPRUCE_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  SPRUCE_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  SPRUCE_BUTTON: {buy: 2.2, sell: 0.51}
+  SPRUCE_SIGN: {buy: 4.7, sell: 1.1}
+  SPRUCE_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  SPRUCE_SHELF: {buy: 8.6, sell: 2.04}
+  SPRUCE_BOAT: {buy: 11, sell: 2.55}
+  SPRUCE_CHEST_BOAT: {buy: 28, sell: 7}

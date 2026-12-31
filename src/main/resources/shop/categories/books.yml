@@ -1,0 +1,14 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/books.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A5F3FC:#ECFEFF><bold>Libros encantados</bold></gradient>"
+icon: ENCHANTED_BOOK
+description:
+  - "<gray>Todos los encantamientos, por niveles."
+slot: 30
+order: 140
+enabled: true
+
+items: {}

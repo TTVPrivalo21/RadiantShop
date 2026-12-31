@@ -1,0 +1,37 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/sherds.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#D97706:#FDE68A><bold>Fragmentos de cerámica</bold></gradient>"
+icon: PRIZE_POTTERY_SHERD
+description:
+  - "<gray>Para decorar vasijas."
+parent: decoration
+order: 40
+enabled: true
+
+items:
+  ANGLER_POTTERY_SHERD: {buy: 700}
+  ARCHER_POTTERY_SHERD: {buy: 700}
+  ARMS_UP_POTTERY_SHERD: {buy: 700}
+  BLADE_POTTERY_SHERD: {buy: 700}
+  BREWER_POTTERY_SHERD: {buy: 700}
+  BURN_POTTERY_SHERD: {buy: 700}
+  DANGER_POTTERY_SHERD: {buy: 700}
+  EXPLORER_POTTERY_SHERD: {buy: 700}
+  FLOW_POTTERY_SHERD: {buy: 700}
+  FRIEND_POTTERY_SHERD: {buy: 700}
+  GUSTER_POTTERY_SHERD: {buy: 700}
+  HEARTBREAK_POTTERY_SHERD: {buy: 700}
+  HEART_POTTERY_SHERD: {buy: 700}
+  HOWL_POTTERY_SHERD: {buy: 700}
+  MINER_POTTERY_SHERD: {buy: 700}
+  MOURNER_POTTERY_SHERD: {buy: 700}
+  PLENTY_POTTERY_SHERD: {buy: 700}
+  PRIZE_POTTERY_SHERD: {buy: 700}
+  SCRAPE_POTTERY_SHERD: {buy: 700}
+  SHEAF_POTTERY_SHERD: {buy: 700}
+  SHELTER_POTTERY_SHERD: {buy: 700}
+  SKULL_POTTERY_SHERD: {buy: 700}
+  SNORT_POTTERY_SHERD: {buy: 700}

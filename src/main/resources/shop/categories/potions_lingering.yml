@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║     RadiantShop — shop/categories/potions_lingering.yml      ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A78BFA:#DDD6FE><bold>Persistentes</bold></gradient>"
+icon: DRAGON_BREATH
+description:
+  - "<gray>Dejan una nube."
+parent: potions
+order: 30
+enabled: true
+
+items:
+  persistente_night_vision: {name: "<#F5D0FE>Persistente: Visión nocturna", item: {item: LINGERING_POTION, potion: night_vision}, buy: 350}
+  persistente_long_night_vision: {name: "<#F5D0FE>Persistente: Visión nocturna (larga)", item: {item: LINGERING_POTION, potion: long_night_vision}, buy: 358}
+  persistente_invisibility: {name: "<#F5D0FE>Persistente: Invisibilidad", item: {item: LINGERING_POTION, potion: invisibility}, buy: 360}
+  persistente_long_invisibility: {name: "<#F5D0FE>Persistente: Invisibilidad (larga)", item: {item: LINGERING_POTION, potion: long_invisibility}, buy: 368}
+  persistente_leaping: {name: "<#F5D0FE>Persistente: Salto", item: {item: LINGERING_POTION, potion: leaping}, buy: 360}
+  persistente_long_leaping: {name: "<#F5D0FE>Persistente: Salto (larga)", item: {item: LINGERING_POTION, potion: long_leaping}, buy: 368}
+  persistente_strong_leaping: {name: "<#F5D0FE>Persistente: Salto II", item: {item: LINGERING_POTION, potion: strong_leaping}, buy: 370}
+  persistente_fire_resistance: {name: "<#F5D0FE>Persistente: Resistencia al fuego", item: {item: LINGERING_POTION, potion: fire_resistance}, buy: 355}
+  persistente_long_fire_resistance: {name: "<#F5D0FE>Persistente: Resistencia al fuego (larga)", item: {item: LINGERING_POTION, potion: long_fire_resistance}, buy: 363}
+  persistente_swiftness: {name: "<#F5D0FE>Persistente: Velocidad", item: {item: LINGERING_POTION, potion: swiftness}, buy: 325}
+  persistente_long_swiftness: {name: "<#F5D0FE>Persistente: Velocidad (larga)", item: {item: LINGERING_POTION, potion: long_swiftness}, buy: 333}
+  persistente_strong_swiftness: {name: "<#F5D0FE>Persistente: Velocidad II", item: {item: LINGERING_POTION, potion: strong_swiftness}, buy: 335}
+  persistente_slowness: {name: "<#F5D0FE>Persistente: Lentitud", item: {item: LINGERING_POTION, potion: slowness}, buy: 335}
+  persistente_long_slowness: {name: "<#F5D0FE>Persistente: Lentitud (larga)", item: {item: LINGERING_POTION, potion: long_slowness}, buy: 343}
+  persistente_strong_slowness: {name: "<#F5D0FE>Persistente: Lentitud IV", item: {item: LINGERING_POTION, potion: strong_slowness}, buy: 345}
+  persistente_water_breathing: {name: "<#F5D0FE>Persistente: Respiración acuática", item: {item: LINGERING_POTION, potion: water_breathing}, buy: 340}
+  persistente_long_water_breathing: {name: "<#F5D0FE>Persistente: Respiración acuática (larga)", item: {item: LINGERING_POTION, potion: long_water_breathing}, buy: 348}
+  persistente_healing: {name: "<#F5D0FE>Persistente: Curación", item: {item: LINGERING_POTION, potion: healing}, buy: 350}
+  persistente_strong_healing: {name: "<#F5D0FE>Persistente: Curación II", item: {item: LINGERING_POTION, potion: strong_healing}, buy: 360}
+  persistente_harming: {name: "<#F5D0FE>Persistente: Daño", item: {item: LINGERING_POTION, potion: harming}, buy: 355}
+  persistente_strong_harming: {name: "<#F5D0FE>Persistente: Daño II", item: {item: LINGERING_POTION, potion: strong_harming}, buy: 365}
+  persistente_poison: {name: "<#F5D0FE>Persistente: Veneno", item: {item: LINGERING_POTION, potion: poison}, buy: 330}
+  persistente_long_poison: {name: "<#F5D0FE>Persistente: Veneno (larga)", item: {item: LINGERING_POTION, potion: long_poison}, buy: 338}
+  persistente_strong_poison: {name: "<#F5D0FE>Persistente: Veneno II", item: {item: LINGERING_POTION, potion: strong_poison}, buy: 340}
+  persistente_regeneration: {name: "<#F5D0FE>Persistente: Regeneración", item: {item: LINGERING_POTION, potion: regeneration}, buy: 390}
+  persistente_long_regeneration: {name: "<#F5D0FE>Persistente: Regeneración (larga)", item: {item: LINGERING_POTION, potion: long_regeneration}, buy: 398}
+  persistente_strong_regeneration: {name: "<#F5D0FE>Persistente: Regeneración II", item: {item: LINGERING_POTION, potion: strong_regeneration}, buy: 400}
+  persistente_strength: {name: "<#F5D0FE>Persistente: Fuerza", item: {item: LINGERING_POTION, potion: strength}, buy: 345}
+  persistente_long_strength: {name: "<#F5D0FE>Persistente: Fuerza (larga)", item: {item: LINGERING_POTION, potion: long_strength}, buy: 353}
+  persistente_strong_strength: {name: "<#F5D0FE>Persistente: Fuerza II", item: {item: LINGERING_POTION, potion: strong_strength}, buy: 355}
+  persistente_weakness: {name: "<#F5D0FE>Persistente: Debilidad", item: {item: LINGERING_POTION, potion: weakness}, buy: 315}
+  persistente_long_weakness: {name: "<#F5D0FE>Persistente: Debilidad (larga)", item: {item: LINGERING_POTION, potion: long_weakness}, buy: 323}
+  persistente_slow_falling: {name: "<#F5D0FE>Persistente: Caída lenta", item: {item: LINGERING_POTION, potion: slow_falling}, buy: 375}
+  persistente_long_slow_falling: {name: "<#F5D0FE>Persistente: Caída lenta (larga)", item: {item: LINGERING_POTION, potion: long_slow_falling}, buy: 383}
+  persistente_turtle_master: {name: "<#F5D0FE>Persistente: Maestro tortuga", item: {item: LINGERING_POTION, potion: turtle_master}, buy: 530}
+  persistente_long_turtle_master: {name: "<#F5D0FE>Persistente: Maestro tortuga (larga)", item: {item: LINGERING_POTION, potion: long_turtle_master}, buy: 538}
+  persistente_strong_turtle_master: {name: "<#F5D0FE>Persistente: Maestro tortuga II", item: {item: LINGERING_POTION, potion: strong_turtle_master}, buy: 540}
+  persistente_wind_charged: {name: "<#F5D0FE>Persistente: Carga de viento", item: {item: LINGERING_POTION, potion: wind_charged}, buy: 530}
+  persistente_weaving: {name: "<#F5D0FE>Persistente: Tejido", item: {item: LINGERING_POTION, potion: weaving}, buy: 340}
+  persistente_oozing: {name: "<#F5D0FE>Persistente: Supuración", item: {item: LINGERING_POTION, potion: oozing}, buy: 340}
+  persistente_infested: {name: "<#F5D0FE>Persistente: Infestación", item: {item: LINGERING_POTION, potion: infested}, buy: 340}

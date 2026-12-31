@@ -7,29 +7,25 @@ name: "<gradient:#2DD4BF:#FBBF24><bold>Especial</bold></gradient>"
 icon: NETHER_STAR
 description:
   - "<gray>Artículos raros que cambian cada día."
-order: 110
+slot: 33
+order: 170
 enabled: true
-permission: ""
 rotation: {slots: 7, every: 24h}
 
 items:
-  ELYTRA: {buy: 90000, dynamic: false}
+  ELYTRA: {buy: 90000, sell: 9000, dynamic: false}
   TOTEM_OF_UNDYING: {buy: 9000, dynamic: false}
   TRIDENT: {buy: 25000, dynamic: false}
   HEART_OF_THE_SEA: {buy: 6000, dynamic: false}
-  WITHER_SKELETON_SKULL: {buy: 12000, dynamic: false}
   DRAGON_BREATH: {buy: 800}
   EXPERIENCE_BOTTLE: {buy: 90}
   SPONGE: {buy: 600}
-  BELL: {buy: 600}
+  WET_SPONGE: {buy: 560, sell: 140}
   BEACON: {buy: 60000, dynamic: false}
   CONDUIT: {buy: 12000, dynamic: false}
-  MUSIC_DISC_PIGSTEP: {buy: 7500, dynamic: false}
-  MUSIC_DISC_OTHERSIDE: {buy: 7500, dynamic: false}
+  NETHER_STAR: {buy: 55000, dynamic: false}
   ECHO_SHARD: {buy: 1200}
   RECOVERY_COMPASS: {buy: 11000, dynamic: false}
-  libro_reparacion: {name: "<#A5F3FC>Libro: Reparación", item: {item: ENCHANTED_BOOK, enchants: {mending: 1}}, buy: 18000, dynamic: false}
-  libro_irrompibilidad: {name: "<#A5F3FC>Libro: Irrompibilidad III", item: {item: ENCHANTED_BOOK, enchants: {unbreaking: 3}}, buy: 7000, dynamic: false}
-  libro_fortuna: {name: "<#A5F3FC>Libro: Fortuna III", item: {item: ENCHANTED_BOOK, enchants: {fortune: 3}}, buy: 12000, dynamic: false}
-  libro_toque: {name: "<#A5F3FC>Libro: Toque de seda", item: {item: ENCHANTED_BOOK, enchants: {silk_touch: 1}}, buy: 9000, dynamic: false}
-  libro_eficiencia: {name: "<#A5F3FC>Libro: Eficiencia V", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 5}}, buy: 12000, dynamic: false}
+  TRIAL_KEY: {buy: 2500, dynamic: false}
+  OMINOUS_TRIAL_KEY: {buy: 6000, dynamic: false}
+  OMINOUS_BOTTLE: {buy: 900}

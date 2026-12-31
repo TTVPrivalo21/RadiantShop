@@ -1,0 +1,74 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/copper_waxed.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FDBA74:#99F6E4><bold>Cobre encerado</bold></gradient>"
+icon: WAXED_CUT_COPPER
+description:
+  - "<gray>El mismo cobre, que ya no se oxida."
+parent: blocks
+order: 60
+enabled: true
+
+items:
+  WAXED_COPPER_BLOCK: {buy: 96, sell: 19}
+  WAXED_CHISELED_COPPER: {buy: 37, sell: 4.25}
+  WAXED_COPPER_GRATE: {buy: 37, sell: 4.25}
+  WAXED_CUT_COPPER: {buy: 37, sell: 4.25}
+  WAXED_CUT_COPPER_STAIRS: {buy: 37, sell: 4.25}
+  WAXED_CUT_COPPER_SLAB: {buy: 28.5, sell: 2.12}
+  WAXED_COPPER_BULB: {buy: 89, sell: 17.25}
+  WAXED_COPPER_DOOR: {buy: 35, sell: 3.75}
+  WAXED_COPPER_TRAPDOOR: {buy: 50, sell: 7.5}
+  WAXED_COPPER_BARS: {buy: 23, sell: 0.72}
+  WAXED_COPPER_CHAIN: {buy: 29.5, sell: 2.3}
+  WAXED_COPPER_LANTERN: {buy: 29.5, sell: 2.32}
+  WAXED_COPPER_CHEST: {buy: 98, sell: 19.5}
+  WAXED_COPPER_GOLEM_STATUE: {buy: 160}
+  WAXED_LIGHTNING_ROD: {buy: 45, sell: 6.25}
+  WAXED_EXPOSED_COPPER: {buy: 100, sell: 19}
+  WAXED_EXPOSED_CHISELED_COPPER: {buy: 38, sell: 4.25}
+  WAXED_EXPOSED_COPPER_GRATE: {buy: 38, sell: 4.25}
+  WAXED_EXPOSED_CUT_COPPER: {buy: 38, sell: 4.25}
+  WAXED_EXPOSED_CUT_COPPER_STAIRS: {buy: 38, sell: 4.25}
+  WAXED_EXPOSED_CUT_COPPER_SLAB: {buy: 29, sell: 2.12}
+  WAXED_EXPOSED_COPPER_BULB: {buy: 93, sell: 17.25}
+  WAXED_EXPOSED_COPPER_DOOR: {buy: 36, sell: 3.75}
+  WAXED_EXPOSED_COPPER_TRAPDOOR: {buy: 52, sell: 7.5}
+  WAXED_EXPOSED_COPPER_BARS: {buy: 23.5, sell: 0.72}
+  WAXED_EXPOSED_COPPER_CHAIN: {buy: 30, sell: 2.3}
+  WAXED_EXPOSED_COPPER_LANTERN: {buy: 30, sell: 2.32}
+  WAXED_EXPOSED_COPPER_CHEST: {buy: 102, sell: 19.5}
+  WAXED_EXPOSED_COPPER_GOLEM_STATUE: {buy: 167}
+  WAXED_EXPOSED_LIGHTNING_ROD: {buy: 46.5, sell: 6.25}
+  WAXED_WEATHERED_COPPER: {buy: 104, sell: 19}
+  WAXED_WEATHERED_CHISELED_COPPER: {buy: 39, sell: 4.25}
+  WAXED_WEATHERED_COPPER_GRATE: {buy: 39, sell: 4.25}
+  WAXED_WEATHERED_CUT_COPPER: {buy: 39, sell: 4.25}
+  WAXED_WEATHERED_CUT_COPPER_STAIRS: {buy: 39, sell: 4.25}
+  WAXED_WEATHERED_CUT_COPPER_SLAB: {buy: 29.5, sell: 2.12}
+  WAXED_WEATHERED_COPPER_BULB: {buy: 96, sell: 17.25}
+  WAXED_WEATHERED_COPPER_DOOR: {buy: 36.5, sell: 3.75}
+  WAXED_WEATHERED_COPPER_TRAPDOOR: {buy: 53, sell: 7.5}
+  WAXED_WEATHERED_COPPER_BARS: {buy: 23.5, sell: 0.72}
+  WAXED_WEATHERED_COPPER_CHAIN: {buy: 30.5, sell: 2.3}
+  WAXED_WEATHERED_COPPER_LANTERN: {buy: 30.5, sell: 2.32}
+  WAXED_WEATHERED_COPPER_CHEST: {buy: 106, sell: 19.5}
+  WAXED_WEATHERED_COPPER_GOLEM_STATUE: {buy: 174}
+  WAXED_WEATHERED_LIGHTNING_ROD: {buy: 47.5, sell: 6.25}
+  WAXED_OXIDIZED_COPPER: {buy: 108, sell: 19}
+  WAXED_OXIDIZED_CHISELED_COPPER: {buy: 40, sell: 4.25}
+  WAXED_OXIDIZED_COPPER_GRATE: {buy: 40, sell: 4.25}
+  WAXED_OXIDIZED_CUT_COPPER: {buy: 40, sell: 4.25}
+  WAXED_OXIDIZED_CUT_COPPER_STAIRS: {buy: 40, sell: 4.25}
+  WAXED_OXIDIZED_CUT_COPPER_SLAB: {buy: 30, sell: 2.12}
+  WAXED_OXIDIZED_COPPER_BULB: {buy: 100, sell: 17.25}
+  WAXED_OXIDIZED_COPPER_DOOR: {buy: 37.5, sell: 3.75}
+  WAXED_OXIDIZED_COPPER_TRAPDOOR: {buy: 55, sell: 7.5}
+  WAXED_OXIDIZED_COPPER_BARS: {buy: 23.5, sell: 0.72}
+  WAXED_OXIDIZED_COPPER_CHAIN: {buy: 31, sell: 2.3}
+  WAXED_OXIDIZED_COPPER_LANTERN: {buy: 31, sell: 2.32}
+  WAXED_OXIDIZED_COPPER_CHEST: {buy: 110, sell: 19.5}
+  WAXED_OXIDIZED_COPPER_GOLEM_STATUE: {buy: 181}
+  WAXED_OXIDIZED_LIGHTNING_ROD: {buy: 49, sell: 6.25}

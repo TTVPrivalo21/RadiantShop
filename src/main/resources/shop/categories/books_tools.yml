@@ -1,0 +1,34 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/books_tools.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FBBF24:#FEF3C7><bold>Herramientas</bold></gradient>"
+icon: DIAMOND_PICKAXE
+description:
+  - "<gray>Eficiencia, fortuna, reparación..."
+parent: books
+order: 30
+enabled: true
+
+items:
+  libro_efficiency_1: {name: "<#A5F3FC>Eficiencia I", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 1}}, buy: 515, dynamic: false}
+  libro_efficiency_2: {name: "<#A5F3FC>Eficiencia II", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 2}}, buy: 1130, dynamic: false}
+  libro_efficiency_3: {name: "<#A5F3FC>Eficiencia III", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 3}}, buy: 2500, dynamic: false}
+  libro_efficiency_4: {name: "<#A5F3FC>Eficiencia IV", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 4}}, buy: 5500, dynamic: false}
+  libro_efficiency_5: {name: "<#A5F3FC>Eficiencia V", item: {item: ENCHANTED_BOOK, enchants: {efficiency: 5}}, buy: 12000, dynamic: false}
+  libro_fortune_1: {name: "<#A5F3FC>Fortuna I", item: {item: ENCHANTED_BOOK, enchants: {fortune: 1}}, buy: 2500, dynamic: false}
+  libro_fortune_2: {name: "<#A5F3FC>Fortuna II", item: {item: ENCHANTED_BOOK, enchants: {fortune: 2}}, buy: 5500, dynamic: false}
+  libro_fortune_3: {name: "<#A5F3FC>Fortuna III", item: {item: ENCHANTED_BOOK, enchants: {fortune: 3}}, buy: 12000, dynamic: false}
+  libro_silk_touch: {name: "<#A5F3FC>Toque de seda", item: {item: ENCHANTED_BOOK, enchants: {silk_touch: 1}}, buy: 9000, dynamic: false}
+  libro_unbreaking_1: {name: "<#A5F3FC>Irrompibilidad I", item: {item: ENCHANTED_BOOK, enchants: {unbreaking: 1}}, buy: 1450, dynamic: false}
+  libro_unbreaking_2: {name: "<#A5F3FC>Irrompibilidad II", item: {item: ENCHANTED_BOOK, enchants: {unbreaking: 2}}, buy: 3200, dynamic: false}
+  libro_unbreaking_3: {name: "<#A5F3FC>Irrompibilidad III", item: {item: ENCHANTED_BOOK, enchants: {unbreaking: 3}}, buy: 7000, dynamic: false}
+  libro_mending: {name: "<#A5F3FC>Reparación", item: {item: ENCHANTED_BOOK, enchants: {mending: 1}}, buy: 18000, dynamic: false}
+  libro_luck_of_the_sea_1: {name: "<#A5F3FC>Suerte marina I", item: {item: ENCHANTED_BOOK, enchants: {luck_of_the_sea: 1}}, buy: 1240, dynamic: false}
+  libro_luck_of_the_sea_2: {name: "<#A5F3FC>Suerte marina II", item: {item: ENCHANTED_BOOK, enchants: {luck_of_the_sea: 2}}, buy: 2750, dynamic: false}
+  libro_luck_of_the_sea_3: {name: "<#A5F3FC>Suerte marina III", item: {item: ENCHANTED_BOOK, enchants: {luck_of_the_sea: 3}}, buy: 6000, dynamic: false}
+  libro_lure_1: {name: "<#A5F3FC>Atracción I", item: {item: ENCHANTED_BOOK, enchants: {lure: 1}}, buy: 1035, dynamic: false}
+  libro_lure_2: {name: "<#A5F3FC>Atracción II", item: {item: ENCHANTED_BOOK, enchants: {lure: 2}}, buy: 2300, dynamic: false}
+  libro_lure_3: {name: "<#A5F3FC>Atracción III", item: {item: ENCHANTED_BOOK, enchants: {lure: 3}}, buy: 5000, dynamic: false}
+  libro_vanishing_curse: {name: "<#A5F3FC>Maldición de desaparición", item: {item: ENCHANTED_BOOK, enchants: {vanishing_curse: 1}}, buy: 1500, dynamic: false}

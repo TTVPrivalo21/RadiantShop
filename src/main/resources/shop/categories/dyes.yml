@@ -1,0 +1,30 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/dyes.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F472B6:#FDE047><bold>Tintes</bold></gradient>"
+icon: MAGENTA_DYE
+description:
+  - "<gray>Los 16 tintes."
+parent: colors
+order: 10
+enabled: true
+
+items:
+  WHITE_DYE: {buy: 2, sell: 0.5}
+  LIGHT_GRAY_DYE: {buy: 4, sell: 1}
+  GRAY_DYE: {buy: 5.5, sell: 1.37}
+  BLACK_DYE: {buy: 8.5, sell: 2.12}
+  BROWN_DYE: {buy: 8.5, sell: 2.12}
+  RED_DYE: {buy: 2.5, sell: 0.62}
+  ORANGE_DYE: {buy: 3, sell: 0.75}
+  YELLOW_DYE: {buy: 2.5, sell: 0.62}
+  LIME_DYE: {buy: 4, sell: 1}
+  GREEN_DYE: {buy: 5, sell: 1.25}
+  CYAN_DYE: {buy: 5.5, sell: 1.37}
+  LIGHT_BLUE_DYE: {buy: 4, sell: 1}
+  BLUE_DYE: {buy: 5.5, sell: 1.37}
+  PURPLE_DYE: {buy: 4, sell: 1}
+  MAGENTA_DYE: {buy: 2.5, sell: 0.62}
+  PINK_DYE: {buy: 2.5, sell: 0.62}

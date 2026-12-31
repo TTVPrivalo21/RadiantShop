@@ -1,0 +1,14 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/potions.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#C084FC:#F5D0FE><bold>Pociones</bold></gradient>"
+icon: POTION
+description:
+  - "<gray>Bebibles, arrojadizas, persistentes y flechas."
+slot: 29
+order: 130
+enabled: true
+
+items: {}

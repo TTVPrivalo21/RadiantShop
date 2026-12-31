@@ -37,9 +37,11 @@ messages:
   unknown-category: "<#EF4444>No existe la categoría <#99F6E4>%category%</#99F6E4>."
   nothing-to-sell: "<gray>No llevas nada que la tienda compre."
   not-sellable: "<gray>La tienda no compra ese ítem."
+  not-sellable-item: "<gray>La tienda no compra %item%<gray>."
   worth: "%item% <gray>vale <#FBBF24>%money%</#FBBF24> <dark_gray>(%amount% por %total%)"
   bought: "<#34D399>Has comprado <white>%amount%</white> × %item% <#34D399>por <white>%money%</white>."
   sold: "<#34D399>Has vendido <white>%amount%</white> × %item% <#34D399>por <white>%money%</white>."
+  sold-many: "<#34D399>Has vendido <white>%amount%</white> ítems de <white>%kinds%</white> tipos por <white>%money%</white>."
   hold-item: "<#EF4444>Ten en la mano el ítem y la cantidad que quieres vender <gray>(tienes %count%)."
   price-range: "<#EF4444>El precio debe estar entre <white>%min%</white> y <white>%max%</white>."
   auction-limit: "<#EF4444>No puedes tener más de <white>%limit%</white> subastas a la vez."
@@ -83,6 +85,7 @@ messages:
   ask-player: "<#14B8A6>Nombre del jugador."
   ask-category: "<#14B8A6>Id de la categoría nueva."
   ask-name: "<#14B8A6>Nombre nuevo."
+  ask-parent: "<#14B8A6>Id de la categoría que la contiene <gray>(- para el menú principal)."
   ask-buy: "<#14B8A6>Precio de compra de %item% <gray>(0 = no se vende)."
   ask-sell: "<#14B8A6>Precio de venta de %item% <gray>(0 = la tienda no lo compra)."
   ask-prices: "<#14B8A6>%item%<#14B8A6>: precio de compra y de venta, por ejemplo <white>100 25</white>."
@@ -92,6 +95,9 @@ messages:
   item-added: "<#34D399>%item% <#34D399>añadido a <#99F6E4>%category%</#99F6E4>."
   provider-missing: "<gray>%provider% no está instalado."
   prices-reset: "<#34D399>Todos los precios dinámicos vuelven a su valor base."
+  catalog-confirm: "<#FBBF24>Tus <white>%count%</white> categorías se cambiarán por las que trae esta versión. Las tuyas se guardan en otra carpeta. Confirma con <white>/rshop admin catalog confirm</white>."
+  catalog-done: "<#34D399>Catálogo nuevo: <white>%count%</white> categorías. <gray>Las de antes están en shop/%folder%."
+  catalog-failed: "<#EF4444>No se pudo guardar la carpeta shop/categories; no se ha cambiado nada."
   audit-clean: "<#34D399>No hay forma de ganar dinero comprando, fabricando y vendiendo a la tienda."
   audit-found: "<#FBBF24>%count% artículo(s) darían dinero gratis:"
   audit-line: "<dark_gray>▪ %item% <gray>se vendería por <#F87171>%sell%</#F87171> y sale por <white>%cost%</white> <dark_gray>(%via%)"
@@ -103,19 +109,19 @@ messages:
   usage-balance: "/balance \\<jugador>"
   usage-pay: "/pay \\<jugador> \\<monto>"
   usage-eco: "/eco \\<give|take|set|reset> \\<jugador> \\<monto>"
-  usage-shop: "/shop [categoría] · /shop sell \\<hand|all> · /shop search \\<texto>"
+  usage-shop: "/shop [categoría] · /shop sell [hand|all] · /shop search \\<texto>"
   usage-ah: "/ah sell \\<precio> [cantidad] [duración] · /ah bid \\<puja inicial> [cantidad] [duración]"
   usage-orders: "/orders create \\<cantidad> \\<precio por unidad> [ítem]"
   usage-player: "/rshop admin player \\<jugador>"
   help: |-
     <gradient:#2DD4BF:#14B8A6><bold>RadiantShop</bold></gradient> <gray>— comandos
-    <#99F6E4>/shop [categoría] <gray>· <#99F6E4>/shop sell \<hand|all> <gray>· <#99F6E4>/shop worth <gray>tienda
+    <#99F6E4>/shop [categoría] <gray>· <#99F6E4>/shop sell [hand|all] <gray>· <#99F6E4>/shop worth <gray>tienda
     <#99F6E4>/ah <gray>· <#99F6E4>/ah sell \<precio> [cantidad] [duración] <gray>· <#99F6E4>/ah bid \<puja inicial> <gray>subastas
     <#99F6E4>/ah collect <gray>· <#99F6E4>mine <gray>· <#99F6E4>search \<texto> <gray>· <#99F6E4>history
     <#99F6E4>/orders <gray>· <#99F6E4>/orders create \<cantidad> \<precio> [ítem] <gray>pedidos
     <#99F6E4>/balance <gray>· <#99F6E4>/pay \<jugador> \<monto> <gray>· <#99F6E4>/baltop
   help-admin: |-
-    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<jugador> <gray>· <#14B8A6>audit <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
+    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<jugador> <gray>· <#14B8A6>audit <gray>· <#14B8A6>catalog <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
     <#14B8A6>/eco \<give|take|set|reset> \<jugador> \<monto>
 
 gui:
@@ -124,7 +130,10 @@ gui:
     category: "%category%"
     offers: "<gradient:#2DD4BF:#14B8A6><bold>Ofertas</bold></gradient>"
     search: "<gray>Buscar » <white>%text%"
-    trade: "<gray>Comprar / vender » %item%"
+    buy: "<gray>Comprar » %item%"
+    sell: "<gray>Vender » %item%"
+    sell-menu: "<gradient:#2DD4BF:#14B8A6><bold>Vender</bold></gradient> <dark_gray>» <gray>haz clic en tus ítems"
+    arrange: "<gradient:#2DD4BF:#14B8A6><bold>Colocar</bold></gradient> <dark_gray>» <gray>clic y clic"
     sell-inventory: "<gray>¿Vender todo esto?"
     auctions: "<gradient:#2DD4BF:#14B8A6><bold>Subastas</bold></gradient>"
     my-auctions: "<gradient:#2DD4BF:#14B8A6><bold>Mis subastas</bold></gradient>"
@@ -144,6 +153,22 @@ gui:
     audit: "<gradient:#2DD4BF:#14B8A6><bold>Dinero gratis</bold></gradient>"
     player: "<gradient:#2DD4BF:#14B8A6><bold>Jugador</bold></gradient> <dark_gray>» <gray>%player%"
   texts:
+    rank: "%rank% <dark_gray>» <gray>-%discount%% al comprar, +%bonus%% al vender"
+    automatic: "automático"
+    mode-buy: "comprar"
+    mode-sell: "vender"
+    click-left: "<#99F6E4>Clic izq."
+    click-right: "<#99F6E4>Clic der."
+    click-shift-left: "<#99F6E4>Shift + izq."
+    click-shift-right: "<#99F6E4>Shift + der."
+    click-drop: "<#99F6E4>Soltar (Q)"
+    do-buy: "<gray>comprar"
+    do-buy-one: "<gray>comprar 1"
+    do-buy-stack: "<gray>comprar un stack"
+    do-sell: "<gray>vender"
+    do-sell-one: "<gray>vender 1"
+    do-sell-stack: "<gray>vender un stack"
+    do-sell-all: "<gray>vender todo lo que llevas"
     buy: "<gray>Comprar: <#34D399>%money%"
     sell: "<gray>Vender: <#FBBF24>%money%"
     offer: "<#2DD4BF><bold>-%percent%%</bold> <gray>de descuento hoy"
@@ -191,16 +216,30 @@ gui:
     back: {name: "<#99F6E4>← Volver", lore: []}
     close: {name: "<#EF4444>Cerrar", lore: []}
     reload: {name: "<#14B8A6>Recargar", lore: ["<gray>Vuelve a leer todos los archivos", "<gray>de configuración."]}
-    balance: {name: "<#14B8A6>Tu saldo", lore: ["<white>%money%"]}
     offers: {name: "<#14B8A6><bold>Ofertas", lore: ["<gray>%count% artículos rebajados", "<gray>Cambian en <white>%time%", "", "<#99F6E4>Clic para verlas"]}
     search: {name: "<#14B8A6>Buscar", lore: ["<gray>Escribe en el chat lo que buscas."]}
     auctions: {name: "<#14B8A6>Subastas <gray>(%count%)", lore: ["<gray>Ítems a la venta por otros jugadores."]}
     orders: {name: "<#14B8A6>Pedidos <gray>(%count%)", lore: ["<gray>Lo que otros jugadores quieren comprar."]}
     sell-inventory: {name: "<#14B8A6>Vender inventario", lore: ["<gray>Se pueden vender <white>%amount%</white> ítems", "<gray>por <#FBBF24>%money%"]}
-    buy: {name: "<#34D399>Comprar ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
-    buy-custom: {name: "<#34D399>Otra cantidad", lore: ["<gray>Escríbela en el chat."]}
-    sell: {name: "<#FBBF24>Vender ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
-    sell-everything: {name: "<#FBBF24>Vender todo <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    profile: {name: "<#14B8A6><bold>%player%", lore: ["<gray>Saldo: <#34D399>%money%", "%rank%"]}
+    sell-menu: {name: "<#14B8A6>Vender", lore: ["<gray>Pon tus ítems en el mostrador,", "<gray>mira el total y véndelos.", "", "<#99F6E4>Clic izq. <gray>abrir", "<#99F6E4>Clic der. <gray>vender el inventario"]}
+    amount-less: {name: "<#F87171>−%amount%", lore: []}
+    amount-more: {name: "<#34D399>+%amount%", lore: []}
+    amount-stacks: {name: "<#14B8A6>%stacks% stack(s)", lore: ["<gray>%amount% unidades por <white>%money%"]}
+    amount-custom: {name: "<#14B8A6>Otra cantidad", lore: ["<gray>Escríbela en el chat."]}
+    amount-max: {name: "<#14B8A6>El máximo <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    confirm-buy: {name: "<#34D399><bold>Comprar ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
+    confirm-sell: {name: "<#FBBF24><bold>Vender ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unidad: <white>%unit%"]}
+    switch-mode: {name: "<#14B8A6>Cambiar a %mode%", lore: []}
+    sell-add-all: {name: "<#14B8A6>Poner todo", lore: ["<gray>Todo lo que la tienda compra,", "<gray>salvo herramientas, armaduras y cajas."]}
+    sell-confirm: {name: "<#34D399><bold>Vender ×%amount%", lore: ["<gray>Total: <#FBBF24>%money%"]}
+    sell-clear: {name: "<#F87171>Vaciar el mostrador", lore: []}
+    sell-entry: {name: "", lore: ["", "<gray>Ítems: <white>%amount%", "<gray>Total: <#FBBF24>%money%", "", "<#99F6E4>Clic para quitarlo"]}
+    category-arrange: {name: "<#14B8A6>Colocar", lore: ["<gray>Mueve las categorías y los artículos", "<gray>tal y como los ven los jugadores."]}
+    category-rows: {name: "<#14B8A6>Filas: <white>%rows%", lore: ["<gray>Clic para cambiar."]}
+    category-parent: {name: "<#14B8A6>Dentro de: <white>%category%", lore: ["<gray>Clic y escribe el id de otra categoría."]}
+    arrange-help: {name: "<#14B8A6>Cómo se coloca", lore: ["<gray>Clic en algo y clic en su hueco nuevo.", "<gray>Si está ocupado, se intercambian.", "<gray>Clic der.: vuelve a colocarse solo."]}
+    arrange-item: {name: "", lore: ["", "%buy%", "%sell%"]}
     ah-sort: {name: "<#14B8A6>Orden: <white>%value%", lore: ["<gray>Clic para cambiar."]}
     ah-filter: {name: "<#14B8A6>Filtro: <white>%value%", lore: ["<gray>Clic para cambiar."]}
     ah-mine: {name: "<#14B8A6>Mis subastas <gray>(%count%)", lore: ["<gray>Para vender, con el ítem en la mano:", "<white>/ah sell \\<precio> [cantidad] [duración]", "<white>/ah bid \\<puja inicial>"]}
@@ -231,10 +270,10 @@ gui:
     player-money: {name: "<#14B8A6>Cambiar saldo", lore: ["<gray>Escribe: <white>give 100</white>, <white>take 50</white>", "<gray>o la cantidad exacta."]}
     log-in: {name: "<#34D399>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Saldo: <white>%balance%", "<gray>Hace %time%"]}
     log-out: {name: "<#F87171>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Saldo: <white>%balance%", "<gray>Hace %time%"]}
-    category: {name: "%category%", lore: ["%description%", "", "<gray>Artículos: <white>%count%", "%rotation%", "", "<#99F6E4>Clic para entrar"]}
+    section: {name: "%category%", lore: ["%description%", "", "<gray>Artículos: <white>%count%", "%rotation%", "", "<#99F6E4>Clic para entrar"]}
     admin-category: {name: "%category%", lore: ["<gray>Id: <white>%id%</white> · %state%", "<gray>Artículos: <white>%count%", "", "<#99F6E4>Clic para editar"]}
-    shop-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "", "<#99F6E4>Clic para comprar o vender"]}
-    trade-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%"]}
+    section-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%", "", "%clicks%"]}
+    trade-entry: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%", "", "<gray>Cantidad: <white>%amount%", "<gray>Total: <white>%total%"]}
     admin-item:
       name: ""
       lore:

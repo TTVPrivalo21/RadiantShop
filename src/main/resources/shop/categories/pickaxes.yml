@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/pickaxes.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FBBF24:#FEF3C7><bold>Herramientas</bold></gradient>"
+icon: DIAMOND_PICKAXE
+description:
+  - "<gray>Picos, hachas, palas y utensilios."
+parent: tools
+order: 10
+enabled: true
+
+items:
+  WOODEN_PICKAXE: {buy: 8.6, sell: 1.03}
+  WOODEN_AXE: {buy: 8.6, sell: 1.03}
+  WOODEN_SHOVEL: {buy: 4.3, sell: 0.51}
+  WOODEN_HOE: {buy: 6.5, sell: 0.78}
+  STONE_PICKAXE: {buy: 8.5, sell: 1.02}
+  STONE_AXE: {buy: 8.5, sell: 1.02}
+  STONE_SHOVEL: {buy: 4.5, sell: 0.54}
+  STONE_HOE: {buy: 6.5, sell: 0.78}
+  COPPER_PICKAXE: {buy: 25, sell: 3}
+  COPPER_AXE: {buy: 25, sell: 3}
+  COPPER_SHOVEL: {buy: 9.7, sell: 1.16}
+  COPPER_HOE: {buy: 17.5, sell: 2.1}
+  IRON_PICKAXE: {buy: 105, sell: 12.6}
+  IRON_AXE: {buy: 105, sell: 12.6}
+  IRON_SHOVEL: {buy: 36, sell: 4.32}
+  IRON_HOE: {buy: 70, sell: 8.4}
+  GOLDEN_PICKAXE: {buy: 173, sell: 20.76}
+  GOLDEN_AXE: {buy: 173, sell: 20.76}
+  GOLDEN_SHOVEL: {buy: 59, sell: 7.08}
+  GOLDEN_HOE: {buy: 116, sell: 13.92}
+  DIAMOND_PICKAXE: {buy: 1000, sell: 100}
+  DIAMOND_AXE: {buy: 1000, sell: 100}
+  DIAMOND_SHOVEL: {buy: 340, sell: 40.8}
+  DIAMOND_HOE: {buy: 680, sell: 68}
+  NETHERITE_PICKAXE: {buy: 14150, dynamic: false}
+  NETHERITE_AXE: {buy: 14150, dynamic: false}
+  NETHERITE_SHOVEL: {buy: 13500, dynamic: false}
+  NETHERITE_HOE: {buy: 13850, dynamic: false}
+  SHEARS: {buy: 68, sell: 8.16}
+  FLINT_AND_STEEL: {buy: 39, sell: 4.68}
+  FISHING_ROD: {buy: 16, sell: 1.92}
+  BRUSH: {buy: 14, sell: 1.68}
+  SPYGLASS: {buy: 30, sell: 3.6}
+  COMPASS: {buy: 140, sell: 16.8}
+  CLOCK: {buy: 260, sell: 31.2}
+  LEAD: {buy: 16, sell: 1.92}
+  NAME_TAG: {buy: 400}
+  SADDLE: {buy: 600}
+  CARROT_ON_A_STICK: {buy: 22.5, sell: 2.7}
+  WARPED_FUNGUS_ON_A_STICK: {buy: 25, sell: 3}
+  MAP: {buy: 174}

@@ -1,0 +1,48 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/boxes.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#A855F7:#E9D5FF><bold>Cajas y sacos</bold></gradient>"
+icon: PURPLE_SHULKER_BOX
+description:
+  - "<gray>Cajas de shulker y sacos."
+parent: colors
+order: 80
+enabled: true
+
+items:
+  SHULKER_BOX: {buy: 3900}
+  WHITE_SHULKER_BOX: {buy: 3900}
+  LIGHT_GRAY_SHULKER_BOX: {buy: 3900}
+  GRAY_SHULKER_BOX: {buy: 3900}
+  BLACK_SHULKER_BOX: {buy: 3900}
+  BROWN_SHULKER_BOX: {buy: 3900}
+  RED_SHULKER_BOX: {buy: 3900}
+  ORANGE_SHULKER_BOX: {buy: 3900}
+  YELLOW_SHULKER_BOX: {buy: 3900}
+  LIME_SHULKER_BOX: {buy: 3900}
+  GREEN_SHULKER_BOX: {buy: 3900}
+  CYAN_SHULKER_BOX: {buy: 3900}
+  LIGHT_BLUE_SHULKER_BOX: {buy: 3900}
+  BLUE_SHULKER_BOX: {buy: 3900}
+  PURPLE_SHULKER_BOX: {buy: 3900}
+  MAGENTA_SHULKER_BOX: {buy: 3900}
+  PINK_SHULKER_BOX: {buy: 3900}
+  BUNDLE: {buy: 24}
+  WHITE_BUNDLE: {buy: 26}
+  LIGHT_GRAY_BUNDLE: {buy: 27.5}
+  GRAY_BUNDLE: {buy: 29}
+  BLACK_BUNDLE: {buy: 32.5}
+  BROWN_BUNDLE: {buy: 32.5}
+  RED_BUNDLE: {buy: 26.5}
+  ORANGE_BUNDLE: {buy: 26.5}
+  YELLOW_BUNDLE: {buy: 26.5}
+  LIME_BUNDLE: {buy: 27.5}
+  GREEN_BUNDLE: {buy: 29}
+  CYAN_BUNDLE: {buy: 29}
+  LIGHT_BLUE_BUNDLE: {buy: 27.5}
+  BLUE_BUNDLE: {buy: 29}
+  PURPLE_BUNDLE: {buy: 28}
+  MAGENTA_BUNDLE: {buy: 26.5}
+  PINK_BUNDLE: {buy: 26}

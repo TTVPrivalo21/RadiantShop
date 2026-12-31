@@ -1,0 +1,33 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/plants.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#84CC16:#D9F99D><bold>Plantas</bold></gradient>"
+icon: FERN
+description:
+  - "<gray>Hierba, enredaderas y arbustos."
+parent: nature
+order: 30
+enabled: true
+
+items:
+  SHORT_GRASS: {buy: 2, sell: 0.5}
+  TALL_GRASS: {buy: 3, sell: 0.75}
+  FERN: {buy: 2, sell: 0.5}
+  LARGE_FERN: {buy: 4, sell: 1}
+  SHORT_DRY_GRASS: {buy: 2, sell: 0.5}
+  TALL_DRY_GRASS: {buy: 3, sell: 0.75}
+  LEAF_LITTER: {buy: 2, sell: 0.5}
+  DEAD_BUSH: {buy: 4, sell: 1}
+  BUSH: {buy: 4, sell: 1}
+  FIREFLY_BUSH: {buy: 14, sell: 3.5}
+  RED_SHRUB: {buy: 5, sell: 1.25}
+  VINE: {buy: 5, sell: 1.25}
+  LILY_PAD: {buy: 8, sell: 2}
+  GLOW_LICHEN: {buy: 8, sell: 2}
+  HANGING_ROOTS: {buy: 5, sell: 1.25}
+  PALE_HANGING_MOSS: {buy: 5, sell: 1.25}
+  SMALL_DRIPLEAF: {buy: 16, sell: 4}
+  BIG_DRIPLEAF: {buy: 20, sell: 5}
+  SHELF_MUSHROOM: {buy: 8, sell: 2}

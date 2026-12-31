@@ -1,0 +1,78 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║            RadiantShop — shop/categories/wool.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F87171:#FECACA><bold>Lana</bold></gradient>"
+icon: RED_WOOL
+description:
+  - "<gray>Lana y alfombras."
+parent: colors
+order: 20
+enabled: true
+
+items:
+  WHITE_WOOL: {buy: 25, sell: 6.25}
+  LIGHT_GRAY_WOOL: {buy: 31, sell: 7.75}
+  GRAY_WOOL: {buy: 33, sell: 8.25}
+  BLACK_WOOL: {buy: 36, sell: 9}
+  BROWN_WOOL: {buy: 36, sell: 9}
+  RED_WOOL: {buy: 30, sell: 7.5}
+  ORANGE_WOOL: {buy: 30, sell: 7.5}
+  YELLOW_WOOL: {buy: 30, sell: 7.5}
+  LIME_WOOL: {buy: 31, sell: 7.75}
+  GREEN_WOOL: {buy: 32, sell: 8}
+  CYAN_WOOL: {buy: 33, sell: 8.25}
+  LIGHT_BLUE_WOOL: {buy: 31, sell: 7.75}
+  BLUE_WOOL: {buy: 33, sell: 8.25}
+  PURPLE_WOOL: {buy: 31, sell: 7.75}
+  MAGENTA_WOOL: {buy: 30, sell: 7.5}
+  PINK_WOOL: {buy: 30, sell: 7.5}
+  WHITE_CARPET: {buy: 18, sell: 4.5}
+  LIGHT_GRAY_CARPET: {buy: 20, sell: 5}
+  GRAY_CARPET: {buy: 21, sell: 5.25}
+  BLACK_CARPET: {buy: 23, sell: 5.75}
+  BROWN_CARPET: {buy: 23, sell: 5.75}
+  RED_CARPET: {buy: 19, sell: 4.75}
+  ORANGE_CARPET: {buy: 19, sell: 4.75}
+  YELLOW_CARPET: {buy: 19, sell: 4.75}
+  LIME_CARPET: {buy: 20, sell: 5}
+  GREEN_CARPET: {buy: 21, sell: 5.25}
+  CYAN_CARPET: {buy: 21, sell: 5.25}
+  LIGHT_BLUE_CARPET: {buy: 20, sell: 5}
+  BLUE_CARPET: {buy: 21, sell: 5.25}
+  PURPLE_CARPET: {buy: 20, sell: 5}
+  MAGENTA_CARPET: {buy: 19, sell: 4.75}
+  PINK_CARPET: {buy: 19, sell: 4.75}
+  WHITE_WOOL_STAIRS: {buy: 39, sell: 9.56}
+  LIGHT_GRAY_WOOL_STAIRS: {buy: 42.5, sell: 10.58}
+  GRAY_WOOL_STAIRS: {buy: 44, sell: 10.95}
+  BLACK_WOOL_STAIRS: {buy: 47.5, sell: 11.72}
+  BROWN_WOOL_STAIRS: {buy: 47.5, sell: 11.72}
+  RED_WOOL_STAIRS: {buy: 41.5, sell: 10.19}
+  ORANGE_WOOL_STAIRS: {buy: 41.5, sell: 10.32}
+  YELLOW_WOOL_STAIRS: {buy: 41.5, sell: 10.19}
+  LIME_WOOL_STAIRS: {buy: 42.5, sell: 10.58}
+  GREEN_WOOL_STAIRS: {buy: 44, sell: 10.83}
+  CYAN_WOOL_STAIRS: {buy: 44, sell: 10.95}
+  LIGHT_BLUE_WOOL_STAIRS: {buy: 42.5, sell: 10.58}
+  BLUE_WOOL_STAIRS: {buy: 44, sell: 10.95}
+  PURPLE_WOOL_STAIRS: {buy: 43, sell: 10.58}
+  MAGENTA_WOOL_STAIRS: {buy: 41.5, sell: 10.19}
+  PINK_WOOL_STAIRS: {buy: 41, sell: 10.19}
+  WHITE_WOOL_SLAB: {buy: 13, sell: 3.18}
+  LIGHT_GRAY_WOOL_SLAB: {buy: 15, sell: 3.75}
+  GRAY_WOOL_SLAB: {buy: 15.5, sell: 3.87}
+  BLACK_WOOL_SLAB: {buy: 17.5, sell: 4.37}
+  BROWN_WOOL_SLAB: {buy: 17.5, sell: 4.37}
+  RED_WOOL_SLAB: {buy: 14.5, sell: 3.62}
+  ORANGE_WOOL_SLAB: {buy: 14.5, sell: 3.62}
+  YELLOW_WOOL_SLAB: {buy: 14.5, sell: 3.62}
+  LIME_WOOL_SLAB: {buy: 15, sell: 3.75}
+  GREEN_WOOL_SLAB: {buy: 16, sell: 4}
+  CYAN_WOOL_SLAB: {buy: 16, sell: 4}
+  LIGHT_BLUE_WOOL_SLAB: {buy: 15, sell: 3.75}
+  BLUE_WOOL_SLAB: {buy: 16, sell: 4}
+  PURPLE_WOOL_SLAB: {buy: 15, sell: 3.75}
+  MAGENTA_WOOL_SLAB: {buy: 14.5, sell: 3.62}
+  PINK_WOOL_SLAB: {buy: 14.5, sell: 3.62}

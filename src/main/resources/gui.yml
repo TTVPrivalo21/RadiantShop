@@ -2,11 +2,33 @@
 # ║                    RadiantShop — gui.yml                     ║
 # ╚══════════════════════════════════════════════════════════════╝
 # Material (vanilla, "oraxen:<id>" o "radiantitems:<id>"), brillo y posición de cada botón.
-# "slot" mueve un botón de su menú y slot: -1 lo oculta. Los nombres y descripciones están en lang/<idioma>.yml.
+# "slot" mueve un botón en todos los menús donde sale y slot: -1 lo oculta; para uno solo, está "menus".
+# Los nombres y descripciones están en lang/<idioma>.yml.
 # Paleta: #2DD4BF · #14B8A6 · #99F6E4 · correcto #34D399 · error #EF4444
 
 filler: "CYAN_STAINED_GLASS_PANE"
+accent-filler: "LIGHT_BLUE_STAINED_GLASS_PANE"
 inner-filler: "BLACK_STAINED_GLASS_PANE"
+# Dibujo del fondo: a = filler, b = accent-filler, - = inner-filler, espacio = hueco vacío. Nueve letras por fila.
+frame:
+  # Primera y última fila.
+  edge: "bbaaaaabb"
+  # Segunda y penúltima, en los menús de 5 o 6 filas.
+  second: "b-------b"
+  middle: "a-------a"
+
+menus:
+  # Portada de /shop. Cada categoría elige su hueco con "slot" (en su archivo o en /rshop admin → categorías → colocar).
+  shop:
+    rows: 5
+    # Un fondo propio, como el de las categorías: ["bbaaaaabb", "a-xxxxx-a", ...]. Vacío = frame.
+    layout: []
+    # Botones: hueco del menú, contando desde 0. -1 lo oculta.
+    slots: {profile: 37, search: 38, auctions: 39, offers: 40, orders: 41, sell-menu: 42, close: 43}
+  # Dentro de una categoría: columna (0-8) de la última fila, porque cada una tiene su tamaño.
+  section:
+    slots: {previous: 0, profile: 2, back: 4, sell-menu: 6, next: 8}
+
 click-sound: "ui.button.click:0.5:1.3"
 # Antirrebote entre clics (ms).
 click-cooldown-ms: 200
@@ -25,16 +47,24 @@ items:
   back: {material: DARK_OAK_DOOR}
   close: {material: BARRIER}
   reload: {material: REPEATER}
-  balance: {material: SUNFLOWER}
+  profile: {material: PLAYER_HEAD}
   offers: {material: FIREWORK_STAR, glow: true}
   search: {material: SPYGLASS}
   auctions: {material: GOLDEN_HORSE_ARMOR}
   orders: {material: WRITABLE_BOOK}
   sell-inventory: {material: HOPPER}
-  buy: {material: LIME_STAINED_GLASS_PANE}
-  buy-custom: {material: OAK_SIGN}
-  sell: {material: ORANGE_STAINED_GLASS_PANE}
-  sell-everything: {material: HOPPER}
+  sell-menu: {material: HOPPER}
+  amount-less: {material: RED_STAINED_GLASS_PANE}
+  amount-more: {material: LIME_STAINED_GLASS_PANE}
+  amount-stacks: {material: CHEST}
+  amount-custom: {material: OAK_SIGN}
+  amount-max: {material: HOPPER}
+  confirm-buy: {material: LIME_CONCRETE}
+  confirm-sell: {material: ORANGE_CONCRETE}
+  switch-mode: {material: COMPARATOR}
+  sell-add-all: {material: HOPPER}
+  sell-confirm: {material: LIME_CONCRETE}
+  sell-clear: {material: LAVA_BUCKET}
   ah-sort: {material: COMPARATOR}
   ah-filter: {material: HOPPER}
   ah-mine: {material: CHEST}
@@ -56,6 +86,10 @@ items:
   category-disabled: {material: GRAY_DYE}
   category-name: {material: NAME_TAG}
   category-help: {material: BOOK}
+  category-arrange: {material: FILLED_MAP}
+  category-rows: {material: LADDER}
+  category-parent: {material: BUNDLE}
+  arrange-help: {material: BOOK}
   category-delete: {material: LAVA_BUCKET}
   browse-oraxen: {material: AMETHYST_SHARD}
   browse-radiantitems: {material: BLAZE_POWDER}
@@ -65,11 +99,13 @@ items:
   log-in: {material: LIME_DYE}
   log-out: {material: RED_DYE}
   # Estos usan el ícono de la categoría o del propio ítem; "material" solo es el de reserva.
-  category: {material: CHEST}
+  section: {material: CHEST}
   admin-category: {material: CHEST}
   category-icon: {material: ITEM_FRAME}
-  shop-item: {material: PAPER}
-  trade-item: {material: PAPER}
+  section-item: {material: PAPER}
+  trade-entry: {material: PAPER}
+  sell-entry: {material: PAPER}
+  arrange-item: {material: PAPER}
   admin-item: {material: PAPER}
   browser-item: {material: PAPER}
   audit-item: {material: PAPER}

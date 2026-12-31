@@ -51,6 +51,31 @@ shop:
   # Al cargar se revisan las recetas del servidor. Si algo se puede fabricar por menos de lo que pagaría la tienda,
   # se limita su precio de venta para que no dé dinero infinito.
   loop-guard: true
+  # Qué hace cada clic en un artículo: BUY y SELL abren la compra y la venta; BUY-ONE, BUY-STACK, SELL-ONE, SELL-STACK y
+  # SELL-ALL lo hacen al momento; NONE nada. "drop" es la tecla de soltar (Q).
+  clicks:
+    left: BUY
+    right: SELL
+    shift-left: BUY-STACK
+    shift-right: SELL-ALL
+    drop: NONE
+  selling:
+    # Vender también lo que hay dentro de las cajas de shulker (la caja se queda el jugador).
+    shulker-boxes: true
+    # Herramientas y armaduras gastadas: se pagan según lo que les queda, multiplicado por factor.
+    damaged: {enabled: true, factor: 0.8}
+  # Descuentos al comprar y dinero de más al vender, en %, con el permiso radiantshop.rank.<id>. No se suman: cuenta el mejor.
+  # sections limita el rango a unas categorías (y a las que hay dentro). Ser operador no da ningún rango.
+  # La protección contra el dinero infinito ya cuenta con ellos.
+  ranks:
+    vip: {name: "<#34D399>VIP", discount: 5, sell-bonus: 5}
+    mvp: {name: "<#2DD4BF>MVP", discount: 10, sell-bonus: 10, sections: []}
+  # Generadores comprados en la tienda.
+  spawners:
+    # Recuperarlos con un pico con toque de seda.
+    silk-touch: true
+    # Dejar que un huevo les cambie la criatura (con uno barato se conseguiría uno caro).
+    change-with-eggs: false
 
 auctions:
   # Más huecos con el permiso radiantshop.auctions.<número> o radiantshop.auctions.unlimited.

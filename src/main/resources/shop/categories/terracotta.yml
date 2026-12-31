@@ -1,0 +1,47 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/terracotta.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FB923C:#FED7AA><bold>Terracota</bold></gradient>"
+icon: ORANGE_TERRACOTTA
+description:
+  - "<gray>Terracota lisa y esmaltada."
+parent: colors
+order: 50
+enabled: true
+
+items:
+  TERRACOTTA: {buy: 14, sell: 3.5}
+  WHITE_TERRACOTTA: {buy: 15, sell: 3.75}
+  LIGHT_GRAY_TERRACOTTA: {buy: 16, sell: 4}
+  GRAY_TERRACOTTA: {buy: 16, sell: 4}
+  BLACK_TERRACOTTA: {buy: 16, sell: 4}
+  BROWN_TERRACOTTA: {buy: 16, sell: 4}
+  RED_TERRACOTTA: {buy: 16, sell: 4}
+  ORANGE_TERRACOTTA: {buy: 16, sell: 4}
+  YELLOW_TERRACOTTA: {buy: 16, sell: 4}
+  LIME_TERRACOTTA: {buy: 16, sell: 4}
+  GREEN_TERRACOTTA: {buy: 16, sell: 4}
+  CYAN_TERRACOTTA: {buy: 16, sell: 4}
+  LIGHT_BLUE_TERRACOTTA: {buy: 16, sell: 4}
+  BLUE_TERRACOTTA: {buy: 16, sell: 4}
+  PURPLE_TERRACOTTA: {buy: 16, sell: 4}
+  MAGENTA_TERRACOTTA: {buy: 16, sell: 4}
+  PINK_TERRACOTTA: {buy: 16, sell: 4}
+  WHITE_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.82}
+  LIGHT_GRAY_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  GRAY_GLAZED_TERRACOTTA: {buy: 16, sell: 4}
+  BLACK_GLAZED_TERRACOTTA: {buy: 16.5, sell: 4.08}
+  BROWN_GLAZED_TERRACOTTA: {buy: 16.5, sell: 4.08}
+  RED_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  ORANGE_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  YELLOW_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  LIME_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  GREEN_GLAZED_TERRACOTTA: {buy: 16, sell: 4}
+  CYAN_GLAZED_TERRACOTTA: {buy: 16, sell: 4}
+  LIGHT_BLUE_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  BLUE_GLAZED_TERRACOTTA: {buy: 16, sell: 4}
+  PURPLE_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  MAGENTA_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}
+  PINK_GLAZED_TERRACOTTA: {buy: 15.5, sell: 3.87}

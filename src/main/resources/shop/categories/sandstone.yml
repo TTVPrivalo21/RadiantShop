@@ -1,0 +1,53 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/sandstone.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FCD34D:#FEF3C7><bold>Arena y ladrillos</bold></gradient>"
+icon: CHISELED_SANDSTONE
+description:
+  - "<gray>Arenisca, ladrillos, barro y resina."
+parent: blocks
+order: 30
+enabled: true
+
+items:
+  SANDSTONE: {buy: 13, sell: 3.25}
+  SANDSTONE_STAIRS: {buy: 13, sell: 3.25}
+  SANDSTONE_SLAB: {buy: 6.5, sell: 1.62}
+  SANDSTONE_WALL: {buy: 13, sell: 3.25}
+  CUT_SANDSTONE: {buy: 13, sell: 3.25}
+  CUT_SANDSTONE_SLAB: {buy: 6.5, sell: 1.62}
+  CHISELED_SANDSTONE: {buy: 13, sell: 3.25}
+  SMOOTH_SANDSTONE: {buy: 14, sell: 3.31}
+  SMOOTH_SANDSTONE_STAIRS: {buy: 14, sell: 3.31}
+  SMOOTH_SANDSTONE_SLAB: {buy: 7, sell: 1.65}
+  RED_SANDSTONE: {buy: 17, sell: 4.25}
+  RED_SANDSTONE_STAIRS: {buy: 17.5, sell: 4.33}
+  RED_SANDSTONE_SLAB: {buy: 8.6, sell: 2.15}
+  RED_SANDSTONE_WALL: {buy: 17.5, sell: 4.33}
+  CUT_RED_SANDSTONE: {buy: 17.5, sell: 4.33}
+  CUT_RED_SANDSTONE_SLAB: {buy: 8.6, sell: 2.15}
+  CHISELED_RED_SANDSTONE: {buy: 17.5, sell: 4.33}
+  SMOOTH_RED_SANDSTONE: {buy: 18.5, sell: 4.33}
+  SMOOTH_RED_SANDSTONE_STAIRS: {buy: 18.5, sell: 4.33}
+  SMOOTH_RED_SANDSTONE_SLAB: {buy: 9.1, sell: 2.16}
+  BRICKS: {buy: 17, sell: 4.16}
+  BRICK_STAIRS: {buy: 17.5, sell: 4.16}
+  BRICK_SLAB: {buy: 8.6, sell: 2.08}
+  BRICK_WALL: {buy: 17.5, sell: 4.16}
+  MUD_BRICKS: {buy: 11, sell: 2.75}
+  MUD_BRICK_STAIRS: {buy: 11, sell: 2.75}
+  MUD_BRICK_SLAB: {buy: 5.4, sell: 1.35}
+  MUD_BRICK_WALL: {buy: 11, sell: 2.75}
+  PACKED_MUD: {buy: 11, sell: 2.55}
+  RESIN_BRICKS: {buy: 56, sell: 12.24}
+  RESIN_BRICK_STAIRS: {buy: 56, sell: 12.24}
+  RESIN_BRICK_SLAB: {buy: 28, sell: 6.12}
+  RESIN_BRICK_WALL: {buy: 56, sell: 12.24}
+  CHISELED_RESIN_BRICKS: {buy: 56, sell: 12.24}
+  RESIN_BLOCK: {buy: 116, sell: 27.54}
+  RESIN_CLUMP: {buy: 12, sell: 3}
+  RESIN_BRICK: {buy: 14, sell: 3.06}
+  BRICK: {buy: 4, sell: 1}
+  CLAY_BALL: {buy: 3, sell: 0.75}

@@ -1,0 +1,33 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         RadiantShop — shop/categories/furniture.yml          ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#D8B4FE:#F3E8FF><bold>Muebles y adornos</bold></gradient>"
+icon: BOOKSHELF
+description:
+  - "<gray>Estanterías, marcos, macetas y soportes."
+parent: decoration
+order: 20
+enabled: true
+
+items:
+  BOOKSHELF: {buy: 120, sell: 27.06}
+  CHISELED_BOOKSHELF: {buy: 16.5, sell: 3.82}
+  PAINTING: {buy: 36, sell: 9}
+  ITEM_FRAME: {buy: 26, sell: 6.5}
+  GLOW_ITEM_FRAME: {buy: 49, sell: 12.2}
+  ARMOR_STAND: {buy: 9.5, sell: 2.37}
+  FLOWER_POT: {buy: 13, sell: 3.12}
+  DECORATED_POT: {buy: 17.5, sell: 4.08}
+  IRON_CHAIN: {buy: 38, sell: 9.5}
+  IRON_BARS: {buy: 13, sell: 3.25}
+  LADDER: {buy: 3, sell: 0.75}
+  SCAFFOLDING: {buy: 2, sell: 0.5}
+  LECTERN: {buy: 88, sell: 22}
+  BELL: {buy: 600}
+  COBWEB: {buy: 30, sell: 7.5}
+  HEAVY_CORE: {buy: 45000, dynamic: false}
+  END_CRYSTAL: {buy: 265, sell: 66.2}
+  COMPOSTER: {buy: 7.5, sell: 1.78}
+  CAULDRON: {buy: 235, sell: 58.75}

@@ -40,6 +40,26 @@ public abstract class Menu implements InventoryHolder {
     protected void clickOwn(ItemStack item, ClickType type) {
     }
 
+    /** Same, with its slot in the player's inventory. */
+    protected void clickOwn(int slot, ItemStack item, ClickType type) {
+        clickOwn(item, type);
+    }
+
+    /** Name under gui.yml → menus with its own button positions, or null. */
+    protected String id() {
+        return null;
+    }
+
+    /** One line of nine characters per row, or empty to use the frame of gui.yml. */
+    protected List<String> layout() {
+        return List.of();
+    }
+
+    /** Background of this menu, or null for the one of gui.yml. */
+    protected String background() {
+        return null;
+    }
+
     /** The inventory was closed (also when another menu replaces this one). */
     protected void closed() {
     }
@@ -63,23 +83,26 @@ public abstract class Menu implements InventoryHolder {
         actions.clear();
         inventory.clear();
         int size = inventory.getSize();
-        int rows = size / 9;
-        ItemStack border = items().filler();
-        for (int slot = 0; slot < size; slot++) {
-            int row = slot / 9;
-            int column = slot % 9;
-            if (row == 0 || row == rows - 1 || column == 0 || column == 8) {
-                inventory.setItem(slot, border);
-            }
-        }
         build();
-        ItemStack inner = items().innerFiller();
+        List<String> layout = layout();
+        Map<Character, ItemStack> panes = new HashMap<>();
         for (int slot = 0; slot < size; slot++) {
             ItemStack item = inventory.getItem(slot);
             if (item == null || item.isEmpty()) {
-                inventory.setItem(slot, inner);
+                char symbol = symbol(layout, slot, size / 9);
+                inventory.setItem(slot, panes.computeIfAbsent(symbol, key -> items().pane(key, background())));
             }
         }
+    }
+
+    private char symbol(List<String> layout, int slot, int rows) {
+        int row = slot / 9;
+        if (!layout.isEmpty()) {
+            return row < layout.size() && slot % 9 < layout.get(row).length() ? layout.get(row).charAt(slot % 9) : '-';
+        }
+        int edge = Math.min(row, rows - 1 - row);
+        String line = core.guiConfig().getString(edge == 0 ? "frame.edge" : edge == 1 && rows > 4 ? "frame.second" : "frame.middle", "---------");
+        return slot % 9 < line.length() ? line.charAt(slot % 9) : '-';
     }
 
     protected void set(int slot, ItemStack item, Consumer<ClickType> action) {
@@ -94,10 +117,21 @@ public abstract class Menu implements InventoryHolder {
         }
     }
 
-    /** Button of gui.yml / lang; gui.yml → items.&lt;key&gt;.slot overrides the default slot (-1 hides it). */
+    /** Button of gui.yml / lang; its slot can be changed there (-1 hides it), for one menu or for all of them. */
     protected void button(int slot, String key, Consumer<ClickType> action, String... kv) {
-        int real = core.guiConfig().getInt("items." + key + ".slot", slot);
-        set(real, items().button(key, kv), action);
+        set(position(slot, key), items().button(key, kv), action);
+    }
+
+    /** menus.&lt;menu&gt;.slots.&lt;key&gt;, then items.&lt;key&gt;.slot, then the default. */
+    protected int position(int slot, String key) {
+        int general = core.guiConfig().getInt("items." + key + ".slot", slot);
+        return id() == null ? general : core.guiConfig().getInt("menus." + id() + ".slots." + key, general);
+    }
+
+    /** Whether something was already put in this slot. */
+    protected boolean used(int slot) {
+        ItemStack item = inventory.getItem(slot);
+        return item != null && !item.isEmpty();
     }
 
     void click(int slot, ClickType type) {

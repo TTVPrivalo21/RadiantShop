@@ -1,0 +1,45 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/trees.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#22C55E:#BBF7D0><bold>Árboles y hojas</bold></gradient>"
+icon: CHERRY_SAPLING
+description:
+  - "<gray>Brotes, hojas y raíces."
+parent: nature
+order: 20
+enabled: true
+
+items:
+  OAK_SAPLING: {buy: 8, sell: 2}
+  SPRUCE_SAPLING: {buy: 8, sell: 2}
+  BIRCH_SAPLING: {buy: 8, sell: 2}
+  JUNGLE_SAPLING: {buy: 8, sell: 2}
+  ACACIA_SAPLING: {buy: 8, sell: 2}
+  DARK_OAK_SAPLING: {buy: 8, sell: 2}
+  MANGROVE_PROPAGULE: {buy: 8, sell: 2}
+  CHERRY_SAPLING: {buy: 8, sell: 2}
+  PALE_OAK_SAPLING: {buy: 12, sell: 3}
+  POPLAR_SAPLING: {buy: 8, sell: 2}
+  AZALEA: {buy: 12, sell: 3}
+  OAK_LEAVES: {buy: 3, sell: 0.75}
+  SPRUCE_LEAVES: {buy: 3, sell: 0.75}
+  BIRCH_LEAVES: {buy: 3, sell: 0.75}
+  JUNGLE_LEAVES: {buy: 3, sell: 0.75}
+  ACACIA_LEAVES: {buy: 3, sell: 0.75}
+  DARK_OAK_LEAVES: {buy: 3, sell: 0.75}
+  MANGROVE_LEAVES: {buy: 3, sell: 0.75}
+  CHERRY_LEAVES: {buy: 3, sell: 0.75}
+  PALE_OAK_LEAVES: {buy: 3.5, sell: 0.88}
+  RED_POPLAR_LEAVES: {buy: 3, sell: 0.75}
+  ORANGE_POPLAR_LEAVES: {buy: 3, sell: 0.75}
+  YELLOW_POPLAR_LEAVES: {buy: 3, sell: 0.75}
+  AZALEA_LEAVES: {buy: 3, sell: 0.75}
+  FLOWERING_AZALEA_LEAVES: {buy: 4, sell: 1}
+  MANGROVE_ROOTS: {buy: 4, sell: 1}
+  MUDDY_MANGROVE_ROOTS: {buy: 6.5, sell: 1.53}
+  CREAKING_HEART: {buy: 220, sell: 43.71}
+  BROWN_MUSHROOM_BLOCK: {buy: 9, sell: 2.25}
+  RED_MUSHROOM_BLOCK: {buy: 9, sell: 2.25}
+  MUSHROOM_STEM: {buy: 9, sell: 2.25}

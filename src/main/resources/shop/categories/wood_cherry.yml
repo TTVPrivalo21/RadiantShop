@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/wood_cherry.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F9A8D4:#FCE7F3><bold>Cerezo</bold></gradient>"
+icon: CHERRY_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 80
+enabled: true
+
+items:
+  CHERRY_LOG: {buy: 8, sell: 2}
+  STRIPPED_CHERRY_LOG: {buy: 8, sell: 2}
+  CHERRY_WOOD: {buy: 11.5, sell: 2.72}
+  STRIPPED_CHERRY_WOOD: {buy: 11.5, sell: 2.72}
+  CHERRY_PLANKS: {buy: 2, sell: 0.5}
+  CHERRY_STAIRS: {buy: 3.3, sell: 0.76}
+  CHERRY_SLAB: {buy: 1.1, sell: 0.25}
+  CHERRY_FENCE: {buy: 3.6, sell: 0.85}
+  CHERRY_FENCE_GATE: {buy: 8.6, sell: 2.04}
+  CHERRY_DOOR: {buy: 4.3, sell: 1.02}
+  CHERRY_TRAPDOOR: {buy: 6.5, sell: 1.53}
+  CHERRY_PRESSURE_PLATE: {buy: 4.3, sell: 1.02}
+  CHERRY_BUTTON: {buy: 2.2, sell: 0.51}
+  CHERRY_SIGN: {buy: 4.7, sell: 1.1}
+  CHERRY_HANGING_SIGN: {buy: 21.5, sell: 5.37}
+  CHERRY_SHELF: {buy: 8.6, sell: 2.04}
+  CHERRY_BOAT: {buy: 11, sell: 2.55}
+  CHERRY_CHEST_BOAT: {buy: 28, sell: 7}

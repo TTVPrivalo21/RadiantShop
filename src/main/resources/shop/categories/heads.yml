@@ -1,0 +1,21 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/heads.yml            ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#86EFAC:#DCFCE7><bold>Cabezas</bold></gradient>"
+icon: CREEPER_HEAD
+description:
+  - "<gray>Cabezas de criaturas."
+parent: decoration
+order: 30
+enabled: true
+
+items:
+  SKELETON_SKULL: {buy: 900}
+  WITHER_SKELETON_SKULL: {buy: 12000}
+  PLAYER_HEAD: {buy: 700}
+  ZOMBIE_HEAD: {buy: 900}
+  CREEPER_HEAD: {buy: 900}
+  PIGLIN_HEAD: {buy: 1100}
+  DRAGON_HEAD: {buy: 9000, dynamic: false}

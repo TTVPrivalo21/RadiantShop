@@ -17,7 +17,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.stream.Stream;
 
-/** /rshop [help] and /rshop admin gui|player|audit|import|resetprices|reload. */
+/** /rshop [help] and /rshop admin gui|player|audit|catalog|import|resetprices|reload. */
 public final class MainCommand implements TabExecutor {
 
     private final RadiantShop plugin;
@@ -55,6 +55,18 @@ public final class MainCommand implements TabExecutor {
             case "resetprices" -> {
                 plugin.shop().resetDemand();
                 plugin.msg().send(sender, "prices-reset");
+            }
+            case "catalog" -> {
+                if (args.length < 3 || !args[2].equalsIgnoreCase("confirm")) {
+                    plugin.msg().send(sender, "catalog-confirm", "count", String.valueOf(plugin.shop().categories().size()));
+                    return;
+                }
+                String kept = plugin.shop().replaceCatalog();
+                if (kept == null) {
+                    plugin.msg().send(sender, "catalog-failed");
+                } else {
+                    plugin.msg().send(sender, "catalog-done", "folder", kept, "count", String.valueOf(plugin.shop().categories().size()));
+                }
             }
             case "import" -> Importer.run(plugin, sender, args.length > 2 && args[2].equalsIgnoreCase("confirm"));
             case "player" -> {
@@ -107,7 +119,7 @@ public final class MainCommand implements TabExecutor {
         if (!admin || !args[0].equalsIgnoreCase("admin")) {
             return List.of();
         }
-        return Completions.of(args, args.length == 2 ? Stream.of("gui", "player", "audit", "import", "resetprices", "reload")
+        return Completions.of(args, args.length == 2 ? Stream.of("gui", "player", "audit", "catalog", "import", "resetprices", "reload")
                 : args.length == 3 && args[1].equalsIgnoreCase("player") ? Completions.players() : Stream.of());
     }
 }

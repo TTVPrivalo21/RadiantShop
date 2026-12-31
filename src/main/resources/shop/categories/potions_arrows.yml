@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/potions_arrows.yml       ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#34D399:#A7F3D0><bold>Flechas con efecto</bold></gradient>"
+icon: ARROW
+description:
+  - "<gray>Un efecto en cada flecha."
+parent: potions
+order: 40
+enabled: true
+
+items:
+  flecha_night_vision: {name: "<#F5D0FE>Flecha: Visión nocturna", item: {item: TIPPED_ARROW, potion: night_vision}, buy: 48}
+  flecha_long_night_vision: {name: "<#F5D0FE>Flecha: Visión nocturna (larga)", item: {item: TIPPED_ARROW, potion: long_night_vision}, buy: 49}
+  flecha_invisibility: {name: "<#F5D0FE>Flecha: Invisibilidad", item: {item: TIPPED_ARROW, potion: invisibility}, buy: 49}
+  flecha_long_invisibility: {name: "<#F5D0FE>Flecha: Invisibilidad (larga)", item: {item: TIPPED_ARROW, potion: long_invisibility}, buy: 50}
+  flecha_leaping: {name: "<#F5D0FE>Flecha: Salto", item: {item: TIPPED_ARROW, potion: leaping}, buy: 49}
+  flecha_long_leaping: {name: "<#F5D0FE>Flecha: Salto (larga)", item: {item: TIPPED_ARROW, potion: long_leaping}, buy: 50}
+  flecha_strong_leaping: {name: "<#F5D0FE>Flecha: Salto II", item: {item: TIPPED_ARROW, potion: strong_leaping}, buy: 51}
+  flecha_fire_resistance: {name: "<#F5D0FE>Flecha: Resistencia al fuego", item: {item: TIPPED_ARROW, potion: fire_resistance}, buy: 48.5}
+  flecha_long_fire_resistance: {name: "<#F5D0FE>Flecha: Resistencia al fuego (larga)", item: {item: TIPPED_ARROW, potion: long_fire_resistance}, buy: 49.5}
+  flecha_swiftness: {name: "<#F5D0FE>Flecha: Velocidad", item: {item: TIPPED_ARROW, potion: swiftness}, buy: 45}
+  flecha_long_swiftness: {name: "<#F5D0FE>Flecha: Velocidad (larga)", item: {item: TIPPED_ARROW, potion: long_swiftness}, buy: 46}
+  flecha_strong_swiftness: {name: "<#F5D0FE>Flecha: Velocidad II", item: {item: TIPPED_ARROW, potion: strong_swiftness}, buy: 46}
+  flecha_slowness: {name: "<#F5D0FE>Flecha: Lentitud", item: {item: TIPPED_ARROW, potion: slowness}, buy: 46}
+  flecha_long_slowness: {name: "<#F5D0FE>Flecha: Lentitud (larga)", item: {item: TIPPED_ARROW, potion: long_slowness}, buy: 47}
+  flecha_strong_slowness: {name: "<#F5D0FE>Flecha: Lentitud IV", item: {item: TIPPED_ARROW, potion: strong_slowness}, buy: 47.5}
+  flecha_water_breathing: {name: "<#F5D0FE>Flecha: Respiración acuática", item: {item: TIPPED_ARROW, potion: water_breathing}, buy: 46.5}
+  flecha_long_water_breathing: {name: "<#F5D0FE>Flecha: Respiración acuática (larga)", item: {item: TIPPED_ARROW, potion: long_water_breathing}, buy: 47.5}
+  flecha_healing: {name: "<#F5D0FE>Flecha: Curación", item: {item: TIPPED_ARROW, potion: healing}, buy: 48}
+  flecha_strong_healing: {name: "<#F5D0FE>Flecha: Curación II", item: {item: TIPPED_ARROW, potion: strong_healing}, buy: 49}
+  flecha_harming: {name: "<#F5D0FE>Flecha: Daño", item: {item: TIPPED_ARROW, potion: harming}, buy: 48.5}
+  flecha_strong_harming: {name: "<#F5D0FE>Flecha: Daño II", item: {item: TIPPED_ARROW, potion: strong_harming}, buy: 50}
+  flecha_poison: {name: "<#F5D0FE>Flecha: Veneno", item: {item: TIPPED_ARROW, potion: poison}, buy: 45.5}
+  flecha_long_poison: {name: "<#F5D0FE>Flecha: Veneno (larga)", item: {item: TIPPED_ARROW, potion: long_poison}, buy: 46.5}
+  flecha_strong_poison: {name: "<#F5D0FE>Flecha: Veneno II", item: {item: TIPPED_ARROW, potion: strong_poison}, buy: 46.5}
+  flecha_regeneration: {name: "<#F5D0FE>Flecha: Regeneración", item: {item: TIPPED_ARROW, potion: regeneration}, buy: 53}
+  flecha_long_regeneration: {name: "<#F5D0FE>Flecha: Regeneración (larga)", item: {item: TIPPED_ARROW, potion: long_regeneration}, buy: 54}
+  flecha_strong_regeneration: {name: "<#F5D0FE>Flecha: Regeneración II", item: {item: TIPPED_ARROW, potion: strong_regeneration}, buy: 54}
+  flecha_strength: {name: "<#F5D0FE>Flecha: Fuerza", item: {item: TIPPED_ARROW, potion: strength}, buy: 47.5}
+  flecha_long_strength: {name: "<#F5D0FE>Flecha: Fuerza (larga)", item: {item: TIPPED_ARROW, potion: long_strength}, buy: 48.5}
+  flecha_strong_strength: {name: "<#F5D0FE>Flecha: Fuerza II", item: {item: TIPPED_ARROW, potion: strong_strength}, buy: 48.5}
+  flecha_weakness: {name: "<#F5D0FE>Flecha: Debilidad", item: {item: TIPPED_ARROW, potion: weakness}, buy: 43.5}
+  flecha_long_weakness: {name: "<#F5D0FE>Flecha: Debilidad (larga)", item: {item: TIPPED_ARROW, potion: long_weakness}, buy: 44.5}
+  flecha_slow_falling: {name: "<#F5D0FE>Flecha: Caída lenta", item: {item: TIPPED_ARROW, potion: slow_falling}, buy: 51}
+  flecha_long_slow_falling: {name: "<#F5D0FE>Flecha: Caída lenta (larga)", item: {item: TIPPED_ARROW, potion: long_slow_falling}, buy: 52}
+  flecha_turtle_master: {name: "<#F5D0FE>Flecha: Maestro tortuga", item: {item: TIPPED_ARROW, potion: turtle_master}, buy: 71}
+  flecha_long_turtle_master: {name: "<#F5D0FE>Flecha: Maestro tortuga (larga)", item: {item: TIPPED_ARROW, potion: long_turtle_master}, buy: 72}
+  flecha_strong_turtle_master: {name: "<#F5D0FE>Flecha: Maestro tortuga II", item: {item: TIPPED_ARROW, potion: strong_turtle_master}, buy: 72}
+  flecha_wind_charged: {name: "<#F5D0FE>Flecha: Carga de viento", item: {item: TIPPED_ARROW, potion: wind_charged}, buy: 71}
+  flecha_weaving: {name: "<#F5D0FE>Flecha: Tejido", item: {item: TIPPED_ARROW, potion: weaving}, buy: 46.5}
+  flecha_oozing: {name: "<#F5D0FE>Flecha: Supuración", item: {item: TIPPED_ARROW, potion: oozing}, buy: 46.5}
+  flecha_infested: {name: "<#F5D0FE>Flecha: Infestación", item: {item: TIPPED_ARROW, potion: infested}, buy: 46.5}

@@ -1,0 +1,53 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/books_armor.yml         ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#60A5FA:#DBEAFE><bold>Armadura</bold></gradient>"
+icon: DIAMOND_CHESTPLATE
+description:
+  - "<gray>Protección, espinas, respiración..."
+parent: books
+order: 10
+enabled: true
+
+items:
+  libro_protection_1: {name: "<#A5F3FC>Protección I", item: {item: ENCHANTED_BOOK, enchants: {protection: 1}}, buy: 850, dynamic: false}
+  libro_protection_2: {name: "<#A5F3FC>Protección II", item: {item: ENCHANTED_BOOK, enchants: {protection: 2}}, buy: 1860, dynamic: false}
+  libro_protection_3: {name: "<#A5F3FC>Protección III", item: {item: ENCHANTED_BOOK, enchants: {protection: 3}}, buy: 4100, dynamic: false}
+  libro_protection_4: {name: "<#A5F3FC>Protección IV", item: {item: ENCHANTED_BOOK, enchants: {protection: 4}}, buy: 9000, dynamic: false}
+  libro_fire_protection_1: {name: "<#A5F3FC>Protección contra el fuego I", item: {item: ENCHANTED_BOOK, enchants: {fire_protection: 1}}, buy: 425, dynamic: false}
+  libro_fire_protection_2: {name: "<#A5F3FC>Protección contra el fuego II", item: {item: ENCHANTED_BOOK, enchants: {fire_protection: 2}}, buy: 930, dynamic: false}
+  libro_fire_protection_3: {name: "<#A5F3FC>Protección contra el fuego III", item: {item: ENCHANTED_BOOK, enchants: {fire_protection: 3}}, buy: 2050, dynamic: false}
+  libro_fire_protection_4: {name: "<#A5F3FC>Protección contra el fuego IV", item: {item: ENCHANTED_BOOK, enchants: {fire_protection: 4}}, buy: 4500, dynamic: false}
+  libro_blast_protection_1: {name: "<#A5F3FC>Protección contra explosiones I", item: {item: ENCHANTED_BOOK, enchants: {blast_protection: 1}}, buy: 470, dynamic: false}
+  libro_blast_protection_2: {name: "<#A5F3FC>Protección contra explosiones II", item: {item: ENCHANTED_BOOK, enchants: {blast_protection: 2}}, buy: 1035, dynamic: false}
+  libro_blast_protection_3: {name: "<#A5F3FC>Protección contra explosiones III", item: {item: ENCHANTED_BOOK, enchants: {blast_protection: 3}}, buy: 2300, dynamic: false}
+  libro_blast_protection_4: {name: "<#A5F3FC>Protección contra explosiones IV", item: {item: ENCHANTED_BOOK, enchants: {blast_protection: 4}}, buy: 5000, dynamic: false}
+  libro_projectile_protection_1: {name: "<#A5F3FC>Protección contra proyectiles I", item: {item: ENCHANTED_BOOK, enchants: {projectile_protection: 1}}, buy: 425, dynamic: false}
+  libro_projectile_protection_2: {name: "<#A5F3FC>Protección contra proyectiles II", item: {item: ENCHANTED_BOOK, enchants: {projectile_protection: 2}}, buy: 930, dynamic: false}
+  libro_projectile_protection_3: {name: "<#A5F3FC>Protección contra proyectiles III", item: {item: ENCHANTED_BOOK, enchants: {projectile_protection: 3}}, buy: 2050, dynamic: false}
+  libro_projectile_protection_4: {name: "<#A5F3FC>Protección contra proyectiles IV", item: {item: ENCHANTED_BOOK, enchants: {projectile_protection: 4}}, buy: 4500, dynamic: false}
+  libro_feather_falling_1: {name: "<#A5F3FC>Caída de pluma I", item: {item: ENCHANTED_BOOK, enchants: {feather_falling: 1}}, buy: 565, dynamic: false}
+  libro_feather_falling_2: {name: "<#A5F3FC>Caída de pluma II", item: {item: ENCHANTED_BOOK, enchants: {feather_falling: 2}}, buy: 1240, dynamic: false}
+  libro_feather_falling_3: {name: "<#A5F3FC>Caída de pluma III", item: {item: ENCHANTED_BOOK, enchants: {feather_falling: 3}}, buy: 2750, dynamic: false}
+  libro_feather_falling_4: {name: "<#A5F3FC>Caída de pluma IV", item: {item: ENCHANTED_BOOK, enchants: {feather_falling: 4}}, buy: 6000, dynamic: false}
+  libro_respiration_1: {name: "<#A5F3FC>Respiración I", item: {item: ENCHANTED_BOOK, enchants: {respiration: 1}}, buy: 1035, dynamic: false}
+  libro_respiration_2: {name: "<#A5F3FC>Respiración II", item: {item: ENCHANTED_BOOK, enchants: {respiration: 2}}, buy: 2300, dynamic: false}
+  libro_respiration_3: {name: "<#A5F3FC>Respiración III", item: {item: ENCHANTED_BOOK, enchants: {respiration: 3}}, buy: 5000, dynamic: false}
+  libro_aqua_affinity: {name: "<#A5F3FC>Afinidad acuática", item: {item: ENCHANTED_BOOK, enchants: {aqua_affinity: 1}}, buy: 3000, dynamic: false}
+  libro_thorns_1: {name: "<#A5F3FC>Espinas I", item: {item: ENCHANTED_BOOK, enchants: {thorns: 1}}, buy: 1450, dynamic: false}
+  libro_thorns_2: {name: "<#A5F3FC>Espinas II", item: {item: ENCHANTED_BOOK, enchants: {thorns: 2}}, buy: 3200, dynamic: false}
+  libro_thorns_3: {name: "<#A5F3FC>Espinas III", item: {item: ENCHANTED_BOOK, enchants: {thorns: 3}}, buy: 7000, dynamic: false}
+  libro_depth_strider_1: {name: "<#A5F3FC>Agilidad acuática I", item: {item: ENCHANTED_BOOK, enchants: {depth_strider: 1}}, buy: 1240, dynamic: false}
+  libro_depth_strider_2: {name: "<#A5F3FC>Agilidad acuática II", item: {item: ENCHANTED_BOOK, enchants: {depth_strider: 2}}, buy: 2750, dynamic: false}
+  libro_depth_strider_3: {name: "<#A5F3FC>Agilidad acuática III", item: {item: ENCHANTED_BOOK, enchants: {depth_strider: 3}}, buy: 6000, dynamic: false}
+  libro_frost_walker_1: {name: "<#A5F3FC>Paso helado I", item: {item: ENCHANTED_BOOK, enchants: {frost_walker: 1}}, buy: 2750, dynamic: false}
+  libro_frost_walker_2: {name: "<#A5F3FC>Paso helado II", item: {item: ENCHANTED_BOOK, enchants: {frost_walker: 2}}, buy: 6000, dynamic: false}
+  libro_soul_speed_1: {name: "<#A5F3FC>Velocidad del alma I", item: {item: ENCHANTED_BOOK, enchants: {soul_speed: 1}}, buy: 1655, dynamic: false}
+  libro_soul_speed_2: {name: "<#A5F3FC>Velocidad del alma II", item: {item: ENCHANTED_BOOK, enchants: {soul_speed: 2}}, buy: 3650, dynamic: false}
+  libro_soul_speed_3: {name: "<#A5F3FC>Velocidad del alma III", item: {item: ENCHANTED_BOOK, enchants: {soul_speed: 3}}, buy: 8000, dynamic: false}
+  libro_swift_sneak_1: {name: "<#A5F3FC>Sigilo rápido I", item: {item: ENCHANTED_BOOK, enchants: {swift_sneak: 1}}, buy: 2500, dynamic: false}
+  libro_swift_sneak_2: {name: "<#A5F3FC>Sigilo rápido II", item: {item: ENCHANTED_BOOK, enchants: {swift_sneak: 2}}, buy: 5500, dynamic: false}
+  libro_swift_sneak_3: {name: "<#A5F3FC>Sigilo rápido III", item: {item: ENCHANTED_BOOK, enchants: {swift_sneak: 3}}, buy: 12000, dynamic: false}
+  libro_binding_curse: {name: "<#A5F3FC>Maldición de ligamiento", item: {item: ENCHANTED_BOOK, enchants: {binding_curse: 1}}, buy: 1500, dynamic: false}

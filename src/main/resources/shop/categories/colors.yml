@@ -1,0 +1,14 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/colors.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F87171:#60A5FA><bold>Colores</bold></gradient>"
+icon: ORANGE_GLAZED_TERRACOTTA
+description:
+  - "<gray>Lana, hormigón, vidrio y más, en 16 colores."
+slot: 13
+order: 30
+enabled: true
+
+items: {}

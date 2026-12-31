@@ -1,0 +1,41 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/flowers.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#F472B6:#FBCFE8><bold>Flores</bold></gradient>"
+icon: POPPY
+description:
+  - "<gray>Flores pequeñas y grandes."
+parent: nature
+order: 10
+enabled: true
+
+items:
+  DANDELION: {buy: 5, sell: 1.25}
+  GOLDEN_DANDELION: {buy: 56, sell: 14}
+  POPPY: {buy: 5, sell: 1.25}
+  BLUE_ORCHID: {buy: 5, sell: 1.25}
+  ALLIUM: {buy: 5, sell: 1.25}
+  AZURE_BLUET: {buy: 5, sell: 1.25}
+  RED_TULIP: {buy: 5, sell: 1.25}
+  ORANGE_TULIP: {buy: 5, sell: 1.25}
+  WHITE_TULIP: {buy: 5, sell: 1.25}
+  PINK_TULIP: {buy: 5, sell: 1.25}
+  OXEYE_DAISY: {buy: 5, sell: 1.25}
+  CORNFLOWER: {buy: 5, sell: 1.25}
+  LILY_OF_THE_VALLEY: {buy: 5, sell: 1.25}
+  TORCHFLOWER: {buy: 60, sell: 15}
+  WITHER_ROSE: {buy: 150, sell: 37.5}
+  OPEN_EYEBLOSSOM: {buy: 12, sell: 3}
+  CLOSED_EYEBLOSSOM: {buy: 12, sell: 3}
+  CACTUS_FLOWER: {buy: 8, sell: 2}
+  PINK_PETALS: {buy: 4, sell: 1}
+  WILDFLOWERS: {buy: 4, sell: 1}
+  SPORE_BLOSSOM: {buy: 60, sell: 15}
+  SUNFLOWER: {buy: 5, sell: 1.25}
+  LILAC: {buy: 5, sell: 1.25}
+  ROSE_BUSH: {buy: 5, sell: 1.25}
+  PEONY: {buy: 5, sell: 1.25}
+  PITCHER_PLANT: {buy: 60, sell: 15}
+  FLOWERING_AZALEA: {buy: 18, sell: 4.5}

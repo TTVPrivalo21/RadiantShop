@@ -37,9 +37,11 @@ messages:
   unknown-category: "<#EF4444>Category <#99F6E4>%category%</#99F6E4> does not exist."
   nothing-to-sell: "<gray>You carry nothing the shop buys."
   not-sellable: "<gray>The shop does not buy that item."
+  not-sellable-item: "<gray>The shop does not buy %item%<gray>."
   worth: "%item% <gray>is worth <#FBBF24>%money%</#FBBF24> <dark_gray>(%amount% for %total%)"
   bought: "<#34D399>You bought <white>%amount%</white> × %item% <#34D399>for <white>%money%</white>."
   sold: "<#34D399>You sold <white>%amount%</white> × %item% <#34D399>for <white>%money%</white>."
+  sold-many: "<#34D399>You sold <white>%amount%</white> items of <white>%kinds%</white> kinds for <white>%money%</white>."
   hold-item: "<#EF4444>Hold the item and the amount you want to sell <gray>(you have %count%)."
   price-range: "<#EF4444>The price must be between <white>%min%</white> and <white>%max%</white>."
   auction-limit: "<#EF4444>You can't have more than <white>%limit%</white> auctions at once."
@@ -83,6 +85,7 @@ messages:
   ask-player: "<#14B8A6>Player name."
   ask-category: "<#14B8A6>Id of the new category."
   ask-name: "<#14B8A6>New name."
+  ask-parent: "<#14B8A6>Id of the category that contains it <gray>(- for the main menu)."
   ask-buy: "<#14B8A6>Buy price of %item% <gray>(0 = not for sale)."
   ask-sell: "<#14B8A6>Sell price of %item% <gray>(0 = the shop does not buy it)."
   ask-prices: "<#14B8A6>%item%<#14B8A6>: buy and sell price, for example <white>100 25</white>."
@@ -92,6 +95,9 @@ messages:
   item-added: "<#34D399>%item% <#34D399>added to <#99F6E4>%category%</#99F6E4>."
   provider-missing: "<gray>%provider% is not installed."
   prices-reset: "<#34D399>Every dynamic price is back to its base value."
+  catalog-confirm: "<#FBBF24>Your <white>%count%</white> categories will be replaced with the ones of this version. Yours are kept in another folder. Confirm with <white>/rshop admin catalog confirm</white>."
+  catalog-done: "<#34D399>New catalogue: <white>%count%</white> categories. <gray>The old ones are in shop/%folder%."
+  catalog-failed: "<#EF4444>The folder shop/categories could not be kept; nothing was changed."
   audit-clean: "<#34D399>There is no way to earn money by buying, crafting and selling to the shop."
   audit-found: "<#FBBF24>%count% item(s) would give free money:"
   audit-line: "<dark_gray>▪ %item% <gray>would sell for <#F87171>%sell%</#F87171> and costs <white>%cost%</white> <dark_gray>(%via%)"
@@ -103,19 +109,19 @@ messages:
   usage-balance: "/balance \\<player>"
   usage-pay: "/pay \\<player> \\<amount>"
   usage-eco: "/eco \\<give|take|set|reset> \\<player> \\<amount>"
-  usage-shop: "/shop [category] · /shop sell \\<hand|all> · /shop search \\<text>"
+  usage-shop: "/shop [category] · /shop sell [hand|all] · /shop search \\<text>"
   usage-ah: "/ah sell \\<price> [amount] [duration] · /ah bid \\<starting bid> [amount] [duration]"
   usage-orders: "/orders create \\<amount> \\<price per unit> [item]"
   usage-player: "/rshop admin player \\<player>"
   help: |-
     <gradient:#2DD4BF:#14B8A6><bold>RadiantShop</bold></gradient> <gray>— commands
-    <#99F6E4>/shop [category] <gray>· <#99F6E4>/shop sell \<hand|all> <gray>· <#99F6E4>/shop worth <gray>shop
+    <#99F6E4>/shop [category] <gray>· <#99F6E4>/shop sell [hand|all] <gray>· <#99F6E4>/shop worth <gray>shop
     <#99F6E4>/ah <gray>· <#99F6E4>/ah sell \<price> [amount] [duration] <gray>· <#99F6E4>/ah bid \<starting bid> <gray>auctions
     <#99F6E4>/ah collect <gray>· <#99F6E4>mine <gray>· <#99F6E4>search \<text> <gray>· <#99F6E4>history
     <#99F6E4>/orders <gray>· <#99F6E4>/orders create \<amount> \<price> [item] <gray>orders
     <#99F6E4>/balance <gray>· <#99F6E4>/pay \<player> \<amount> <gray>· <#99F6E4>/baltop
   help-admin: |-
-    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<player> <gray>· <#14B8A6>audit <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
+    <#14B8A6>/rshop admin <gray>panel · <#14B8A6>player \<player> <gray>· <#14B8A6>audit <gray>· <#14B8A6>catalog <gray>· <#14B8A6>resetprices <gray>· <#14B8A6>import <gray>· <#14B8A6>reload
     <#14B8A6>/eco \<give|take|set|reset> \<player> \<amount>
 
 gui:
@@ -124,7 +130,10 @@ gui:
     category: "%category%"
     offers: "<gradient:#2DD4BF:#14B8A6><bold>Offers</bold></gradient>"
     search: "<gray>Search » <white>%text%"
-    trade: "<gray>Buy / sell » %item%"
+    buy: "<gray>Buy » %item%"
+    sell: "<gray>Sell » %item%"
+    sell-menu: "<gradient:#2DD4BF:#14B8A6><bold>Sell</bold></gradient> <dark_gray>» <gray>click your items"
+    arrange: "<gradient:#2DD4BF:#14B8A6><bold>Arrange</bold></gradient> <dark_gray>» <gray>click and click"
     sell-inventory: "<gray>Sell all of this?"
     auctions: "<gradient:#2DD4BF:#14B8A6><bold>Auctions</bold></gradient>"
     my-auctions: "<gradient:#2DD4BF:#14B8A6><bold>My auctions</bold></gradient>"
@@ -144,6 +153,22 @@ gui:
     audit: "<gradient:#2DD4BF:#14B8A6><bold>Free money</bold></gradient>"
     player: "<gradient:#2DD4BF:#14B8A6><bold>Player</bold></gradient> <dark_gray>» <gray>%player%"
   texts:
+    rank: "%rank% <dark_gray>» <gray>-%discount%% when buying, +%bonus%% when selling"
+    automatic: "automatic"
+    mode-buy: "buying"
+    mode-sell: "selling"
+    click-left: "<#99F6E4>Left click"
+    click-right: "<#99F6E4>Right click"
+    click-shift-left: "<#99F6E4>Shift + left"
+    click-shift-right: "<#99F6E4>Shift + right"
+    click-drop: "<#99F6E4>Drop (Q)"
+    do-buy: "<gray>buy"
+    do-buy-one: "<gray>buy 1"
+    do-buy-stack: "<gray>buy a stack"
+    do-sell: "<gray>sell"
+    do-sell-one: "<gray>sell 1"
+    do-sell-stack: "<gray>sell a stack"
+    do-sell-all: "<gray>sell all you carry"
     buy: "<gray>Buy: <#34D399>%money%"
     sell: "<gray>Sell: <#FBBF24>%money%"
     offer: "<#2DD4BF><bold>-%percent%%</bold> <gray>off today"
@@ -191,16 +216,30 @@ gui:
     back: {name: "<#99F6E4>← Back", lore: []}
     close: {name: "<#EF4444>Close", lore: []}
     reload: {name: "<#14B8A6>Reload", lore: ["<gray>Reads every configuration", "<gray>file again."]}
-    balance: {name: "<#14B8A6>Your balance", lore: ["<white>%money%"]}
     offers: {name: "<#14B8A6><bold>Offers", lore: ["<gray>%count% discounted items", "<gray>They change in <white>%time%", "", "<#99F6E4>Click to see them"]}
     search: {name: "<#14B8A6>Search", lore: ["<gray>Type what you want in the chat."]}
     auctions: {name: "<#14B8A6>Auctions <gray>(%count%)", lore: ["<gray>Items sold by other players."]}
     orders: {name: "<#14B8A6>Orders <gray>(%count%)", lore: ["<gray>What other players want to buy."]}
     sell-inventory: {name: "<#14B8A6>Sell inventory", lore: ["<white>%amount%</white> <gray>items can be sold", "<gray>for <#FBBF24>%money%"]}
-    buy: {name: "<#34D399>Buy ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
-    buy-custom: {name: "<#34D399>Another amount", lore: ["<gray>Type it in the chat."]}
-    sell: {name: "<#FBBF24>Sell ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
-    sell-everything: {name: "<#FBBF24>Sell everything <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    profile: {name: "<#14B8A6><bold>%player%", lore: ["<gray>Balance: <#34D399>%money%", "%rank%"]}
+    sell-menu: {name: "<#14B8A6>Sell", lore: ["<gray>Put your items on the counter,", "<gray>see the total and sell them.", "", "<#99F6E4>Left click <gray>open", "<#99F6E4>Right click <gray>sell the inventory"]}
+    amount-less: {name: "<#F87171>−%amount%", lore: []}
+    amount-more: {name: "<#34D399>+%amount%", lore: []}
+    amount-stacks: {name: "<#14B8A6>%stacks% stack(s)", lore: ["<gray>%amount% units for <white>%money%"]}
+    amount-custom: {name: "<#14B8A6>Another amount", lore: ["<gray>Type it in the chat."]}
+    amount-max: {name: "<#14B8A6>As many as possible <gray>(%amount%)", lore: ["<gray>Total: <white>%money%"]}
+    confirm-buy: {name: "<#34D399><bold>Buy ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
+    confirm-sell: {name: "<#FBBF24><bold>Sell ×%amount%", lore: ["<gray>Total: <white>%money%", "<gray>Unit: <white>%unit%"]}
+    switch-mode: {name: "<#14B8A6>Switch to %mode%", lore: []}
+    sell-add-all: {name: "<#14B8A6>Add everything", lore: ["<gray>Everything the shop buys, except", "<gray>tools, armour and boxes."]}
+    sell-confirm: {name: "<#34D399><bold>Sell ×%amount%", lore: ["<gray>Total: <#FBBF24>%money%"]}
+    sell-clear: {name: "<#F87171>Clear the counter", lore: []}
+    sell-entry: {name: "", lore: ["", "<gray>Items: <white>%amount%", "<gray>Total: <#FBBF24>%money%", "", "<#99F6E4>Click to take it off"]}
+    category-arrange: {name: "<#14B8A6>Arrange", lore: ["<gray>Moves categories and items around", "<gray>just as players see them."]}
+    category-rows: {name: "<#14B8A6>Rows: <white>%rows%", lore: ["<gray>Click to change it."]}
+    category-parent: {name: "<#14B8A6>Inside: <white>%category%", lore: ["<gray>Click and type the id of another category."]}
+    arrange-help: {name: "<#14B8A6>How to arrange", lore: ["<gray>Click something, then its new place.", "<gray>If it is taken, they swap.", "<gray>Right click: automatic place again."]}
+    arrange-item: {name: "", lore: ["", "%buy%", "%sell%"]}
     ah-sort: {name: "<#14B8A6>Order: <white>%value%", lore: ["<gray>Click to change it."]}
     ah-filter: {name: "<#14B8A6>Filter: <white>%value%", lore: ["<gray>Click to change it."]}
     ah-mine: {name: "<#14B8A6>My auctions <gray>(%count%)", lore: ["<gray>To sell, holding the item:", "<white>/ah sell \\<price> [amount] [duration]", "<white>/ah bid \\<starting bid>"]}
@@ -231,10 +270,10 @@ gui:
     player-money: {name: "<#14B8A6>Change balance", lore: ["<gray>Type: <white>give 100</white>, <white>take 50</white>", "<gray>or the exact amount."]}
     log-in: {name: "<#34D399>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Balance: <white>%balance%", "<gray>%time% ago"]}
     log-out: {name: "<#F87171>%delta%", lore: ["<white>%type% <gray>%note%", "<gray>Balance: <white>%balance%", "<gray>%time% ago"]}
-    category: {name: "%category%", lore: ["%description%", "", "<gray>Items: <white>%count%", "%rotation%", "", "<#99F6E4>Click to enter"]}
+    section: {name: "%category%", lore: ["%description%", "", "<gray>Items: <white>%count%", "%rotation%", "", "<#99F6E4>Click to enter"]}
     admin-category: {name: "%category%", lore: ["<gray>Id: <white>%id%</white> · %state%", "<gray>Items: <white>%count%", "", "<#99F6E4>Click to edit"]}
-    shop-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "", "<#99F6E4>Click to buy or sell"]}
-    trade-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%"]}
+    section-item: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%", "", "%clicks%"]}
+    trade-entry: {name: "", lore: ["", "%buy%", "%sell%", "%offer%", "%trend%", "%owned%", "", "<gray>Amount: <white>%amount%", "<gray>Total: <white>%total%"]}
     admin-item:
       name: ""
       lore:

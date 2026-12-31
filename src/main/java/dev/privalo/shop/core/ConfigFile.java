@@ -9,6 +9,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Set;
 
 /**
@@ -59,7 +61,10 @@ public final class ConfigFile {
                 defaults = YamlConfiguration.loadConfiguration(new InputStreamReader(in, StandardCharsets.UTF_8));
                 if (valid) {
                     for (String section : open) {
-                        defaults.set(section, null);
+                        // The owner's entries are theirs; a file from before the section existed gets the examples once.
+                        if (loaded.isSet(section)) {
+                            defaults.set(section, null);
+                        }
                     }
                 }
                 loaded.setDefaults(defaults);
@@ -75,13 +80,21 @@ public final class ConfigFile {
 
     private void addMissingKeys(YamlConfiguration defaults) {
         int missing = 0;
+        List<String> added = new ArrayList<>();
         for (String key : defaults.getKeys(true)) {
-            if (defaults.isConfigurationSection(key) || config.isSet(key)) {
+            if (config.isSet(key)) {
                 continue;
             }
-            config.set(key, defaults.get(key));
-            missing++;
+            added.add(key);
+            if (!defaults.isConfigurationSection(key)) {
+                config.set(key, defaults.get(key));
+                missing++;
+            }
         }
+        added.stream().filter(config::isSet).forEach(key -> {
+            config.setComments(key, defaults.getComments(key));
+            config.setInlineComments(key, defaults.getInlineComments(key));
+        });
         if (missing > 0) {
             save();
             plugin.getLogger().info(name + ": " + missing + " clave(s) nueva(s) añadida(s) desde la versión actual.");

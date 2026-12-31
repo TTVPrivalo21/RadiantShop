@@ -2,9 +2,10 @@ package dev.privalo.shop.command;
 
 import dev.privalo.shop.RadiantShop;
 import dev.privalo.shop.gui.ItemsMenu;
+import dev.privalo.shop.gui.SellMenu;
 import dev.privalo.shop.gui.ShopMenu;
 import dev.privalo.shop.money.Money;
-import dev.privalo.shop.shop.ShopItem;
+import dev.privalo.shop.shop.Shop;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabExecutor;
@@ -35,6 +36,10 @@ public final class ShopCommand implements TabExecutor {
             plugin.msg().send(player, "disabled-world");
             return true;
         }
+        if (command.getName().equalsIgnoreCase("sellgui")) {
+            sell(player, "");
+            return true;
+        }
         switch (args.length == 0 ? "" : args[0].toLowerCase(Locale.ROOT)) {
             case "" -> new ShopMenu(plugin, player, 0).open();
             case "sell" -> sell(player, args.length > 1 ? args[1].toLowerCase(Locale.ROOT) : "");
@@ -53,15 +58,18 @@ public final class ShopCommand implements TabExecutor {
     }
 
     private void sell(Player player, String what) {
+        if (what.isEmpty()) {
+            new SellMenu(plugin, player, () -> new ShopMenu(plugin, player, 0).open()).open();
+            return;
+        }
         if (what.equals("all")) {
             ShopMenu.confirmSellAll(plugin, player);
         } else if (what.equals("hand")) {
-            ItemStack held = player.getInventory().getItemInMainHand();
-            ShopItem item = plugin.shop().buyer(held);
-            if (item == null || !plugin.shop().sell(player, item, held.getAmount())) {
-                if (item == null) {
-                    plugin.msg().send(player, "not-sellable");
-                }
+            int slot = player.getInventory().getHeldItemSlot();
+            if (plugin.shop().lines(player, player.getInventory().getItem(slot)).isEmpty()) {
+                plugin.msg().send(player, "not-sellable");
+            } else {
+                plugin.shop().sellSlots(player, List.of(slot));
             }
         } else {
             plugin.msg().send(player, "usage", "usage", plugin.msg().raw("usage-shop"));
@@ -70,18 +78,21 @@ public final class ShopCommand implements TabExecutor {
 
     private void worth(Player player) {
         ItemStack held = player.getInventory().getItemInMainHand();
-        ShopItem item = plugin.shop().buyer(held);
-        if (item == null || plugin.shop().sellPrice(item) <= 0) {
+        Shop.Line line = plugin.shop().line(player, held);
+        if (line == null) {
             plugin.msg().send(player, "not-sellable");
         } else {
-            long price = plugin.shop().sellPrice(item);
-            plugin.msg().send(player, "worth", "item", plugin.shop().name(item), "money", Money.format(price), "amount", String.valueOf(held.getAmount()),
+            long price = line.each();
+            plugin.msg().send(player, "worth", "item", plugin.shop().name(line.item()), "money", Money.format(price), "amount", String.valueOf(held.getAmount()),
                     "total", Money.format(price * held.getAmount()));
         }
     }
 
     @Override
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
+        if (command.getName().equalsIgnoreCase("sellgui")) {
+            return List.of();
+        }
         if (args.length == 1 && sender instanceof Player player) {
             return Completions.of(args, Stream.concat(Stream.of("sell", "worth", "search", "help"),
                     plugin.shop().categories().stream().filter(category -> plugin.shop().visible(player, category)).map(category -> category.id())));

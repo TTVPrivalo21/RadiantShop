@@ -1,0 +1,43 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║        RadiantShop — shop/categories/books_ranged.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#34D399:#D1FAE5><bold>A distancia</bold></gradient>"
+icon: BOW
+description:
+  - "<gray>Arco, ballesta y tridente."
+parent: books
+order: 40
+enabled: true
+
+items:
+  libro_power_1: {name: "<#A5F3FC>Poder I", item: {item: ENCHANTED_BOOK, enchants: {power: 1}}, buy: 470, dynamic: false}
+  libro_power_2: {name: "<#A5F3FC>Poder II", item: {item: ENCHANTED_BOOK, enchants: {power: 2}}, buy: 1035, dynamic: false}
+  libro_power_3: {name: "<#A5F3FC>Poder III", item: {item: ENCHANTED_BOOK, enchants: {power: 3}}, buy: 2300, dynamic: false}
+  libro_power_4: {name: "<#A5F3FC>Poder IV", item: {item: ENCHANTED_BOOK, enchants: {power: 4}}, buy: 5000, dynamic: false}
+  libro_power_5: {name: "<#A5F3FC>Poder V", item: {item: ENCHANTED_BOOK, enchants: {power: 5}}, buy: 11000, dynamic: false}
+  libro_punch_1: {name: "<#A5F3FC>Retroceso I", item: {item: ENCHANTED_BOOK, enchants: {punch: 1}}, buy: 1820, dynamic: false}
+  libro_punch_2: {name: "<#A5F3FC>Retroceso II", item: {item: ENCHANTED_BOOK, enchants: {punch: 2}}, buy: 4000, dynamic: false}
+  libro_flame: {name: "<#A5F3FC>Fuego", item: {item: ENCHANTED_BOOK, enchants: {flame: 1}}, buy: 5000, dynamic: false}
+  libro_infinity: {name: "<#A5F3FC>Infinidad", item: {item: ENCHANTED_BOOK, enchants: {infinity: 1}}, buy: 14000, dynamic: false}
+  libro_quick_charge_1: {name: "<#A5F3FC>Carga rápida I", item: {item: ENCHANTED_BOOK, enchants: {quick_charge: 1}}, buy: 1240, dynamic: false}
+  libro_quick_charge_2: {name: "<#A5F3FC>Carga rápida II", item: {item: ENCHANTED_BOOK, enchants: {quick_charge: 2}}, buy: 2750, dynamic: false}
+  libro_quick_charge_3: {name: "<#A5F3FC>Carga rápida III", item: {item: ENCHANTED_BOOK, enchants: {quick_charge: 3}}, buy: 6000, dynamic: false}
+  libro_piercing_1: {name: "<#A5F3FC>Perforación I", item: {item: ENCHANTED_BOOK, enchants: {piercing: 1}}, buy: 470, dynamic: false}
+  libro_piercing_2: {name: "<#A5F3FC>Perforación II", item: {item: ENCHANTED_BOOK, enchants: {piercing: 2}}, buy: 1035, dynamic: false}
+  libro_piercing_3: {name: "<#A5F3FC>Perforación III", item: {item: ENCHANTED_BOOK, enchants: {piercing: 3}}, buy: 2300, dynamic: false}
+  libro_piercing_4: {name: "<#A5F3FC>Perforación IV", item: {item: ENCHANTED_BOOK, enchants: {piercing: 4}}, buy: 5000, dynamic: false}
+  libro_multishot: {name: "<#A5F3FC>Multidisparo", item: {item: ENCHANTED_BOOK, enchants: {multishot: 1}}, buy: 6000, dynamic: false}
+  libro_loyalty_1: {name: "<#A5F3FC>Lealtad I", item: {item: ENCHANTED_BOOK, enchants: {loyalty: 1}}, buy: 1450, dynamic: false}
+  libro_loyalty_2: {name: "<#A5F3FC>Lealtad II", item: {item: ENCHANTED_BOOK, enchants: {loyalty: 2}}, buy: 3200, dynamic: false}
+  libro_loyalty_3: {name: "<#A5F3FC>Lealtad III", item: {item: ENCHANTED_BOOK, enchants: {loyalty: 3}}, buy: 7000, dynamic: false}
+  libro_impaling_1: {name: "<#A5F3FC>Empalamiento I", item: {item: ENCHANTED_BOOK, enchants: {impaling: 1}}, buy: 345, dynamic: false}
+  libro_impaling_2: {name: "<#A5F3FC>Empalamiento II", item: {item: ENCHANTED_BOOK, enchants: {impaling: 2}}, buy: 755, dynamic: false}
+  libro_impaling_3: {name: "<#A5F3FC>Empalamiento III", item: {item: ENCHANTED_BOOK, enchants: {impaling: 3}}, buy: 1655, dynamic: false}
+  libro_impaling_4: {name: "<#A5F3FC>Empalamiento IV", item: {item: ENCHANTED_BOOK, enchants: {impaling: 4}}, buy: 3650, dynamic: false}
+  libro_impaling_5: {name: "<#A5F3FC>Empalamiento V", item: {item: ENCHANTED_BOOK, enchants: {impaling: 5}}, buy: 8000, dynamic: false}
+  libro_riptide_1: {name: "<#A5F3FC>Propulsión acuática I", item: {item: ENCHANTED_BOOK, enchants: {riptide: 1}}, buy: 1860, dynamic: false}
+  libro_riptide_2: {name: "<#A5F3FC>Propulsión acuática II", item: {item: ENCHANTED_BOOK, enchants: {riptide: 2}}, buy: 4100, dynamic: false}
+  libro_riptide_3: {name: "<#A5F3FC>Propulsión acuática III", item: {item: ENCHANTED_BOOK, enchants: {riptide: 3}}, buy: 9000, dynamic: false}
+  libro_channeling: {name: "<#A5F3FC>Conductividad", item: {item: ENCHANTED_BOOK, enchants: {channeling: 1}}, buy: 8000, dynamic: false}

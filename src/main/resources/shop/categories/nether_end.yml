@@ -6,39 +6,76 @@
 name: "<gradient:#A855F7:#E9D5FF><bold>Nether y End</bold></gradient>"
 icon: NETHERRACK
 description:
-  - "<gray>Materiales de otras dimensiones."
-order: 100
+  - "<gray>Bloques de las otras dimensiones."
+slot: 25
+order: 120
 enabled: true
-permission: ""
 
 items:
   NETHERRACK: {buy: 1, sell: 0.25}
-  NETHER_BRICKS: {buy: 9, sell: 1.6}
-  RED_NETHER_BRICKS: {buy: 26, sell: 6.5}
-  SOUL_SAND: {buy: 8, sell: 2}
-  SOUL_SOIL: {buy: 8, sell: 2}
-  BASALT: {buy: 3, sell: 0.75}
-  POLISHED_BASALT: {buy: 3, sell: 0.75}
-  BLACKSTONE: {buy: 4, sell: 1}
-  POLISHED_BLACKSTONE_BRICKS: {buy: 4, sell: 1}
-  GILDED_BLACKSTONE: {buy: 40, sell: 10}
-  MAGMA_BLOCK: {buy: 14, sell: 3.5}
-  GLOWSTONE_DUST: {buy: 8, sell: 2}
-  SHROOMLIGHT: {buy: 30, sell: 7.5}
-  CRIMSON_STEM: {buy: 10, sell: 2.5}
-  WARPED_STEM: {buy: 10, sell: 2.5}
-  CRIMSON_PLANKS: {buy: 2.5, sell: 0.62}
-  WARPED_PLANKS: {buy: 2.5, sell: 0.62}
   CRIMSON_NYLIUM: {buy: 8, sell: 2}
   WARPED_NYLIUM: {buy: 8, sell: 2}
-  QUARTZ_BLOCK: {buy: 42, sell: 10.5}
+  SOUL_SAND: {buy: 8, sell: 2}
+  SOUL_SOIL: {buy: 8, sell: 2}
+  MAGMA_BLOCK: {buy: 14, sell: 3.5}
+  NETHER_BRICK: {buy: 1.4, sell: 0.34}
+  NETHER_BRICKS: {buy: 9, sell: 1.38}
+  NETHER_BRICK_STAIRS: {buy: 6, sell: 1.38}
+  NETHER_BRICK_SLAB: {buy: 3, sell: 0.69}
+  NETHER_BRICK_WALL: {buy: 6, sell: 1.38}
+  NETHER_BRICK_FENCE: {buy: 4.5, sell: 1.04}
+  CRACKED_NETHER_BRICKS: {buy: 7.1, sell: 1.38}
+  CHISELED_NETHER_BRICKS: {buy: 6, sell: 1.38}
+  RED_NETHER_BRICKS: {buy: 26, sell: 6.5}
+  RED_NETHER_BRICK_STAIRS: {buy: 24.5, sell: 6.12}
+  RED_NETHER_BRICK_SLAB: {buy: 12.5, sell: 3.12}
+  RED_NETHER_BRICK_WALL: {buy: 24.5, sell: 6.12}
+  BASALT: {buy: 3, sell: 0.75}
+  POLISHED_BASALT: {buy: 3, sell: 0.75}
+  SMOOTH_BASALT: {buy: 4.3, sell: 0.76}
+  BLACKSTONE: {buy: 4, sell: 1}
+  BLACKSTONE_STAIRS: {buy: 4.3, sell: 1.02}
+  BLACKSTONE_SLAB: {buy: 2.2, sell: 0.51}
+  BLACKSTONE_WALL: {buy: 4.3, sell: 1.02}
+  POLISHED_BLACKSTONE: {buy: 4.3, sell: 1.02}
+  POLISHED_BLACKSTONE_STAIRS: {buy: 4.3, sell: 1.02}
+  POLISHED_BLACKSTONE_SLAB: {buy: 2.2, sell: 0.51}
+  POLISHED_BLACKSTONE_WALL: {buy: 4.3, sell: 1.02}
+  POLISHED_BLACKSTONE_BRICKS: {buy: 4, sell: 1}
+  POLISHED_BLACKSTONE_BRICK_STAIRS: {buy: 4.3, sell: 1.02}
+  POLISHED_BLACKSTONE_BRICK_SLAB: {buy: 2.2, sell: 0.51}
+  POLISHED_BLACKSTONE_BRICK_WALL: {buy: 4.3, sell: 1.02}
+  CRACKED_POLISHED_BLACKSTONE_BRICKS: {buy: 5.4, sell: 1.02}
+  CHISELED_POLISHED_BLACKSTONE: {buy: 4.3, sell: 1.02}
+  GILDED_BLACKSTONE: {buy: 40, sell: 10}
+  GLOWSTONE_DUST: {buy: 8, sell: 2}
   NETHER_WART_BLOCK: {buy: 80, sell: 20}
+  WARPED_WART_BLOCK: {buy: 30, sell: 7.5}
+  CRIMSON_FUNGUS: {buy: 8, sell: 2}
+  WARPED_FUNGUS: {buy: 8, sell: 2}
+  CRIMSON_ROOTS: {buy: 3, sell: 0.75}
+  WARPED_ROOTS: {buy: 3, sell: 0.75}
+  NETHER_SPROUTS: {buy: 3, sell: 0.75}
+  WEEPING_VINES: {buy: 6, sell: 1.5}
+  TWISTING_VINES: {buy: 6, sell: 1.5}
+  QUARTZ_BLOCK: {buy: 42, sell: 10.5}
+  QUARTZ_STAIRS: {buy: 43, sell: 10.71}
+  QUARTZ_SLAB: {buy: 21.5, sell: 5.35}
+  SMOOTH_QUARTZ: {buy: 44, sell: 10.71}
+  SMOOTH_QUARTZ_STAIRS: {buy: 44, sell: 10.71}
+  SMOOTH_QUARTZ_SLAB: {buy: 22, sell: 5.35}
+  QUARTZ_PILLAR: {buy: 43, sell: 10.71}
+  QUARTZ_BRICKS: {buy: 43, sell: 10.71}
+  CHISELED_QUARTZ_BLOCK: {buy: 43, sell: 10.71}
   END_STONE: {buy: 6, sell: 1.5}
   END_STONE_BRICKS: {buy: 6.5, sell: 1.62}
+  END_STONE_BRICK_STAIRS: {buy: 6.5, sell: 1.53}
+  END_STONE_BRICK_SLAB: {buy: 3.3, sell: 0.76}
+  END_STONE_BRICK_WALL: {buy: 6.5, sell: 1.53}
   PURPUR_BLOCK: {buy: 14, sell: 3.5}
-  CHORUS_FRUIT: {buy: 12, sell: 3}
+  PURPUR_STAIRS: {buy: 14, sell: 3.5}
+  PURPUR_SLAB: {buy: 7, sell: 1.75}
+  PURPUR_PILLAR: {buy: 14, sell: 3.5}
   POPPED_CHORUS_FRUIT: {buy: 14, sell: 3.5}
+  CHORUS_PLANT: {buy: 14, sell: 3.5}
   CHORUS_FLOWER: {buy: 60, sell: 15}
-  END_ROD: {buy: 19, sell: 4.75}
-  END_CRYSTAL: {buy: 265, sell: 66.2}
-  SHULKER_SHELL: {buy: 1800, sell: 250}

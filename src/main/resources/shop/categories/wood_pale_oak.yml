@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║       RadiantShop — shop/categories/wood_pale_oak.yml        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#D6D3D1:#FAFAF9><bold>Roble pálido</bold></gradient>"
+icon: PALE_OAK_PLANKS
+description:
+  - "<gray>Troncos, tablones, puertas, vallas y botes."
+parent: wood
+order: 90
+enabled: true
+
+items:
+  PALE_OAK_LOG: {buy: 9, sell: 2.25}
+  STRIPPED_PALE_OAK_LOG: {buy: 9, sell: 2.25}
+  PALE_OAK_WOOD: {buy: 13, sell: 3.06}
+  STRIPPED_PALE_OAK_WOOD: {buy: 13, sell: 3.06}
+  PALE_OAK_PLANKS: {buy: 2.5, sell: 0.57}
+  PALE_OAK_STAIRS: {buy: 3.7, sell: 0.86}
+  PALE_OAK_SLAB: {buy: 1.25, sell: 0.28}
+  PALE_OAK_FENCE: {buy: 4, sell: 0.93}
+  PALE_OAK_FENCE_GATE: {buy: 9.1, sell: 2.16}
+  PALE_OAK_DOOR: {buy: 4.9, sell: 1.14}
+  PALE_OAK_TRAPDOOR: {buy: 7.3, sell: 1.72}
+  PALE_OAK_PRESSURE_PLATE: {buy: 4.9, sell: 1.14}
+  PALE_OAK_BUTTON: {buy: 2.5, sell: 0.57}
+  PALE_OAK_SIGN: {buy: 5.2, sell: 1.23}
+  PALE_OAK_HANGING_SIGN: {buy: 22.5, sell: 5.62}
+  PALE_OAK_SHELF: {buy: 9.7, sell: 2.29}
+  PALE_OAK_BOAT: {buy: 12.5, sell: 2.86}
+  PALE_OAK_CHEST_BOAT: {buy: 29.5, sell: 7.37}

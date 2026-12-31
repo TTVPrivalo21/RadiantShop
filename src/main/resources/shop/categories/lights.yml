@@ -1,0 +1,29 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║           RadiantShop — shop/categories/lights.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FDE047:#FEF9C3><bold>Luces</bold></gradient>"
+icon: LANTERN
+description:
+  - "<gray>Antorchas, faroles y bloques que brillan."
+parent: decoration
+order: 10
+enabled: true
+
+items:
+  TORCH: {buy: 2.5, sell: 0.62}
+  SOUL_TORCH: {buy: 4.6, sell: 1.08}
+  COPPER_TORCH: {buy: 2.7, sell: 0.63}
+  LANTERN: {buy: 35, sell: 8.75}
+  SOUL_LANTERN: {buy: 37, sell: 9.25}
+  CAMPFIRE: {buy: 37, sell: 9.25}
+  SOUL_CAMPFIRE: {buy: 37.5, sell: 8.92}
+  SEA_LANTERN: {buy: 150, sell: 37.5}
+  GLOWSTONE: {buy: 34, sell: 8.5}
+  SHROOMLIGHT: {buy: 30, sell: 7.5}
+  JACK_O_LANTERN: {buy: 16.5, sell: 3.94}
+  END_ROD: {buy: 19, sell: 4.75}
+  OCHRE_FROGLIGHT: {buy: 120, sell: 30}
+  VERDANT_FROGLIGHT: {buy: 120, sell: 30}
+  PEARLESCENT_FROGLIGHT: {buy: 120, sell: 30}

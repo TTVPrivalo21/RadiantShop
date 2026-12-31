@@ -1,0 +1,57 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║          RadiantShop — shop/categories/candles.yml           ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Todas las opciones están explicadas en blocks.yml.
+
+name: "<gradient:#FBBF24:#FEF3C7><bold>Velas y estandartes</bold></gradient>"
+icon: YELLOW_CANDLE
+description:
+  - "<gray>Velas, estandartes y sus patrones."
+parent: colors
+order: 70
+enabled: true
+
+items:
+  CANDLE: {buy: 28, sell: 7}
+  WHITE_CANDLE: {buy: 30, sell: 7.5}
+  LIGHT_GRAY_CANDLE: {buy: 31.5, sell: 7.87}
+  GRAY_CANDLE: {buy: 33.5, sell: 8.37}
+  BLACK_CANDLE: {buy: 36.5, sell: 9.12}
+  BROWN_CANDLE: {buy: 36.5, sell: 9.12}
+  RED_CANDLE: {buy: 30.5, sell: 7.62}
+  ORANGE_CANDLE: {buy: 30.5, sell: 7.62}
+  YELLOW_CANDLE: {buy: 30.5, sell: 7.62}
+  LIME_CANDLE: {buy: 32, sell: 8}
+  GREEN_CANDLE: {buy: 33.5, sell: 8.37}
+  CYAN_CANDLE: {buy: 33.5, sell: 8.37}
+  LIGHT_BLUE_CANDLE: {buy: 32, sell: 8}
+  BLUE_CANDLE: {buy: 33.5, sell: 8.37}
+  PURPLE_CANDLE: {buy: 32, sell: 8}
+  MAGENTA_CANDLE: {buy: 30.5, sell: 7.62}
+  PINK_CANDLE: {buy: 30.5, sell: 7.62}
+  WHITE_BANNER: {buy: 156, sell: 38.5}
+  LIGHT_GRAY_BANNER: {buy: 178, sell: 44.5}
+  GRAY_BANNER: {buy: 187, sell: 46.75}
+  BLACK_BANNER: {buy: 210, sell: 52.5}
+  BROWN_BANNER: {buy: 210, sell: 52.5}
+  RED_BANNER: {buy: 172, sell: 43}
+  ORANGE_BANNER: {buy: 172, sell: 43}
+  YELLOW_BANNER: {buy: 172, sell: 43}
+  LIME_BANNER: {buy: 178, sell: 44.5}
+  GREEN_BANNER: {buy: 188, sell: 47}
+  CYAN_BANNER: {buy: 188, sell: 47}
+  LIGHT_BLUE_BANNER: {buy: 178, sell: 44.5}
+  BLUE_BANNER: {buy: 188, sell: 47}
+  PURPLE_BANNER: {buy: 180, sell: 45}
+  MAGENTA_BANNER: {buy: 172, sell: 43}
+  PINK_BANNER: {buy: 170, sell: 42.5}
+  BORDURE_INDENTED_BANNER_PATTERN: {buy: 400}
+  CREEPER_BANNER_PATTERN: {buy: 400}
+  FIELD_MASONED_BANNER_PATTERN: {buy: 400}
+  FLOWER_BANNER_PATTERN: {buy: 400}
+  FLOW_BANNER_PATTERN: {buy: 400}
+  GLOBE_BANNER_PATTERN: {buy: 400}
+  GUSTER_BANNER_PATTERN: {buy: 400}
+  MOJANG_BANNER_PATTERN: {buy: 400}
+  PIGLIN_BANNER_PATTERN: {buy: 400}
+  SKULL_BANNER_PATTERN: {buy: 400}
